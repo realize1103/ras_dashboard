@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:30:58Z",
+ "updated_at": "2026-12-15T12:30:58Z",
  "reason": "manual",
  "summary": "국내 증시가 차익 실현 매물에 밀렸습니다. 다만 유가 하락이 물가 부담을 낮추고 있습니다.",
  "numbers": [
@@ -23,31 +23,31 @@
    "chg_text": "전주 대비 -5",
    "chg_dir": "down",
    "sub": "극단적 공포",
-   "asof": "2026-12-15T11:10:46+00:00",
+   "asof": "2026-12-15T12:14:46+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1339.34,
-   "value_text": "1,339.34원",
-   "chg_text": "+1.14%",
+   "value": 1343.0,
+   "value_text": "1,343.00원",
+   "chg_text": "+1.42%",
    "chg_dir": "up",
-   "chg_pct": 1.14,
-   "chg": 15.12,
-   "asof": "2026-12-15T11:30:00Z",
+   "chg_pct": 1.42,
+   "chg": 18.78,
+   "asof": "2026-12-15T12:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.863,
-   "value_text": "4.863%",
-   "chg_text": "+0.4bp",
+   "value": 4.871,
+   "value_text": "4.871%",
+   "chg_text": "+1.2bp",
    "chg_dir": "up",
-   "chg_pct": 0.08,
-   "chg": 0.004,
-   "asof": "2026-12-15T11:30:10Z",
+   "chg_pct": 0.25,
+   "chg": 0.012,
+   "asof": "2026-12-15T12:30:25Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 45340.89,
-   "value_text": "$45,341",
-   "chg_text": "-2.19%",
+   "value": 45550.41,
+   "value_text": "$45,550",
+   "chg_text": "-1.74%",
    "chg_dir": "down",
-   "chg_pct": -2.19,
-   "chg": -1016.05,
-   "asof": "2026-12-15T11:30:00Z",
+   "chg_pct": -1.74,
+   "chg": -806.53,
+   "asof": "2026-12-15T12:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 76.99,
-   "value_text": "$76.99",
-   "chg_text": "-0.68%",
+   "value": 77.01,
+   "value_text": "$77.01",
+   "chg_text": "-0.66%",
    "chg_dir": "down",
-   "chg_pct": -0.68,
-   "chg": -0.53,
-   "asof": "2026-12-15T11:20:56Z",
+   "chg_pct": -0.66,
+   "chg": -0.51,
+   "asof": "2026-12-15T12:20:56Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3720.4,
-   "value_text": "$3,720.40",
-   "chg_text": "+0.83%",
+   "value": 3721.6,
+   "value_text": "$3,721.60",
+   "chg_text": "+0.87%",
    "chg_dir": "up",
-   "chg_pct": 0.83,
-   "chg": 30.8,
-   "asof": "2026-12-15T11:20:58Z",
+   "chg_pct": 0.87,
+   "chg": 32.0,
+   "asof": "2026-12-15T12:20:56Z",
    "src": "CNBC"
   }
  ],
@@ -121,20 +121,20 @@
   "prev_week": 29.2857142857143,
   "prev_month": 37.3714285714286,
   "prev_year": 49.314285714285724,
-  "asof": "2026-12-15T11:10:46+00:00"
+  "asof": "2026-12-15T12:14:46+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.01 보합권, VIX 24.09로 불안, 공포·탐욕 24(극단적 공포)."
+   "note": "달러 인덱스 106.06 보합권, VIX 23.59, 공포·탐욕 24(극단적 공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.863%(+0.4bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.871%(+1.2bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $76.99(-0.68%)."
+   "note": "WTI $77.01(-0.66%)."
   }
  ],
  "agenda": [
@@ -249,28 +249,28 @@
    "link": "https://www.yna.co.kr/view/AKR20261215155600008"
   },
   {
+   "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+   "gist": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half.",
+   "source": "MarketWatch",
+   "at": "2026-12-15T11:53:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories"
+  },
+  {
+   "title": "Santoli: How the stock market lost its mojo instead of getting a normal year",
+   "gist": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
+   "source": "CNBC",
+   "at": "2026-12-15T12:24:43Z",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html"
+  },
+  {
    "title": "국고채 금리 하락…증시 하락에 위험회피 강화(종합)",
    "gist": "15일 국고채 금리는 위험자산 회피 심리에 하락했다.",
    "source": "연합뉴스",
    "at": "2026-12-15T08:00:18Z",
    "lang": "ko",
    "link": "https://www.yna.co.kr/view/AKR20261215157851008"
-  },
-  {
-   "title": "시총 100대 기업 75%, 한달새 목표주가 뚝",
-   "gist": "국내 증권사들이 최근 한 달 새 시가총액 상위 100대 기업 4곳 중 3곳의 목표주가를 낮춘 것으로 나타났다. 증시 변동성이 확대되는 가운데 증권가에서도 대형주에 대한 눈높이를 빠…",
-   "source": "매일경제",
-   "at": "2026-12-15T08:42:53Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12234918"
-  },
-  {
-   "title": "외국인 8거래일째 '매도 폭탄' … 코스피, 5000 내줬다 겨우 지켜",
-   "gist": "외국인 투자자가 10월 이후 두 달 반 만에 8거래일 연속 순매도세를 이어갔다. 이달 들어 누적 순매도 규모만 8조원에 육박하고 있다. 매물 압박으로 코스피는 장중 한때 5000선…",
-   "source": "매일경제",
-   "at": "2026-12-15T08:42:52Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12234917"
   }
  ],
  "strength": [
@@ -294,32 +294,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "+0.08%",
-   "chg_pct": 0.08,
+   "chg_text": "+0.25%",
+   "chg_pct": 0.25,
    "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "+0.08%",
-   "chg_pct": 0.08,
+   "chg_text": "+0.13%",
+   "chg_pct": 0.13,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.68%",
-   "chg_pct": -0.68,
+   "chg_text": "-0.66%",
+   "chg_pct": -0.66,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.19%",
-   "chg_pct": -2.19,
+   "chg_text": "-1.74%",
+   "chg_pct": -1.74,
    "note": ""
   }
  ],
@@ -327,12 +327,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.863% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.871% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
-   "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,339.34원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "text": "원·달러가 1,350원을 넘어서는지",
+   "note": "현재 1,343.00원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -345,5 +345,5 @@
   "코스피는 12/15 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1117
+ "collect_ms": 1101
 }
