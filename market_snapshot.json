@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T12:30:58Z",
+ "updated_at": "2026-12-15T13:33:51Z",
  "reason": "manual",
  "summary": "국내 증시가 차익 실현 매물에 밀렸습니다. 다만 유가 하락이 물가 부담을 낮추고 있습니다.",
  "numbers": [
@@ -18,36 +18,36 @@
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 23.8,
-   "value_text": "24",
-   "chg_text": "전주 대비 -5",
+   "value": 25.8,
+   "value_text": "26",
+   "chg_text": "전주 대비 -3",
    "chg_dir": "down",
-   "sub": "극단적 공포",
-   "asof": "2026-12-15T12:14:46+00:00",
+   "sub": "공포",
+   "asof": "2026-12-15T13:14:52+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1343.0,
-   "value_text": "1,343.00원",
-   "chg_text": "+1.42%",
+   "value": 1341.3,
+   "value_text": "1,341.30원",
+   "chg_text": "+1.29%",
    "chg_dir": "up",
-   "chg_pct": 1.42,
-   "chg": 18.78,
-   "asof": "2026-12-15T12:30:00Z",
+   "chg_pct": 1.29,
+   "chg": 17.08,
+   "asof": "2026-12-15T13:33:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.871,
-   "value_text": "4.871%",
-   "chg_text": "+1.2bp",
+   "value": 4.875,
+   "value_text": "4.875%",
+   "chg_text": "+1.6bp",
    "chg_dir": "up",
-   "chg_pct": 0.25,
-   "chg": 0.012,
-   "asof": "2026-12-15T12:30:25Z",
+   "chg_pct": 0.33,
+   "chg": 0.016,
+   "asof": "2026-12-15T13:33:40Z",
    "src": "CNBC"
   },
   {
@@ -65,14 +65,14 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 45550.41,
-   "value_text": "$45,550",
-   "chg_text": "-1.74%",
+   "value": 45688.47,
+   "value_text": "$45,688",
+   "chg_text": "-0.02%",
    "chg_dir": "down",
-   "chg_pct": -1.74,
-   "chg": -806.53,
-   "asof": "2026-12-15T12:30:00Z",
-   "src": "CNBC"
+   "chg_pct": -0.02,
+   "chg": -8.1706,
+   "asof": "2026-12-15T13:33:41Z",
+   "src": "Yahoo"
   }
  ],
  "extra": [
@@ -91,50 +91,50 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 77.01,
-   "value_text": "$77.01",
-   "chg_text": "-0.66%",
+   "value": 76.95,
+   "value_text": "$76.95",
+   "chg_text": "-0.74%",
    "chg_dir": "down",
-   "chg_pct": -0.66,
-   "chg": -0.51,
-   "asof": "2026-12-15T12:20:56Z",
+   "chg_pct": -0.74,
+   "chg": -0.57,
+   "asof": "2026-12-15T13:23:49Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3721.6,
-   "value_text": "$3,721.60",
-   "chg_text": "+0.87%",
+   "value": 3729.3,
+   "value_text": "$3,729.30",
+   "chg_text": "+1.08%",
    "chg_dir": "up",
-   "chg_pct": 0.87,
-   "chg": 32.0,
-   "asof": "2026-12-15T12:20:56Z",
+   "chg_pct": 1.08,
+   "chg": 39.7,
+   "asof": "2026-12-15T13:23:47Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 23.8,
-  "rating": "extreme fear",
-  "rating_ko": "극단적 공포",
+  "score": 25.8,
+  "rating": "fear",
+  "rating_ko": "공포",
   "prev_close": 23.9428571428571,
   "prev_week": 29.2857142857143,
   "prev_month": 37.3714285714286,
   "prev_year": 49.314285714285724,
-  "asof": "2026-12-15T12:14:46+00:00"
+  "asof": "2026-12-15T13:14:52+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
-   "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.06 보합권, VIX 23.59, 공포·탐욕 24(극단적 공포)."
+   "verdict": "보통",
+   "note": "달러 인덱스 106.02 보합권, VIX 23.51, 공포·탐욕 26(공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.871%(+1.2bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.875%(+1.6bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $77.01(-0.66%)."
+   "note": "WTI $76.95(-0.74%)."
   }
  ],
  "agenda": [
@@ -232,14 +232,22 @@
   }
  ],
  "top_news": {
-  "title": "[표] 코스피 지수선물·옵션 시세표(15일)-3",
-  "gist": "◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)…",
-  "source": "연합뉴스",
-  "at": "2026-12-15T07:31:05Z",
-  "lang": "ko",
-  "link": "https://www.yna.co.kr/view/AKR20261215155600008"
+  "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+  "gist": "Purchasing power has been a dominant economic theme, and gold and bitcoin both failed to preserve it in 2026.",
+  "source": "MarketWatch",
+  "at": "2026-12-15T12:30:00Z",
+  "lang": "en",
+  "link": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories"
  },
  "news": [
+  {
+   "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+   "gist": "Purchasing power has been a dominant economic theme, and gold and bitcoin both failed to preserve it in 2026.",
+   "source": "MarketWatch",
+   "at": "2026-12-15T12:30:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories"
+  },
   {
    "title": "[표] 코스피 지수선물·옵션 시세표(15일)-3",
    "gist": "◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)…",
@@ -249,12 +257,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261215155600008"
   },
   {
-   "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
-   "gist": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half.",
+   "title": "Stocks are in correction. A recession signal is close.",
+   "gist": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more.",
    "source": "MarketWatch",
-   "at": "2026-12-15T11:53:00Z",
+   "at": "2026-12-15T12:31:00Z",
    "lang": "en",
-   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories"
+   "link": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories"
   },
   {
    "title": "Santoli: How the stock market lost its mojo instead of getting a normal year",
@@ -263,14 +271,6 @@
    "at": "2026-12-15T12:24:43Z",
    "lang": "en",
    "link": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html"
-  },
-  {
-   "title": "국고채 금리 하락…증시 하락에 위험회피 강화(종합)",
-   "gist": "15일 국고채 금리는 위험자산 회피 심리에 하락했다.",
-   "source": "연합뉴스",
-   "at": "2026-12-15T08:00:18Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261215157851008"
   }
  ],
  "strength": [
@@ -294,32 +294,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "+0.25%",
-   "chg_pct": 0.25,
+   "chg_text": "+0.33%",
+   "chg_pct": 0.33,
    "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "+0.13%",
-   "chg_pct": 0.13,
+   "chg_text": "+0.10%",
+   "chg_pct": 0.1,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.66%",
-   "chg_pct": -0.66,
+   "chg_text": "-0.74%",
+   "chg_pct": -0.74,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "약",
-   "chg_text": "-1.74%",
-   "chg_pct": -1.74,
+   "state": "중립",
+   "chg_text": "-0.02%",
+   "chg_pct": -0.02,
    "note": ""
   }
  ],
@@ -327,17 +327,17 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.871% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.875% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,350원을 넘어서는지",
-   "note": "현재 1,343.00원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,341.30원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 35 위로 반등하는지",
-   "note": "현재 24(극단적 공포) — 바닥권 반등 여부를 봅니다"
+   "note": "현재 26(공포) — 바닥권 반등 여부를 봅니다"
   }
  ],
  "notes": [
@@ -345,5 +345,5 @@
   "코스피는 12/15 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1101
+ "collect_ms": 1319
 }
