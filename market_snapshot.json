@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-16T08:33:03Z",
+ "updated_at": "2026-12-16T09:30:56Z",
  "reason": "manual",
- "summary": "달러 강세가 위험자산 수요를 눌렀습니다. 다만 국내 증시 강세가 우호적입니다.",
+ "summary": "기술주 약세가 지수 발목을 잡았습니다.",
  "numbers": [
   {
    "key": "spx",
    "label": "S&P 500",
-   "value": 6893.46,
-   "value_text": "6,893.46",
-   "chg_text": "-1.30%",
-   "chg_dir": "down",
-   "chg_pct": -1.3,
-   "chg": -91.12,
-   "asof": "2026-12-15T21:00:00Z",
-   "src": "CNBC"
+   "value": null,
+   "value_text": "—",
+   "chg_text": "—",
+   "chg_dir": "flat",
+   "chg_pct": null,
+   "chg": null,
+   "asof": null,
+   "src": null
   },
   {
    "key": "fg",
@@ -23,7 +23,7 @@
    "chg_text": "전주 대비 -6",
    "chg_dir": "down",
    "sub": "극단적 공포",
-   "asof": "2026-12-16T08:16:16+00:00",
+   "asof": "2026-12-16T09:11:16+00:00",
    "src": "CNN"
   },
   {
@@ -41,6 +41,18 @@
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
+   "value": 4.839,
+   "value_text": "4.839%",
+   "chg_text": "보합",
+   "chg_dir": "flat",
+   "chg_pct": 0.0,
+   "chg": null,
+   "asof": "2026-12-16T09:30:47Z",
+   "src": "CNBC"
+  },
+  {
+   "key": "kospi",
+   "label": "코스피",
    "value": null,
    "value_text": "—",
    "chg_text": "—",
@@ -51,28 +63,16 @@
    "src": null
   },
   {
-   "key": "kospi",
-   "label": "코스피",
-   "value": 5039.69,
-   "value_text": "5,039.69",
-   "chg_text": "+0.59%",
-   "chg_dir": "up",
-   "chg_pct": 0.59,
-   "chg": 29.65,
-   "asof": "2026-12-16T06:30:40Z",
-   "src": "CNBC"
-  },
-  {
    "key": "btc",
    "label": "비트코인",
-   "value": 44476.335,
-   "value_text": "$44,476",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": "2026-12-16T08:33:03Z",
-   "src": "Coinbase"
+   "value": 43775.6,
+   "value_text": "$43,776",
+   "chg_text": "-3.15%",
+   "chg_dir": "down",
+   "chg_pct": -3.15,
+   "chg": -1423.37,
+   "asof": "2026-12-16T09:30:00Z",
+   "src": "CNBC"
   }
  ],
  "extra": [
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 76.54,
-   "value_text": "$76.54",
-   "chg_text": "+0.60%",
-   "chg_dir": "up",
-   "chg_pct": 0.6,
-   "chg": 0.46,
-   "asof": "2026-12-16T08:23:01Z",
-   "src": "CNBC"
+   "value": null,
+   "value_text": "—",
+   "chg_text": "—",
+   "chg_dir": "flat",
+   "chg_pct": null,
+   "chg": null,
+   "asof": null,
+   "src": null
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3691.4,
-   "value_text": "$3,691.40",
-   "chg_text": "-1.25%",
+   "value": 3680.7,
+   "value_text": "$3,680.70",
+   "chg_text": "-1.54%",
    "chg_dir": "down",
-   "chg_pct": -1.25,
-   "chg": -46.7,
-   "asof": "2026-12-16T08:23:00Z",
+   "chg_pct": -1.54,
+   "chg": -57.4,
+   "asof": "2026-12-16T09:20:50Z",
    "src": "CNBC"
   }
  ],
@@ -121,20 +121,20 @@
   "prev_week": 27.9142857142857,
   "prev_month": 31.0673189823875,
   "prev_year": 46.4,
-  "asof": "2026-12-16T08:16:16+00:00"
+  "asof": "2026-12-16T09:11:16+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.19(+0.44%)로 강세, VIX 24.40로 불안, 공포·탐욕 22(극단적 공포)."
+   "note": "VIX 24.12로 불안, 공포·탐욕 22(극단적 공포)."
   },
   {
    "key": "rates",
    "name": "금리",
-   "verdict": "보통",
-   "note": "미 10년물 금리를 수집하지 못했습니다."
+   "verdict": "부담 쪽",
+   "note": "미 10년물 4.839%(+0.0bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $76.54(+0.60%)."
+   "note": "WTI 유가를 수집하지 못했습니다."
   }
  ],
  "agenda": [
@@ -224,30 +224,14 @@
   }
  ],
  "top_news": {
-  "title": "코스피보단 코스닥, 대형주보단 중소형주?…증시 판도 바뀌나",
-  "gist": "코스피 4%대 내릴 때 코스닥 0.54%↑ 개인·외국인 코스닥서 4683억원 순매수 대형주 주춤한 사이 소형주 5.59% 뛰어코스피가 5000선 방어에 안간힘을 쓰는 사이 코스닥이…",
-  "source": "매일경제",
-  "at": "2026-12-16T05:25:35Z",
+  "title": "증시 반등에 국고채 금리 혼조…3년물 8개월만 최저(종합)",
+  "gist": "코스피가 하락 출발 후 장중 반등하면서 16일 국고채 금리는 혼조세를 나타냈다.",
+  "source": "연합뉴스",
+  "at": "2026-12-16T07:57:15Z",
   "lang": "ko",
-  "link": "https://www.mk.co.kr/news/stock/12235548"
+  "link": "https://www.yna.co.kr/view/AKR20261216153051008"
  },
  "news": [
-  {
-   "title": "코스피보단 코스닥, 대형주보단 중소형주?…증시 판도 바뀌나",
-   "gist": "코스피 4%대 내릴 때 코스닥 0.54%↑ 개인·외국인 코스닥서 4683억원 순매수 대형주 주춤한 사이 소형주 5.59% 뛰어코스피가 5000선 방어에 안간힘을 쓰는 사이 코스닥이…",
-   "source": "매일경제",
-   "at": "2026-12-16T05:25:35Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12235548"
-  },
-  {
-   "title": "“내년에도 반도체가 증시 주도”…토스증권, 2027년 전망 보고서 ‘QnA 2027’ 발간",
-   "gist": "내년 글로벌 증시에서는 인공지능(AI)에 얼마나 많은 돈을 쏟아붓느냐보다 투자한 만큼 얼마나 돈을 벌어들이느냐가 기업 가치를 가르는 핵심 잣대가 될 전망이다. 고금리 기조 속에 A…",
-   "source": "매일경제",
-   "at": "2026-12-16T04:47:00Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12235513"
-  },
   {
    "title": "증시 반등에 국고채 금리 혼조…3년물 8개월만 최저(종합)",
    "gist": "코스피가 하락 출발 후 장중 반등하면서 16일 국고채 금리는 혼조세를 나타냈다.",
@@ -263,67 +247,83 @@
    "at": "2026-12-16T07:30:50Z",
    "lang": "ko",
    "link": "https://www.yna.co.kr/view/AKR20261216150700008"
+  },
+  {
+   "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+   "gist": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+   "source": "CNBC",
+   "at": "2026-12-16T07:34:44Z",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+  },
+  {
+   "title": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]",
+   "gist": "최재원의 마켓워치코스피가 15일 이달 들어 처음으로 장중 5000선 아래로 하락했다. 인공지능(AI) 산업의 자금 조달 우려와 경기 침체 가능성이 맞물린 상황에서 SK하이닉스의 자…",
+   "source": "매일경제",
+   "at": "2026-12-16T08:59:19Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12235951"
   }
  ],
  "strength": [
   {
    "key": "us_stock",
    "name": "미국주식",
-   "state": "약",
-   "chg_text": "-1.30%",
-   "chg_pct": -1.3,
+   "state": "보합",
+   "chg_text": "—",
    "note": ""
   },
   {
    "key": "kr_stock",
    "name": "국내주식",
-   "state": "강",
-   "chg_text": "+0.59%",
-   "chg_pct": 0.59,
+   "state": "보합",
+   "chg_text": "—",
    "note": ""
   },
   {
    "key": "us_bond",
    "name": "미국채",
+   "state": "중립",
+   "chg_text": "+0.00%",
+   "chg_pct": 0.0,
+   "note": "금리 상승 · 중립"
+  },
+  {
+   "key": "dollar",
+   "name": "달러",
    "state": "보합",
    "chg_text": "—",
    "note": ""
   },
   {
-   "key": "dollar",
-   "name": "달러",
-   "state": "강",
-   "chg_text": "+0.44%",
-   "chg_pct": 0.44,
-   "note": "달러 강세"
-  },
-  {
    "key": "commodity",
    "name": "원자재",
-   "state": "강",
-   "chg_text": "+0.60%",
-   "chg_pct": 0.6,
+   "state": "보합",
+   "chg_text": "—",
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "보합",
-   "chg_text": "—",
+   "state": "약",
+   "chg_text": "-3.15%",
+   "chg_pct": -3.15,
    "note": ""
   }
  ],
  "checklist": [
+  {
+   "id": "1",
+   "text": "미 10년물이 4.80% 아래로 내려오는지",
+   "note": "현재 4.839% — 금리 하락은 성장주에 우호적입니다"
+  },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 35 위로 반등하는지",
    "note": "현재 22(극단적 공포) — 바닥권 반등 여부를 봅니다"
   }
  ],
- "notes": [
-  "미국 정규장 개장 전이라 미국 지수·채권 ETF는 12/15 종가 기준입니다.",
-  "코스피는 12/16 장 마감 기준입니다."
- ],
+ "notes": [],
  "fallbacks": [],
- "collect_ms": 1249
+ "collect_ms": 1197
 }
