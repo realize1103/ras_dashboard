@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T11:31:35Z",
+ "updated_at": "2026-12-16T12:33:55Z",
  "reason": "manual",
  "summary": "달러 강세가 위험자산 수요를 눌렀습니다. 다만 국내 증시 강세가 우호적입니다.",
  "numbers": [
@@ -23,31 +23,31 @@
    "chg_text": "전주 대비 -6",
    "chg_dir": "down",
    "sub": "극단적 공포",
-   "asof": "2026-12-16T11:11:31+00:00",
+   "asof": "2026-12-16T12:16:31+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1354.68,
-   "value_text": "1,354.68원",
-   "chg_text": "+1.12%",
+   "value": 1352.74,
+   "value_text": "1,352.74원",
+   "chg_text": "+0.97%",
    "chg_dir": "up",
-   "chg_pct": 1.12,
-   "chg": 14.98,
-   "asof": "2026-12-16T11:31:00Z",
+   "chg_pct": 0.97,
+   "chg": 13.04,
+   "asof": "2026-12-16T12:33:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.845,
-   "value_text": "4.845%",
-   "chg_text": "+0.6bp",
+   "value": 4.869,
+   "value_text": "4.869%",
+   "chg_text": "+3.0bp",
    "chg_dir": "up",
-   "chg_pct": 0.12,
-   "chg": 0.006,
-   "asof": "2026-12-16T11:31:33Z",
+   "chg_pct": 0.62,
+   "chg": 0.03,
+   "asof": "2026-12-16T12:33:55Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 43981.16,
-   "value_text": "$43,981",
-   "chg_text": "-2.69%",
+   "value": 44261.83,
+   "value_text": "$44,262",
+   "chg_text": "-2.07%",
    "chg_dir": "down",
-   "chg_pct": -2.69,
-   "chg": -1217.81,
-   "asof": "2026-12-16T11:31:00Z",
+   "chg_pct": -2.07,
+   "chg": -937.14,
+   "asof": "2026-12-16T12:33:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 76.94,
-   "value_text": "$76.94",
-   "chg_text": "+1.13%",
+   "value": 77.26,
+   "value_text": "$77.26",
+   "chg_text": "+1.55%",
    "chg_dir": "up",
-   "chg_pct": 1.13,
-   "chg": 0.86,
-   "asof": "2026-12-16T11:21:26Z",
+   "chg_pct": 1.55,
+   "chg": 1.18,
+   "asof": "2026-12-16T12:23:50Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3671.9,
-   "value_text": "$3,671.90",
-   "chg_text": "-1.77%",
+   "value": 3674.8,
+   "value_text": "$3,674.80",
+   "chg_text": "-1.69%",
    "chg_dir": "down",
-   "chg_pct": -1.77,
-   "chg": -66.2,
-   "asof": "2026-12-16T11:21:31Z",
+   "chg_pct": -1.69,
+   "chg": -63.3,
+   "asof": "2026-12-16T12:23:48Z",
    "src": "CNBC"
   }
  ],
@@ -121,20 +121,20 @@
   "prev_week": 27.9142857142857,
   "prev_month": 31.0673189823875,
   "prev_year": 46.4,
-  "asof": "2026-12-16T11:11:31+00:00"
+  "asof": "2026-12-16T12:16:31+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.33(+0.58%)로 강세, VIX 24.59로 불안, 공포·탐욕 22(극단적 공포)."
+   "note": "달러 인덱스 106.35(+0.60%)로 강세, VIX 24.24로 불안, 공포·탐욕 22(극단적 공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.845%(+0.6bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.869%(+3.0bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -145,8 +145,8 @@
   {
    "key": "oil",
    "name": "유가",
-   "verdict": "보통",
-   "note": "WTI $76.94(+1.13%)."
+   "verdict": "부담 쪽",
+   "note": "WTI $77.26(+1.55%), 상승 압력."
   }
  ],
  "agenda": [
@@ -249,20 +249,20 @@
    "link": "https://www.yna.co.kr/view/AKR20261216150700008"
   },
   {
-   "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-   "gist": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-   "source": "CNBC",
-   "at": "2026-12-16T10:12:03Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
-  },
-  {
    "title": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]",
    "gist": "최재원의 마켓워치코스피가 15일 이달 들어 처음으로 장중 5000선 아래로 하락했다. 인공지능(AI) 산업의 자금 조달 우려와 경기 침체 가능성이 맞물린 상황에서 SK하이닉스의 자…",
    "source": "매일경제",
    "at": "2026-12-16T08:59:19Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12235951"
+  },
+  {
+   "title": "이틀간 ‘삼전닉스’ 2.5조 던진 외국인, 오히려 반도체 ETF는 샀다…왜?",
+   "gist": "외국인 투자자들이 이틀간 삼성전자와 SK하이닉스를 2조5000억원 가까이 순매도하면서도 반도체 관련 상장지수펀드(ETF)는 사들인 것으로 나타났다. 16일 한국거래소와 코스콤 CH…",
+   "source": "매일경제",
+   "at": "2026-12-16T08:03:59Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12235744"
   }
  ],
  "strength": [
@@ -285,33 +285,33 @@
   {
    "key": "us_bond",
    "name": "미국채",
-   "state": "중립",
-   "chg_text": "+0.12%",
-   "chg_pct": 0.12,
-   "note": "금리 상승 · 중립"
+   "state": "약",
+   "chg_text": "+0.62%",
+   "chg_pct": 0.62,
+   "note": "금리 상승 · 약"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "강",
-   "chg_text": "+0.58%",
-   "chg_pct": 0.58,
+   "chg_text": "+0.60%",
+   "chg_pct": 0.6,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+1.13%",
-   "chg_pct": 1.13,
+   "chg_text": "+1.55%",
+   "chg_pct": 1.55,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.69%",
-   "chg_pct": -2.69,
+   "chg_text": "-2.07%",
+   "chg_pct": -2.07,
    "note": ""
   }
  ],
@@ -319,12 +319,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.845% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.869% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,360원을 넘어서는지",
-   "note": "현재 1,354.68원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,352.74원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -337,5 +337,5 @@
   "코스피는 12/16 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1235
+ "collect_ms": 1240
 }
