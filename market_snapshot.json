@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T10:31:07Z",
+ "updated_at": "2026-12-16T11:31:35Z",
  "reason": "manual",
  "summary": "달러 강세가 위험자산 수요를 눌렀습니다. 다만 국내 증시 강세가 우호적입니다.",
  "numbers": [
@@ -23,32 +23,32 @@
    "chg_text": "전주 대비 -6",
    "chg_dir": "down",
    "sub": "극단적 공포",
-   "asof": "2026-12-16T10:11:31+00:00",
+   "asof": "2026-12-16T11:11:31+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 1354.68,
+   "value_text": "1,354.68원",
+   "chg_text": "+1.12%",
+   "chg_dir": "up",
+   "chg_pct": 1.12,
+   "chg": 14.98,
+   "asof": "2026-12-16T11:31:00Z",
+   "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 4.845,
+   "value_text": "4.845%",
+   "chg_text": "+0.6bp",
+   "chg_dir": "up",
+   "chg_pct": 0.12,
+   "chg": 0.006,
+   "asof": "2026-12-16T11:31:33Z",
+   "src": "CNBC"
   },
   {
    "key": "kospi",
@@ -59,20 +59,20 @@
    "chg_dir": "up",
    "chg_pct": 0.59,
    "chg": 29.65,
-   "asof": "2026-12-16T06:30:40Z",
+   "asof": "2026-12-16T11:05:40Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 43694.395,
-   "value_text": "$43,694",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": "2026-12-16T10:31:07Z",
-   "src": "Coinbase"
+   "value": 43981.16,
+   "value_text": "$43,981",
+   "chg_text": "-2.69%",
+   "chg_dir": "down",
+   "chg_pct": -2.69,
+   "chg": -1217.81,
+   "asof": "2026-12-16T11:31:00Z",
+   "src": "CNBC"
   }
  ],
  "extra": [
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 76.47,
-   "value_text": "$76.47",
-   "chg_text": "+0.51%",
+   "value": 76.94,
+   "value_text": "$76.94",
+   "chg_text": "+1.13%",
    "chg_dir": "up",
-   "chg_pct": 0.51,
-   "chg": 0.39,
-   "asof": "2026-12-16T10:20:58Z",
+   "chg_pct": 1.13,
+   "chg": 0.86,
+   "asof": "2026-12-16T11:21:26Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3676.7,
-   "value_text": "$3,676.70",
-   "chg_text": "-1.64%",
+   "value": 3671.9,
+   "value_text": "$3,671.90",
+   "chg_text": "-1.77%",
    "chg_dir": "down",
-   "chg_pct": -1.64,
-   "chg": -61.4,
-   "asof": "2026-12-16T10:21:05Z",
+   "chg_pct": -1.77,
+   "chg": -66.2,
+   "asof": "2026-12-16T11:21:31Z",
    "src": "CNBC"
   }
  ],
@@ -121,20 +121,20 @@
   "prev_week": 27.9142857142857,
   "prev_month": 31.0673189823875,
   "prev_year": 46.4,
-  "asof": "2026-12-16T10:11:31+00:00"
+  "asof": "2026-12-16T11:11:31+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.26(+0.51%)로 강세, VIX 24.60로 불안, 공포·탐욕 22(극단적 공포)."
+   "note": "달러 인덱스 106.33(+0.58%)로 강세, VIX 24.59로 불안, 공포·탐욕 22(극단적 공포)."
   },
   {
    "key": "rates",
    "name": "금리",
-   "verdict": "보통",
-   "note": "미 10년물 금리를 수집하지 못했습니다."
+   "verdict": "부담 쪽",
+   "note": "미 10년물 4.845%(+0.6bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $76.47(+0.51%)."
+   "note": "WTI $76.94(+1.13%)."
   }
  ],
  "agenda": [
@@ -285,35 +285,47 @@
   {
    "key": "us_bond",
    "name": "미국채",
-   "state": "보합",
-   "chg_text": "—",
-   "note": ""
+   "state": "중립",
+   "chg_text": "+0.12%",
+   "chg_pct": 0.12,
+   "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "강",
-   "chg_text": "+0.51%",
-   "chg_pct": 0.51,
+   "chg_text": "+0.58%",
+   "chg_pct": 0.58,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+0.51%",
-   "chg_pct": 0.51,
+   "chg_text": "+1.13%",
+   "chg_pct": 1.13,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "보합",
-   "chg_text": "—",
+   "state": "약",
+   "chg_text": "-2.69%",
+   "chg_pct": -2.69,
    "note": ""
   }
  ],
  "checklist": [
+  {
+   "id": "1",
+   "text": "미 10년물이 4.80% 아래로 내려오는지",
+   "note": "현재 4.845% — 금리 하락은 성장주에 우호적입니다"
+  },
+  {
+   "id": "2",
+   "text": "원·달러가 1,360원을 넘어서는지",
+   "note": "현재 1,354.68원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+  },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 35 위로 반등하는지",
@@ -325,5 +337,5 @@
   "코스피는 12/16 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1114
+ "collect_ms": 1235
 }
