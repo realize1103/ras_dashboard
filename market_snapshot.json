@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:31:16Z",
+ "updated_at": "2026-12-17T22:31:58Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 유가 상승이 물가 부담으로 남아 있습니다.",
  "numbers": [
@@ -12,7 +12,7 @@
    "chg_dir": "up",
    "chg_pct": 3.19,
    "chg": 222.52,
-   "asof": "2026-12-17T21:20:00Z",
+   "asof": "2026-12-17T22:04:54Z",
    "src": "CNBC"
   },
   {
@@ -23,19 +23,19 @@
    "chg_text": "전주 대비 +8",
    "chg_dir": "up",
    "sub": "공포",
-   "asof": "2026-12-17T21:19:08+00:00",
+   "asof": "2026-12-17T22:14:01+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1339.46,
-   "value_text": "1,339.46원",
-   "chg_text": "-1.12%",
-   "chg_dir": "down",
-   "chg_pct": -1.12,
-   "chg": -15.23,
-   "asof": "2026-12-17T21:31:00Z",
+   "value": 1339.9,
+   "value_text": "1,339.90원",
+   "chg_text": "0.00%",
+   "chg_dir": "flat",
+   "chg_pct": 0.0,
+   "chg": 0.05,
+   "asof": "2026-12-17T22:31:00Z",
    "src": "CNBC"
   },
   {
@@ -47,7 +47,7 @@
    "chg_dir": "up",
    "chg_pct": 1.92,
    "chg": 0.094,
-   "asof": "2026-12-17T21:30:27Z",
+   "asof": "2026-12-17T22:04:35Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 45954.6,
-   "value_text": "$45,955",
-   "chg_text": "+4.61%",
-   "chg_dir": "up",
-   "chg_pct": 4.61,
-   "chg": 2026.89,
-   "asof": "2026-12-17T21:31:00Z",
+   "value": 45576.51,
+   "value_text": "$45,577",
+   "chg_text": "-0.77%",
+   "chg_dir": "down",
+   "chg_pct": -0.77,
+   "chg": -354.97,
+   "asof": "2026-12-17T22:31:00Z",
    "src": "CNBC"
   }
  ],
@@ -85,31 +85,31 @@
    "chg_dir": "up",
    "chg_pct": 4.14,
    "chg": 971.677,
-   "asof": "2026-12-17T21:31:16Z",
+   "asof": "2026-12-17T22:15:59Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 81.2,
-   "value_text": "$81.20",
-   "chg_text": "+3.65%",
+   "value": 81.17,
+   "value_text": "$81.17",
+   "chg_text": "+3.61%",
    "chg_dir": "up",
-   "chg_pct": 3.65,
-   "chg": 2.86,
-   "asof": "2026-12-17T21:21:02Z",
+   "chg_pct": 3.61,
+   "chg": 2.83,
+   "asof": "2026-12-17T21:59:59Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3720.8,
-   "value_text": "$3,720.80",
-   "chg_text": "+2.25%",
+   "value": 3714.2,
+   "value_text": "$3,714.20",
+   "chg_text": "+2.07%",
    "chg_dir": "up",
-   "chg_pct": 2.25,
-   "chg": 82.0,
-   "asof": "2026-12-17T21:21:00Z",
+   "chg_pct": 2.07,
+   "chg": 75.4,
+   "asof": "2026-12-17T21:59:59Z",
    "src": "CNBC"
   }
  ],
@@ -121,14 +121,14 @@
   "prev_week": 24.4857142857143,
   "prev_month": 25.9505791505792,
   "prev_year": 37.68571428571429,
-  "asof": "2026-12-17T21:19:08+00:00"
+  "asof": "2026-12-17T22:14:01+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 106.06(-0.52%)로 약세, VIX 20.38, 공포·탐욕 32(공포)."
+   "note": "달러 인덱스 106.05(-0.53%)로 약세, VIX 20.38, 공포·탐욕 32(공포)."
   },
   {
    "key": "rates",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $81.20(+3.65%), 상승 압력."
+   "note": "WTI $81.17(+3.61%), 상승 압력."
   }
  ],
  "agenda": [
@@ -200,21 +200,21 @@
   }
  ],
  "top_news": {
-  "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑",
+  "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합)",
   "gist": "임수정 특파원 = 인공지능(AI) 관련 반도체주가 이틀째 급등세를 이어가면서 뉴욕증시 3대 지수가 17일(현지시간) 일제히 큰…",
   "source": "연합뉴스",
-  "at": "2026-12-17T21:10:35Z",
+  "at": "2026-12-17T21:56:12Z",
   "lang": "ko",
-  "link": "https://www.yna.co.kr/view/AKR20261218011900072"
+  "link": "https://www.yna.co.kr/view/AKR20261218011951072"
  },
  "news": [
   {
-   "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑",
+   "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합)",
    "gist": "임수정 특파원 = 인공지능(AI) 관련 반도체주가 이틀째 급등세를 이어가면서 뉴욕증시 3대 지수가 17일(현지시간) 일제히 큰…",
    "source": "연합뉴스",
-   "at": "2026-12-17T21:10:35Z",
+   "at": "2026-12-17T21:56:12Z",
    "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261218011900072"
+   "link": "https://www.yna.co.kr/view/AKR20261218011951072"
   },
   {
    "title": "[코스피·코스닥 전 거래일(17일) 주요공시]",
@@ -233,12 +233,12 @@
    "link": "https://www.mk.co.kr/news/stock/12237217"
   },
   {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "gist": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-   "source": "CNBC",
-   "at": "2026-12-17T19:40:59Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+   "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
+   "gist": "국내 증시가 미국발 반도체 훈풍에 힘입어 2거래일 연속 상승했다. 반도체 대형주, 보안 관련주가 상승을 주도한 가운데 외국인 투자자들은 10거래일 연속 순매도를 이어가며 주가 상승…",
+   "source": "매일경제",
+   "at": "2026-12-17T08:33:27Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12236984"
   }
  ],
  "strength": [
@@ -270,24 +270,24 @@
    "key": "dollar",
    "name": "달러",
    "state": "약",
-   "chg_text": "-0.52%",
-   "chg_pct": -0.52,
+   "chg_text": "-0.53%",
+   "chg_pct": -0.53,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+3.65%",
-   "chg_pct": 3.65,
+   "chg_text": "+3.61%",
+   "chg_pct": 3.61,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "강",
-   "chg_text": "+4.61%",
-   "chg_pct": 4.61,
+   "state": "약",
+   "chg_text": "-0.77%",
+   "chg_pct": -0.77,
    "note": ""
   }
  ],
@@ -299,8 +299,8 @@
   },
   {
    "id": "2",
-   "text": "원·달러가 1,330원 아래로 더 내려가는지",
-   "note": "현재 1,339.46원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "text": "원·달러가 1,340원을 넘어서는지",
+   "note": "현재 1,339.90원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -312,5 +312,5 @@
   "코스피는 12/18 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1263
+ "collect_ms": 1145
 }
