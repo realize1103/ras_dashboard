@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T09:30:58Z",
+ "updated_at": "2026-12-17T10:31:17Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 유가 상승이 물가 부담으로 남아 있습니다.",
  "numbers": [
@@ -23,32 +23,32 @@
    "chg_text": "전주 대비 -2",
    "chg_dir": "down",
    "sub": "극단적 공포",
-   "asof": "2026-12-17T09:13:01+00:00",
+   "asof": "2026-12-17T10:13:16+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1345.92,
-   "value_text": "1,345.92원",
-   "chg_text": "-0.65%",
+   "value": 1345.74,
+   "value_text": "1,345.74원",
+   "chg_text": "-0.66%",
    "chg_dir": "down",
-   "chg_pct": -0.65,
-   "chg": -8.77,
-   "asof": "2026-12-17T09:30:00Z",
+   "chg_pct": -0.66,
+   "chg": -8.95,
+   "asof": "2026-12-17T10:31:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.895,
-   "value_text": "4.895%",
-   "chg_text": "+5.6bp",
+   "value": 4.943,
+   "value_text": "4.943%",
+   "chg_text": "+4.8bp",
    "chg_dir": "up",
-   "chg_pct": 1.16,
-   "chg": 0.056,
-   "asof": "2026-12-16T19:59:55Z",
-   "src": "Yahoo"
+   "chg_pct": 0.98,
+   "chg": 0.048,
+   "asof": "2026-12-17T10:31:06Z",
+   "src": "CNBC"
   },
   {
    "key": "kospi",
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 45013.63,
-   "value_text": "$45,014",
-   "chg_text": "+2.47%",
+   "value": 45470.68,
+   "value_text": "$45,471",
+   "chg_text": "+3.51%",
    "chg_dir": "up",
-   "chg_pct": 2.47,
-   "chg": 1085.92,
-   "asof": "2026-12-17T09:30:00Z",
+   "chg_pct": 3.51,
+   "chg": 1542.97,
+   "asof": "2026-12-17T10:31:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 79.84,
-   "value_text": "$79.84",
-   "chg_text": "+1.91%",
+   "value": 79.81,
+   "value_text": "$79.81",
+   "chg_text": "+1.88%",
    "chg_dir": "up",
-   "chg_pct": 1.91,
-   "chg": 1.5,
-   "asof": "2026-12-17T09:19:09Z",
+   "chg_pct": 1.88,
+   "chg": 1.47,
+   "asof": "2026-12-17T10:21:03Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3698.6,
-   "value_text": "$3,698.60",
-   "chg_text": "+1.64%",
+   "value": 3704.4,
+   "value_text": "$3,704.40",
+   "chg_text": "+1.80%",
    "chg_dir": "up",
-   "chg_pct": 1.64,
-   "chg": 59.8,
-   "asof": "2026-12-17T09:20:44Z",
+   "chg_pct": 1.8,
+   "chg": 65.6,
+   "asof": "2026-12-17T10:21:12Z",
    "src": "CNBC"
   }
  ],
@@ -121,20 +121,20 @@
   "prev_week": 24.4857142857143,
   "prev_month": 25.9505791505792,
   "prev_year": 37.68571428571429,
-  "asof": "2026-12-17T09:13:01+00:00"
+  "asof": "2026-12-17T10:13:16+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "보통",
-   "note": "달러 인덱스 106.25(-0.35%)로 약세, VIX 22.23, 공포·탐욕 23(극단적 공포)."
+   "note": "달러 인덱스 106.28(-0.32%)로 약세, VIX 21.89, 공포·탐욕 23(극단적 공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.895%(+5.6bp), 절대 수준이 높아 밸류에이션 부담, 금리 상승 압력."
+   "note": "미 10년물 4.943%(+4.8bp), 절대 수준이 높아 밸류에이션 부담, 금리 상승 압력."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $79.84(+1.91%), 상승 압력."
+   "note": "WTI $79.81(+1.88%), 상승 압력."
   }
  ],
  "agenda": [
@@ -233,12 +233,12 @@
    "link": "https://www.mk.co.kr/news/stock/12236984"
   },
   {
-   "title": "[표] 코스피 지수선물·옵션 시세표(17일)-3",
-   "gist": "◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)…",
-   "source": "연합뉴스",
-   "at": "2026-12-17T07:31:04Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261217156400008"
+   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "gist": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have rai…",
+   "source": "MarketWatch",
+   "at": "2026-12-17T09:51:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories"
   },
   {
    "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
@@ -249,12 +249,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261217174400008"
   },
   {
-   "title": "올해 자사주 산 임원들…10명 중 7명 손실 봤다",
-   "gist": "올해 자사주를 사들인 코스피 상장사 임원 10명 중 7명이 평가손실을 기록한 것으로 나타났다. 기업 임원은 누구보다 기업의 경영 상황과 실적 전망에 대해 가장 밝은 이들이다.",
-   "source": "매일경제",
-   "at": "2026-12-17T08:33:26Z",
+   "title": "4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상(종합)",
+   "gist": "KB국민은행, 신한은행, 하나은행에 이어 우리은행에서도 해킹에 따른 개인정보 유출 사고가 발생하면서 국…",
+   "source": "연합뉴스",
+   "at": "2026-12-17T08:13:54Z",
    "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12236982"
+   "link": "https://www.yna.co.kr/view/AKR20261217145451002"
   }
  ],
  "strength": [
@@ -278,32 +278,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "약",
-   "chg_text": "+1.16%",
-   "chg_pct": 1.16,
+   "chg_text": "+0.98%",
+   "chg_pct": 0.98,
    "note": "금리 상승 · 약"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "약",
-   "chg_text": "-0.35%",
-   "chg_pct": -0.35,
+   "chg_text": "-0.32%",
+   "chg_pct": -0.32,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+1.91%",
-   "chg_pct": 1.91,
+   "chg_text": "+1.88%",
+   "chg_pct": 1.88,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+2.47%",
-   "chg_pct": 2.47,
+   "chg_text": "+3.51%",
+   "chg_pct": 3.51,
    "note": ""
   }
  ],
@@ -311,12 +311,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.895% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.943% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,340원 아래로 더 내려가는지",
-   "note": "현재 1,345.92원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,345.74원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -329,5 +329,5 @@
   "코스피는 12/17 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1234
+ "collect_ms": 1256
 }
