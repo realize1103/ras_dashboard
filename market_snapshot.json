@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T04:30:50Z",
+ "updated_at": "2026-12-17T05:32:36Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 유가 상승이 물가 부담으로 남아 있습니다.",
  "numbers": [
@@ -12,7 +12,7 @@
    "chg_dir": "up",
    "chg_pct": 1.17,
    "chg": 80.62,
-   "asof": "2026-12-16T21:36:38Z",
+   "asof": "2026-12-16T21:00:00Z",
    "src": "CNBC"
   },
   {
@@ -29,49 +29,49 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1350.13,
-   "value_text": "1,350.13원",
-   "chg_text": "-0.34%",
+   "value": 1348.7,
+   "value_text": "1,348.70원",
+   "chg_text": "-0.44%",
    "chg_dir": "down",
-   "chg_pct": -0.34,
-   "chg": -4.56,
-   "asof": "2026-12-17T04:30:00Z",
+   "chg_pct": -0.44,
+   "chg": -5.99,
+   "asof": "2026-12-17T05:32:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.935,
-   "value_text": "4.935%",
-   "chg_text": "+4.0bp",
+   "value": 4.931,
+   "value_text": "4.931%",
+   "chg_text": "+3.6bp",
    "chg_dir": "up",
-   "chg_pct": 0.82,
-   "chg": 0.04,
-   "asof": "2026-12-17T04:29:46Z",
+   "chg_pct": 0.74,
+   "chg": 0.036,
+   "asof": "2026-12-17T05:32:35Z",
    "src": "CNBC"
   },
   {
    "key": "kospi",
    "label": "코스피",
-   "value": 5130.24,
-   "value_text": "5,130.24",
-   "chg_text": "+1.80%",
+   "value": 5114.64,
+   "value_text": "5,114.64",
+   "chg_text": "+1.49%",
    "chg_dir": "up",
-   "chg_pct": 1.8,
-   "chg": 90.55,
-   "asof": "2026-12-17T04:10:50Z",
+   "chg_pct": 1.49,
+   "chg": 74.95,
+   "asof": "2026-12-17T05:12:30Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 45014.74,
-   "value_text": "$45,015",
-   "chg_text": "+2.47%",
+   "value": 45062.66,
+   "value_text": "$45,063",
+   "chg_text": "+2.58%",
    "chg_dir": "up",
-   "chg_pct": 2.47,
-   "chg": 1087.03,
-   "asof": "2026-12-17T04:30:00Z",
+   "chg_pct": 2.58,
+   "chg": 1134.95,
+   "asof": "2026-12-17T05:32:00Z",
    "src": "CNBC"
   }
  ],
@@ -85,31 +85,31 @@
    "chg_dir": "up",
    "chg_pct": 1.48,
    "chg": 342.072,
-   "asof": "2026-12-16T22:15:59Z",
+   "asof": "2026-12-16T21:00:00Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 79.91,
-   "value_text": "$79.91",
-   "chg_text": "+2.00%",
+   "value": 79.98,
+   "value_text": "$79.98",
+   "chg_text": "+2.09%",
    "chg_dir": "up",
-   "chg_pct": 2.0,
-   "chg": 1.57,
-   "asof": "2026-12-17T04:20:35Z",
-   "src": "Yahoo"
+   "chg_pct": 2.09,
+   "chg": 1.64,
+   "asof": "2026-12-17T05:22:31Z",
+   "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3701.9,
-   "value_text": "$3,701.90",
-   "chg_text": "+1.73%",
+   "value": 3700.8,
+   "value_text": "$3,700.80",
+   "chg_text": "+1.70%",
    "chg_dir": "up",
-   "chg_pct": 1.73,
-   "chg": 63.1,
-   "asof": "2026-12-17T04:20:48Z",
+   "chg_pct": 1.7,
+   "chg": 62.0,
+   "asof": "2026-12-17T05:22:27Z",
    "src": "CNBC"
   }
  ],
@@ -128,13 +128,13 @@
    "key": "liquidity",
    "name": "유동성",
    "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.50 보합권, VIX 23.77, 공포·탐욕 23(극단적 공포)."
+   "note": "달러 인덱스 106.49 보합권, VIX 23.77, 공포·탐욕 23(극단적 공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.935%(+4.0bp), 절대 수준이 높아 밸류에이션 부담, 금리 상승 압력."
+   "note": "미 10년물 4.931%(+3.6bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $79.91(+2.00%), 상승 압력."
+   "note": "WTI $79.98(+2.09%), 상승 압력."
   }
  ],
  "agenda": [
@@ -216,14 +216,22 @@
   }
  ],
  "top_news": {
-  "title": "트럼프 “中에 더 많은 반도체 수출 용의”ㅣ국내 첫 무인택시, 서울에서 운행ㅣ홍성용의 매일, 경제읽기",
-  "gist": "삼성전자와 에스케이하이닉스 단일종목 레버리지 상장지수펀드 투자자 전원이 손실 구간에 빠졌습니다. 수익을 내고 있는 사람이 단 한 명도 없다는 뜻입니다. 지난 14일 기준 국내 14…",
+  "title": "“한국 개미들, 세계서 가장 화끈”…59조 움직이는 남자가 꼽은 종목은",
+  "gist": "지수개발 Indxx 센 샤르마 CEO 반도체상장지수ETF로 한국공략 “변동장세에서는 지수투자 중요 AI 이어 헬스케어와 구리 유망해”전 세계 시장에 걸쳐 450억달러(약 59조4…",
   "source": "매일경제",
-  "at": "2026-12-17T01:42:41Z",
+  "at": "2026-12-17T05:18:30Z",
   "lang": "ko",
-  "link": "https://www.mk.co.kr/news/economy/12236480"
+  "link": "https://www.mk.co.kr/news/stock/12236635"
  },
  "news": [
+  {
+   "title": "“한국 개미들, 세계서 가장 화끈”…59조 움직이는 남자가 꼽은 종목은",
+   "gist": "지수개발 Indxx 센 샤르마 CEO 반도체상장지수ETF로 한국공략 “변동장세에서는 지수투자 중요 AI 이어 헬스케어와 구리 유망해”전 세계 시장에 걸쳐 450억달러(약 59조4…",
+   "source": "매일경제",
+   "at": "2026-12-17T05:18:30Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12236635"
+  },
   {
    "title": "트럼프 “中에 더 많은 반도체 수출 용의”ㅣ국내 첫 무인택시, 서울에서 운행ㅣ홍성용의 매일, 경제읽기",
    "gist": "삼성전자와 에스케이하이닉스 단일종목 레버리지 상장지수펀드 투자자 전원이 손실 구간에 빠졌습니다. 수익을 내고 있는 사람이 단 한 명도 없다는 뜻입니다. 지난 14일 기준 국내 14…",
@@ -241,20 +249,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261217089000009"
   },
   {
-   "title": "코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",
-   "gist": "코스피가 17일 장중 2% 안팎의 상승세를 보이며 5,100대에서 등락하고 있다.",
+   "title": "반도체 호황에 충남 수출 2천200억달러 넘어…역대 최대",
+   "gist": "전세계적인 인공지능(AI) 투자 확대에 따른 반도체 수출 호조에 힘입어 충남지역 수출액이 역대 최대치를 기록했…",
    "source": "연합뉴스",
-   "at": "2026-12-17T02:17:31Z",
+   "at": "2026-12-17T05:08:01Z",
    "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261217086400008"
-  },
-  {
-   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-   "gist": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI inves…",
-   "source": "MarketWatch",
-   "at": "2026-12-16T22:48:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories"
+   "link": "https://www.yna.co.kr/view/AKR20261217113600063"
   }
  ],
  "strength": [
@@ -270,40 +270,40 @@
    "key": "kr_stock",
    "name": "국내주식",
    "state": "강",
-   "chg_text": "+1.80%",
-   "chg_pct": 1.8,
+   "chg_text": "+1.49%",
+   "chg_pct": 1.49,
    "note": ""
   },
   {
    "key": "us_bond",
    "name": "미국채",
    "state": "약",
-   "chg_text": "+0.82%",
-   "chg_pct": 0.82,
+   "chg_text": "+0.74%",
+   "chg_pct": 0.74,
    "note": "금리 상승 · 약"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.11%",
-   "chg_pct": -0.11,
+   "chg_text": "-0.12%",
+   "chg_pct": -0.12,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+2.00%",
-   "chg_pct": 2.0,
+   "chg_text": "+2.09%",
+   "chg_pct": 2.09,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+2.47%",
-   "chg_pct": 2.47,
+   "chg_text": "+2.58%",
+   "chg_pct": 2.58,
    "note": ""
   }
  ],
@@ -311,12 +311,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.935% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.931% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
-   "text": "원·달러가 1,350원 아래로 더 내려가는지",
-   "note": "현재 1,350.13원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "text": "원·달러가 1,340원 아래로 더 내려가는지",
+   "note": "현재 1,348.70원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -325,8 +325,9 @@
   }
  ],
  "notes": [
+  "미국 정규장 개장 전이라 미국 지수·채권 ETF는 12/16 종가 기준입니다.",
   "코스피는 12/17 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1125
+ "collect_ms": 1117
 }
