@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T03:30:47Z",
+ "updated_at": "2026-12-17T04:30:50Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 유가 상승이 물가 부담으로 남아 있습니다.",
  "numbers": [
@@ -29,49 +29,49 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1349.7,
-   "value_text": "1,349.70원",
-   "chg_text": "-0.37%",
+   "value": 1350.13,
+   "value_text": "1,350.13원",
+   "chg_text": "-0.34%",
    "chg_dir": "down",
-   "chg_pct": -0.37,
-   "chg": -4.99,
-   "asof": "2026-12-17T03:30:00Z",
+   "chg_pct": -0.34,
+   "chg": -4.56,
+   "asof": "2026-12-17T04:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.927,
-   "value_text": "4.927%",
-   "chg_text": "+3.2bp",
+   "value": 4.935,
+   "value_text": "4.935%",
+   "chg_text": "+4.0bp",
    "chg_dir": "up",
-   "chg_pct": 0.65,
-   "chg": 0.032,
-   "asof": "2026-12-17T03:30:31Z",
+   "chg_pct": 0.82,
+   "chg": 0.04,
+   "asof": "2026-12-17T04:29:46Z",
    "src": "CNBC"
   },
   {
    "key": "kospi",
    "label": "코스피",
-   "value": 5130.55,
-   "value_text": "5,130.55",
+   "value": 5130.24,
+   "value_text": "5,130.24",
    "chg_text": "+1.80%",
    "chg_dir": "up",
    "chg_pct": 1.8,
-   "chg": 90.86,
-   "asof": "2026-12-17T03:10:40Z",
+   "chg": 90.55,
+   "asof": "2026-12-17T04:10:50Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 44854.16,
-   "value_text": "$44,854",
-   "chg_text": "+2.11%",
+   "value": 45014.74,
+   "value_text": "$45,015",
+   "chg_text": "+2.47%",
    "chg_dir": "up",
-   "chg_pct": 2.11,
-   "chg": 926.45,
-   "asof": "2026-12-17T03:30:00Z",
+   "chg_pct": 2.47,
+   "chg": 1087.03,
+   "asof": "2026-12-17T04:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 79.88,
-   "value_text": "$79.88",
-   "chg_text": "+1.97%",
+   "value": 79.91,
+   "value_text": "$79.91",
+   "chg_text": "+2.00%",
    "chg_dir": "up",
-   "chg_pct": 1.97,
-   "chg": 1.54,
-   "asof": "2026-12-17T03:20:21Z",
-   "src": "CNBC"
+   "chg_pct": 2.0,
+   "chg": 1.57,
+   "asof": "2026-12-17T04:20:35Z",
+   "src": "Yahoo"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3699.2,
-   "value_text": "$3,699.20",
-   "chg_text": "+1.66%",
+   "value": 3701.9,
+   "value_text": "$3,701.90",
+   "chg_text": "+1.73%",
    "chg_dir": "up",
-   "chg_pct": 1.66,
-   "chg": 60.4,
-   "asof": "2026-12-17T03:20:43Z",
+   "chg_pct": 1.73,
+   "chg": 63.1,
+   "asof": "2026-12-17T04:20:48Z",
    "src": "CNBC"
   }
  ],
@@ -128,13 +128,13 @@
    "key": "liquidity",
    "name": "유동성",
    "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.48 보합권, VIX 23.77, 공포·탐욕 23(극단적 공포)."
+   "note": "달러 인덱스 106.50 보합권, VIX 23.77, 공포·탐욕 23(극단적 공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.927%(+3.2bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.935%(+4.0bp), 절대 수준이 높아 밸류에이션 부담, 금리 상승 압력."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $79.88(+1.97%), 상승 압력."
+   "note": "WTI $79.91(+2.00%), 상승 압력."
   }
  ],
  "agenda": [
@@ -278,32 +278,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "약",
-   "chg_text": "+0.65%",
-   "chg_pct": 0.65,
+   "chg_text": "+0.82%",
+   "chg_pct": 0.82,
    "note": "금리 상승 · 약"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.13%",
-   "chg_pct": -0.13,
+   "chg_text": "-0.11%",
+   "chg_pct": -0.11,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+1.97%",
-   "chg_pct": 1.97,
+   "chg_text": "+2.00%",
+   "chg_pct": 2.0,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+2.11%",
-   "chg_pct": 2.11,
+   "chg_text": "+2.47%",
+   "chg_pct": 2.47,
    "note": ""
   }
  ],
@@ -311,12 +311,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.927% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.935% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
-   "text": "원·달러가 1,340원 아래로 더 내려가는지",
-   "note": "현재 1,349.70원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "text": "원·달러가 1,350원 아래로 더 내려가는지",
+   "note": "현재 1,350.13원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -328,5 +328,5 @@
   "코스피는 12/17 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1315
+ "collect_ms": 1125
 }
