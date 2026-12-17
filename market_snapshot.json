@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T02:30:47Z",
+ "updated_at": "2026-12-17T03:30:47Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 유가 상승이 물가 부담으로 남아 있습니다.",
  "numbers": [
@@ -29,49 +29,49 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1349.66,
-   "value_text": "1,349.66원",
+   "value": 1349.7,
+   "value_text": "1,349.70원",
    "chg_text": "-0.37%",
    "chg_dir": "down",
    "chg_pct": -0.37,
-   "chg": -5.03,
-   "asof": "2026-12-17T02:30:00Z",
+   "chg": -4.99,
+   "asof": "2026-12-17T03:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.921,
-   "value_text": "4.921%",
-   "chg_text": "+2.6bp",
+   "value": 4.927,
+   "value_text": "4.927%",
+   "chg_text": "+3.2bp",
    "chg_dir": "up",
-   "chg_pct": 0.53,
-   "chg": 0.026,
-   "asof": "2026-12-17T02:30:03Z",
+   "chg_pct": 0.65,
+   "chg": 0.032,
+   "asof": "2026-12-17T03:30:31Z",
    "src": "CNBC"
   },
   {
    "key": "kospi",
    "label": "코스피",
-   "value": 5146.33,
-   "value_text": "5,146.33",
-   "chg_text": "+2.12%",
+   "value": 5130.55,
+   "value_text": "5,130.55",
+   "chg_text": "+1.80%",
    "chg_dir": "up",
-   "chg_pct": 2.12,
-   "chg": 106.64,
-   "asof": "2026-12-17T02:10:40Z",
+   "chg_pct": 1.8,
+   "chg": 90.86,
+   "asof": "2026-12-17T03:10:40Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 44743.77,
-   "value_text": "$44,744",
-   "chg_text": "+1.86%",
+   "value": 44854.16,
+   "value_text": "$44,854",
+   "chg_text": "+2.11%",
    "chg_dir": "up",
-   "chg_pct": 1.86,
-   "chg": 816.06,
-   "asof": "2026-12-17T02:30:00Z",
+   "chg_pct": 2.11,
+   "chg": 926.45,
+   "asof": "2026-12-17T03:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 79.42,
-   "value_text": "$79.42",
-   "chg_text": "+1.38%",
+   "value": 79.88,
+   "value_text": "$79.88",
+   "chg_text": "+1.97%",
    "chg_dir": "up",
-   "chg_pct": 1.38,
-   "chg": 1.08,
-   "asof": "2026-12-17T02:20:27Z",
+   "chg_pct": 1.97,
+   "chg": 1.54,
+   "asof": "2026-12-17T03:20:21Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3701.1,
-   "value_text": "$3,701.10",
-   "chg_text": "+1.71%",
+   "value": 3699.2,
+   "value_text": "$3,699.20",
+   "chg_text": "+1.66%",
    "chg_dir": "up",
-   "chg_pct": 1.71,
-   "chg": 62.3,
-   "asof": "2026-12-17T02:20:30Z",
+   "chg_pct": 1.66,
+   "chg": 60.4,
+   "asof": "2026-12-17T03:20:43Z",
    "src": "CNBC"
   }
  ],
@@ -128,13 +128,13 @@
    "key": "liquidity",
    "name": "유동성",
    "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.47 보합권, VIX 23.77, 공포·탐욕 23(극단적 공포)."
+   "note": "달러 인덱스 106.48 보합권, VIX 23.77, 공포·탐욕 23(극단적 공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.921%(+2.6bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.927%(+3.2bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -145,8 +145,8 @@
   {
    "key": "oil",
    "name": "유가",
-   "verdict": "보통",
-   "note": "WTI $79.42(+1.38%)."
+   "verdict": "부담 쪽",
+   "note": "WTI $79.88(+1.97%), 상승 압력."
   }
  ],
  "agenda": [
@@ -233,6 +233,14 @@
    "link": "https://www.mk.co.kr/news/economy/12236480"
   },
   {
+   "title": "OPEC 사무총장, 내년 원유 공급과잉 전망 정면반박",
+   "gist": "석유수출국기구(OPEC) 하이탐 알 가이스 사무총장이내년 글로벌 원유 시장의 공급 과잉 전망을 정면으로 반박했…",
+   "source": "연합뉴스",
+   "at": "2026-12-17T02:35:19Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261217089000009"
+  },
+  {
    "title": "코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",
    "gist": "코스피가 17일 장중 2% 안팎의 상승세를 보이며 5,100대에서 등락하고 있다.",
    "source": "연합뉴스",
@@ -247,14 +255,6 @@
    "at": "2026-12-16T22:48:00Z",
    "lang": "en",
    "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories"
-  },
-  {
-   "title": "Europe’s major central banks poised to follow the Fed with year",
-   "gist": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.2…",
-   "source": "CNBC",
-   "at": "2026-12-17T00:01:01Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
   }
  ],
  "strength": [
@@ -270,40 +270,40 @@
    "key": "kr_stock",
    "name": "국내주식",
    "state": "강",
-   "chg_text": "+2.12%",
-   "chg_pct": 2.12,
+   "chg_text": "+1.80%",
+   "chg_pct": 1.8,
    "note": ""
   },
   {
    "key": "us_bond",
    "name": "미국채",
    "state": "약",
-   "chg_text": "+0.53%",
-   "chg_pct": 0.53,
+   "chg_text": "+0.65%",
+   "chg_pct": 0.65,
    "note": "금리 상승 · 약"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.14%",
-   "chg_pct": -0.14,
+   "chg_text": "-0.13%",
+   "chg_pct": -0.13,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+1.38%",
-   "chg_pct": 1.38,
+   "chg_text": "+1.97%",
+   "chg_pct": 1.97,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.86%",
-   "chg_pct": 1.86,
+   "chg_text": "+2.11%",
+   "chg_pct": 2.11,
    "note": ""
   }
  ],
@@ -311,12 +311,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.921% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.927% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,340원 아래로 더 내려가는지",
-   "note": "현재 1,349.66원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,349.70원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -328,5 +328,5 @@
   "코스피는 12/17 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1267
+ "collect_ms": 1315
 }
