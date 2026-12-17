@@ -1,41 +1,41 @@
 {
- "updated_at": "2026-12-17T18:33:06Z",
+ "updated_at": "2026-12-17T19:31:38Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 유가 상승이 물가 부담으로 남아 있습니다.",
  "numbers": [
   {
    "key": "spx",
    "label": "S&P 500",
-   "value": 7185.74,
-   "value_text": "7,185.74",
-   "chg_text": "+3.03%",
+   "value": 7168.99,
+   "value_text": "7,168.99",
+   "chg_text": "+2.79%",
    "chg_dir": "up",
-   "chg_pct": 3.03,
-   "chg": 211.66,
-   "asof": "2026-12-17T18:33:06Z",
+   "chg_pct": 2.79,
+   "chg": 194.91,
+   "asof": "2026-12-17T19:31:38Z",
    "src": "CNBC"
   },
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 32.3,
+   "value": 31.9,
    "value_text": "32",
-   "chg_text": "전주 대비 +8",
+   "chg_text": "전주 대비 +7",
    "chg_dir": "up",
    "sub": "공포",
-   "asof": "2026-12-17T18:27:58+00:00",
+   "asof": "2026-12-17T19:28:18+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1341.32,
-   "value_text": "1,341.32원",
-   "chg_text": "-0.99%",
+   "value": 1341.2,
+   "value_text": "1,341.20원",
+   "chg_text": "-1.00%",
    "chg_dir": "down",
-   "chg_pct": -0.99,
-   "chg": -13.37,
-   "asof": "2026-12-17T18:32:00Z",
+   "chg_pct": -1.0,
+   "chg": -13.49,
+   "asof": "2026-12-17T19:31:00Z",
    "src": "CNBC"
   },
   {
@@ -47,7 +47,7 @@
    "chg_dir": "up",
    "chg_pct": 1.72,
    "chg": 0.084,
-   "asof": "2026-12-17T18:32:46Z",
+   "asof": "2026-12-17T19:28:19Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46258.91,
-   "value_text": "$46,259",
-   "chg_text": "+5.31%",
+   "value": 45918.96,
+   "value_text": "$45,919",
+   "chg_text": "+4.53%",
    "chg_dir": "up",
-   "chg_pct": 5.31,
-   "chg": 2331.2,
-   "asof": "2026-12-17T18:32:00Z",
+   "chg_pct": 4.53,
+   "chg": 1991.25,
+   "asof": "2026-12-17T19:31:00Z",
    "src": "CNBC"
   }
  ],
@@ -79,56 +79,56 @@
   {
    "key": "ndx",
    "label": "나스닥",
-   "value": 24382.896,
-   "value_text": "24,382.90",
-   "chg_text": "+3.99%",
+   "value": 24328.038,
+   "value_text": "24,328.04",
+   "chg_text": "+3.75%",
    "chg_dir": "up",
-   "chg_pct": 3.99,
-   "chg": 934.398,
-   "asof": "2026-12-17T18:33:06Z",
+   "chg_pct": 3.75,
+   "chg": 879.54,
+   "asof": "2026-12-17T19:31:38Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 81.36,
-   "value_text": "$81.36",
-   "chg_text": "+3.85%",
+   "value": 81.23,
+   "value_text": "$81.23",
+   "chg_text": "+3.69%",
    "chg_dir": "up",
-   "chg_pct": 3.85,
-   "chg": 3.02,
-   "asof": "2026-12-17T18:22:38Z",
+   "chg_pct": 3.69,
+   "chg": 2.89,
+   "asof": "2026-12-17T19:21:33Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3735.1,
-   "value_text": "$3,735.10",
-   "chg_text": "+2.65%",
+   "value": 3729.5,
+   "value_text": "$3,729.50",
+   "chg_text": "+2.49%",
    "chg_dir": "up",
-   "chg_pct": 2.65,
-   "chg": 96.3,
-   "asof": "2026-12-17T18:23:05Z",
+   "chg_pct": 2.49,
+   "chg": 90.7,
+   "asof": "2026-12-17T19:21:26Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 32.3,
+  "score": 31.9,
   "rating": "fear",
   "rating_ko": "공포",
   "prev_close": 22.5714285714286,
   "prev_week": 24.4857142857143,
   "prev_month": 25.9505791505792,
   "prev_year": 37.68571428571429,
-  "asof": "2026-12-17T18:27:58+00:00"
+  "asof": "2026-12-17T19:28:18+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 106.16(-0.43%)로 약세, VIX 20.44, 공포·탐욕 32(공포)."
+   "note": "달러 인덱스 106.12(-0.47%)로 약세, VIX 20.44, 공포·탐욕 32(공포)."
   },
   {
    "key": "rates",
@@ -140,13 +140,13 @@
    "key": "credit",
    "name": "신용 스프레드",
    "verdict": "도움 쪽",
-   "note": "하이일드(HYG)가 투자등급(LQD) 대비 +0.40%p 강세, 5일 상대 성과 +0.67%p, HYG $76.24 · LQD $103.45."
+   "note": "하이일드(HYG)가 투자등급(LQD) 대비 +0.38%p 강세, 5일 상대 성과 +0.65%p, HYG $76.23 · LQD $103.46."
   },
   {
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $81.36(+3.85%), 상승 압력."
+   "note": "WTI $81.23(+3.69%), 상승 압력."
   }
  ],
  "agenda": [
@@ -233,12 +233,12 @@
    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
   },
   {
-   "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-   "gist": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in…",
-   "source": "MarketWatch",
-   "at": "2026-12-17T15:57:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories"
+   "title": "폴라리스AI파마, 75억유증…폴라리스오피스 등에 3자 배정",
+   "gist": "코스닥 상장사 폴라리스AI파마[041910]는 채무상환자금 등 약 75억원을 조달하고자 제3자배정 유상증자를 결정했다고 17일…",
+   "source": "연합뉴스",
+   "at": "2026-12-17T08:56:28Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261217174400008"
   }
  ],
  "strength": [
@@ -246,8 +246,8 @@
    "key": "us_stock",
    "name": "미국주식",
    "state": "강",
-   "chg_text": "+3.03%",
-   "chg_pct": 3.03,
+   "chg_text": "+2.79%",
+   "chg_pct": 2.79,
    "note": ""
   },
   {
@@ -270,24 +270,24 @@
    "key": "dollar",
    "name": "달러",
    "state": "약",
-   "chg_text": "-0.43%",
-   "chg_pct": -0.43,
+   "chg_text": "-0.47%",
+   "chg_pct": -0.47,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+3.85%",
-   "chg_pct": 3.85,
+   "chg_text": "+3.69%",
+   "chg_pct": 3.69,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+5.31%",
-   "chg_pct": 5.31,
+   "chg_text": "+4.53%",
+   "chg_pct": 4.53,
    "note": ""
   }
  ],
@@ -300,7 +300,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,340원 아래로 더 내려가는지",
-   "note": "현재 1,341.32원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,341.20원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -312,5 +312,5 @@
   "코스피는 12/17 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1211
+ "collect_ms": 1135
 }
