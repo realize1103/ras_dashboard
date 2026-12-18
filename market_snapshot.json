@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:30:47Z",
+ "updated_at": "2026-12-18T13:30:42Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
  "numbers": [
@@ -18,36 +18,36 @@
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 31.2,
-   "value_text": "31",
-   "chg_text": "전주 대비 +3",
+   "value": 34.5,
+   "value_text": "34",
+   "chg_text": "전주 대비 +7",
    "chg_dir": "up",
    "sub": "공포",
-   "asof": "2026-12-18T12:10:16+00:00",
+   "asof": "2026-12-18T13:10:21+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1346.5,
-   "value_text": "1,346.50원",
-   "chg_text": "+0.50%",
+   "value": 1344.45,
+   "value_text": "1,344.45원",
+   "chg_text": "+0.34%",
    "chg_dir": "up",
-   "chg_pct": 0.5,
-   "chg": 6.65,
-   "asof": "2026-12-18T12:30:00Z",
+   "chg_pct": 0.34,
+   "chg": 4.6,
+   "asof": "2026-12-18T13:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.979,
-   "value_text": "4.979%",
-   "chg_text": "+0.8bp",
+   "value": 4.977,
+   "value_text": "4.977%",
+   "chg_text": "+0.6bp",
    "chg_dir": "up",
-   "chg_pct": 0.16,
-   "chg": 0.008,
-   "asof": "2026-12-18T12:30:43Z",
+   "chg_pct": 0.12,
+   "chg": 0.006,
+   "asof": "2026-12-18T13:30:40Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 44525.33,
-   "value_text": "$44,525",
-   "chg_text": "-3.06%",
+   "value": 43947.69,
+   "value_text": "$43,948",
+   "chg_text": "-4.32%",
    "chg_dir": "down",
-   "chg_pct": -3.06,
-   "chg": -1406.15,
-   "asof": "2026-12-18T12:30:00Z",
+   "chg_pct": -4.32,
+   "chg": -1983.79,
+   "asof": "2026-12-18T13:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,50 +91,50 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.7,
-   "value_text": "$80.70",
-   "chg_text": "-0.99%",
+   "value": 80.95,
+   "value_text": "$80.95",
+   "chg_text": "-0.69%",
    "chg_dir": "down",
-   "chg_pct": -0.99,
-   "chg": -0.81,
-   "asof": "2026-12-18T12:20:07Z",
+   "chg_pct": -0.69,
+   "chg": -0.56,
+   "asof": "2026-12-18T13:19:50Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3675.1,
-   "value_text": "$3,675.10",
-   "chg_text": "-1.59%",
+   "value": 3669.6,
+   "value_text": "$3,669.60",
+   "chg_text": "-1.74%",
    "chg_dir": "down",
-   "chg_pct": -1.59,
-   "chg": -59.5,
-   "asof": "2026-12-18T12:20:45Z",
+   "chg_pct": -1.74,
+   "chg": -65.0,
+   "asof": "2026-12-18T13:20:39Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 31.2,
+  "score": 34.5,
   "rating": "fear",
   "rating_ko": "공포",
   "prev_close": 32.0285714285714,
   "prev_week": 27.8,
   "prev_month": 29.8857142857143,
   "prev_year": 42.371428571428574,
-  "asof": "2026-12-18T12:10:16+00:00"
+  "asof": "2026-12-18T13:10:21+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "보통",
-   "note": "달러 인덱스 106.17 보합권, VIX 20.65, 공포·탐욕 31(공포)."
+   "note": "달러 인덱스 106.15 보합권, VIX 20.78, 공포·탐욕 34(공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.979%(+0.8bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.977%(+0.6bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $80.70(-0.99%)."
+   "note": "WTI $80.95(-0.69%)."
   }
  ],
  "agenda": [
@@ -218,7 +218,7 @@
   },
   {
    "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
-   "gist": "Equities became very oversold say Bank of America, just as a seasonal support marker kicked in.",
+   "gist": "Equities became very oversold, says Bank of America, just as a seasonal support marker kicked in.",
    "source": "MarketWatch",
    "at": "2026-12-18T12:00:00Z",
    "lang": "en",
@@ -254,32 +254,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "+0.16%",
-   "chg_pct": 0.16,
+   "chg_text": "+0.12%",
+   "chg_pct": 0.12,
    "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "+0.11%",
-   "chg_pct": 0.11,
+   "chg_text": "+0.10%",
+   "chg_pct": 0.1,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.99%",
-   "chg_pct": -0.99,
+   "chg_text": "-0.69%",
+   "chg_pct": -0.69,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-3.06%",
-   "chg_pct": -3.06,
+   "chg_text": "-4.32%",
+   "chg_pct": -4.32,
    "note": ""
   }
  ],
@@ -287,17 +287,17 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.979% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.977% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,350원을 넘어서는지",
-   "note": "현재 1,346.50원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,344.45원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 35 위로 반등하는지",
-   "note": "현재 31(공포) — 바닥권 반등 여부를 봅니다"
+   "note": "현재 34(공포) — 바닥권 반등 여부를 봅니다"
   }
  ],
  "notes": [
@@ -305,5 +305,5 @@
   "코스피는 12/18 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1093
+ "collect_ms": 1177
 }
