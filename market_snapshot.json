@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T08:30:48Z",
+ "updated_at": "2026-12-18T12:30:47Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
  "numbers": [
@@ -18,36 +18,36 @@
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 32.0,
-   "value_text": "32",
-   "chg_text": "전주 대비 +4",
+   "value": 31.2,
+   "value_text": "31",
+   "chg_text": "전주 대비 +3",
    "chg_dir": "up",
    "sub": "공포",
-   "asof": "2026-12-18T01:00:00+00:00",
+   "asof": "2026-12-18T12:10:16+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1344.35,
-   "value_text": "1,344.35원",
-   "chg_text": "+0.34%",
+   "value": 1346.5,
+   "value_text": "1,346.50원",
+   "chg_text": "+0.50%",
    "chg_dir": "up",
-   "chg_pct": 0.34,
-   "chg": 4.5,
-   "asof": "2026-12-18T08:30:00Z",
+   "chg_pct": 0.5,
+   "chg": 6.65,
+   "asof": "2026-12-18T12:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.975,
-   "value_text": "4.975%",
-   "chg_text": "+0.4bp",
+   "value": 4.979,
+   "value_text": "4.979%",
+   "chg_text": "+0.8bp",
    "chg_dir": "up",
-   "chg_pct": 0.08,
-   "chg": 0.004,
-   "asof": "2026-12-18T08:30:12Z",
+   "chg_pct": 0.16,
+   "chg": 0.008,
+   "asof": "2026-12-18T12:30:43Z",
    "src": "CNBC"
   },
   {
@@ -59,19 +59,19 @@
    "chg_dir": "down",
    "chg_pct": -0.06,
    "chg": -3.18,
-   "asof": "2026-12-18T06:32:30Z",
+   "asof": "2026-12-18T11:05:40Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 44656.55,
-   "value_text": "$44,657",
-   "chg_text": "-2.78%",
+   "value": 44525.33,
+   "value_text": "$44,525",
+   "chg_text": "-3.06%",
    "chg_dir": "down",
-   "chg_pct": -2.78,
-   "chg": -1274.93,
-   "asof": "2026-12-18T08:30:00Z",
+   "chg_pct": -3.06,
+   "chg": -1406.15,
+   "asof": "2026-12-18T12:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,62 +91,62 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.82,
-   "value_text": "$80.82",
-   "chg_text": "-0.85%",
+   "value": 80.7,
+   "value_text": "$80.70",
+   "chg_text": "-0.99%",
    "chg_dir": "down",
-   "chg_pct": -0.85,
-   "chg": -0.69,
-   "asof": "2026-12-18T08:20:35Z",
+   "chg_pct": -0.99,
+   "chg": -0.81,
+   "asof": "2026-12-18T12:20:07Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3689.3,
-   "value_text": "$3,689.30",
-   "chg_text": "-1.21%",
+   "value": 3675.1,
+   "value_text": "$3,675.10",
+   "chg_text": "-1.59%",
    "chg_dir": "down",
-   "chg_pct": -1.21,
-   "chg": -45.3,
-   "asof": "2026-12-18T08:20:40Z",
+   "chg_pct": -1.59,
+   "chg": -59.5,
+   "asof": "2026-12-18T12:20:45Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 32.0,
+  "score": 31.2,
   "rating": "fear",
   "rating_ko": "공포",
   "prev_close": 32.0285714285714,
   "prev_week": 27.8,
   "prev_month": 29.8857142857143,
   "prev_year": 42.371428571428574,
-  "asof": "2026-12-18T01:00:00+00:00"
+  "asof": "2026-12-18T12:10:16+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "보통",
-   "note": "달러 인덱스 106.03 보합권, VIX 21.10, 공포·탐욕 32(공포)."
+   "note": "달러 인덱스 106.17 보합권, VIX 20.65, 공포·탐욕 31(공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.975%(+0.4bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.979%(+0.8bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
    "name": "신용 스프레드",
    "verdict": "도움 쪽",
-   "note": "하이일드(HYG)가 투자등급(LQD) 대비 +0.43%p 강세, 5일 상대 성과 +0.70%p, HYG $76.26 · LQD $103.45."
+   "note": "하이일드(HYG)가 투자등급(LQD) 대비 +0.32%p 강세, 5일 상대 성과 +0.59%p, HYG $75.84 · LQD $102.99."
   },
   {
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $80.82(-0.85%)."
+   "note": "WTI $80.70(-0.99%)."
   }
  ],
  "agenda": [
@@ -192,14 +192,38 @@
   }
  ],
  "top_news": {
-  "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
-  "gist": "美 동시 만기일 S&P500 하락빈도 65.2% 연말엔 달랐다…나스닥 상승에도 변동폭↑ 레버리지 ETF에 22억불…연말 수급 변수미국 증시가 올해 마지막 ‘마녀의 날’을 맞으면서…",
+  "title": "마이크론 호실적도 '반도체 투심' 못 살렸다",
+  "gist": "세계 메모리 반도체 시장 3위인 미국 마이크론테크놀로지가 호실적을 기록했지만 주가가 오히려 급락하면서 18일 코스피에도 먹구름으로 작용하고 말았다. 인공지능(AI) 관련 산업에 대…",
   "source": "매일경제",
-  "at": "2026-12-18T06:00:05Z",
+  "at": "2026-12-18T08:44:39Z",
   "lang": "ko",
-  "link": "https://www.mk.co.kr/news/stock/12237762"
+  "link": "https://www.mk.co.kr/news/stock/12238026"
  },
  "news": [
+  {
+   "title": "마이크론 호실적도 '반도체 투심' 못 살렸다",
+   "gist": "세계 메모리 반도체 시장 3위인 미국 마이크론테크놀로지가 호실적을 기록했지만 주가가 오히려 급락하면서 18일 코스피에도 먹구름으로 작용하고 말았다. 인공지능(AI) 관련 산업에 대…",
+   "source": "매일경제",
+   "at": "2026-12-18T08:44:39Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12238026"
+  },
+  {
+   "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+   "gist": "Mary Ann Bartels explains why the rally hasn’t changed her mind and why she’s worried about more Fed rate hikes.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T12:13:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories"
+  },
+  {
+   "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+   "gist": "Equities became very oversold say Bank of America, just as a seasonal support marker kicked in.",
+   "source": "MarketWatch",
+   "at": "2026-12-18T12:00:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories"
+  },
   {
    "title": "오늘 밤 미장 심상찮다…올해 마지막 ‘마녀의 날’, 서학개미 운명은?",
    "gist": "美 동시 만기일 S&P500 하락빈도 65.2% 연말엔 달랐다…나스닥 상승에도 변동폭↑ 레버리지 ETF에 22억불…연말 수급 변수미국 증시가 올해 마지막 ‘마녀의 날’을 맞으면서…",
@@ -207,30 +231,6 @@
    "at": "2026-12-18T06:00:05Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12237762"
-  },
-  {
-   "title": "엔비디아 웃고 마이크론 울고 … 아직 환호도 실망도 이르다",
-   "gist": "최재원의 마켓워치미국 증시가 엔비디아를 중심으로 강하게 반등했지만 국내 증시는 기대만큼 오르지 못했다. 미국 3대 지수가 일제히 급등한 18일에도 코스피는 장 초반 보합세를 보이고…",
-   "source": "매일경제",
-   "at": "2026-12-18T01:17:39Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12237559"
-  },
-  {
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "gist": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which exclude…",
-   "source": "CNBC",
-   "at": "2026-12-18T03:58:03Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-  },
-  {
-   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "gist": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-   "source": "CNBC",
-   "at": "2026-12-17T23:21:06Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
   }
  ],
  "strength": [
@@ -254,32 +254,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "+0.08%",
-   "chg_pct": 0.08,
+   "chg_text": "+0.16%",
+   "chg_pct": 0.16,
    "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.01%",
-   "chg_pct": -0.01,
-   "note": "달러 약세"
+   "chg_text": "+0.11%",
+   "chg_pct": 0.11,
+   "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.85%",
-   "chg_pct": -0.85,
+   "chg_text": "-0.99%",
+   "chg_pct": -0.99,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.78%",
-   "chg_pct": -2.78,
+   "chg_text": "-3.06%",
+   "chg_pct": -3.06,
    "note": ""
   }
  ],
@@ -287,17 +287,17 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.975% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.979% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,350원을 넘어서는지",
-   "note": "현재 1,344.35원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,346.50원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 35 위로 반등하는지",
-   "note": "현재 32(공포) — 바닥권 반등 여부를 봅니다"
+   "note": "현재 31(공포) — 바닥권 반등 여부를 봅니다"
   }
  ],
  "notes": [
@@ -305,5 +305,5 @@
   "코스피는 12/18 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1020
+ "collect_ms": 1093
 }
