@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T05:30:44Z",
+ "updated_at": "2026-12-19T06:32:22Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46966.36,
-   "value_text": "$46,966",
-   "chg_text": "+2.08%",
+   "value": 46935.9,
+   "value_text": "$46,936",
+   "chg_text": "+2.01%",
    "chg_dir": "up",
-   "chg_pct": 2.08,
-   "chg": 957.1,
-   "asof": "2026-12-19T05:30:00Z",
+   "chg_pct": 2.01,
+   "chg": 926.64,
+   "asof": "2026-12-19T06:32:00Z",
    "src": "CNBC"
   }
  ],
@@ -201,20 +201,20 @@
    "link": "https://www.mk.co.kr/news/stock/12238324"
   },
   {
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "gist": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "source": "CNBC",
-   "at": "2026-12-18T19:54:20Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-  },
-  {
    "title": "마이크론 호실적도 '반도체 투심' 못 살렸다",
    "gist": "세계 메모리 반도체 시장 3위인 미국 마이크론테크놀로지가 호실적을 기록했지만 주가가 오히려 급락하면서 18일 코스피에도 먹구름으로 작용하고 말았다. 인공지능(AI) 관련 산업에 대…",
    "source": "매일경제",
    "at": "2026-12-18T08:44:39Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12238026"
+  },
+  {
+   "title": "AI 투자 붐에 유탄…퀄컴, 글로벌 인력감축 공식화",
+   "gist": "미국의 반도체 기업 퀄컴이 전 세계 인력 감축을 공식화했다.",
+   "source": "연합뉴스",
+   "at": "2026-12-19T00:48:46Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261219027500009"
   }
  ],
  "strength": [
@@ -262,8 +262,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+2.08%",
-   "chg_pct": 2.08,
+   "chg_text": "+2.01%",
+   "chg_pct": 2.01,
    "note": ""
   }
  ],
@@ -289,5 +289,5 @@
   "코스피는 12/19 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1317
+ "collect_ms": 1043
 }
