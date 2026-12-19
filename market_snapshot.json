@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T19:30:51Z",
+ "updated_at": "2026-12-19T20:30:45Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 47017.1,
-   "value_text": "$47,017",
-   "chg_text": "+2.19%",
+   "value": 46991.7,
+   "value_text": "$46,992",
+   "chg_text": "+2.14%",
    "chg_dir": "up",
-   "chg_pct": 2.19,
-   "chg": 1007.84,
-   "asof": "2026-12-19T19:30:00Z",
+   "chg_pct": 2.14,
+   "chg": 982.44,
+   "asof": "2026-12-19T20:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -201,12 +201,12 @@
    "link": "https://www.mk.co.kr/news/stock/12238408"
   },
   {
-   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-   "gist": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500…",
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "gist": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of…",
    "source": "MarketWatch",
-   "at": "2026-12-19T13:31:00Z",
+   "at": "2026-12-19T19:31:00Z",
    "lang": "en",
-   "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
   },
   {
    "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -262,8 +262,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+2.19%",
-   "chg_pct": 2.19,
+   "chg_text": "+2.14%",
+   "chg_pct": 2.14,
    "note": ""
   }
  ],
@@ -289,5 +289,5 @@
   "코스피는 12/19 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1191
+ "collect_ms": 1186
 }
