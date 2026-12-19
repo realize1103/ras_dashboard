@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T17:30:51Z",
+ "updated_at": "2026-12-19T18:30:46Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46626.73,
-   "value_text": "$46,627",
-   "chg_text": "+1.34%",
+   "value": 46693.92,
+   "value_text": "$46,694",
+   "chg_text": "+1.49%",
    "chg_dir": "up",
-   "chg_pct": 1.34,
-   "chg": 617.47,
-   "asof": "2026-12-19T17:30:00Z",
+   "chg_pct": 1.49,
+   "chg": 684.66,
+   "asof": "2026-12-19T18:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -209,12 +209,12 @@
    "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
   },
   {
-   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-   "gist": "High inflation, rising interest rates and AI anxiety pose obstacles to growth…",
-   "source": "MarketWatch",
-   "at": "2026-12-19T14:00:00Z",
+   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "gist": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it w…",
+   "source": "CNBC",
+   "at": "2026-12-19T18:19:58Z",
    "lang": "en",
-   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
+   "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
   }
  ],
  "strength": [
@@ -262,8 +262,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.34%",
-   "chg_pct": 1.34,
+   "chg_text": "+1.49%",
+   "chg_pct": 1.49,
    "note": ""
   }
  ],
@@ -289,5 +289,5 @@
   "코스피는 12/19 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1121
+ "collect_ms": 1275
 }
