@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:31:26Z",
+ "updated_at": "2026-12-19T02:30:51Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46635.55,
-   "value_text": "$46,636",
-   "chg_text": "+1.36%",
+   "value": 46927.71,
+   "value_text": "$46,928",
+   "chg_text": "+2.00%",
    "chg_dir": "up",
-   "chg_pct": 1.36,
-   "chg": 626.29,
-   "asof": "2026-12-19T01:31:00Z",
+   "chg_pct": 2.0,
+   "chg": 918.45,
+   "asof": "2026-12-19T02:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -209,20 +209,20 @@
    "link": "https://www.yna.co.kr/view/AKR20261219008951072"
   },
   {
+   "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
+   "gist": "韓·美 28개사 실적 196건 분석 이익 증가 후 주가 함께 오른 경우 양국에서 모두 더 많이 확인됐지만 엇박자 비율 한국 42%·미국 50% “시장기대와 이익 지속가능성 봐야”#…",
+   "source": "매일경제",
+   "at": "2026-12-19T01:28:14Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12238324"
+  },
+  {
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "gist": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
    "source": "CNBC",
    "at": "2026-12-18T19:54:20Z",
    "lang": "en",
    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-  },
-  {
-   "title": "마이크론 호실적도 '반도체 투심' 못 살렸다",
-   "gist": "세계 메모리 반도체 시장 3위인 미국 마이크론테크놀로지가 호실적을 기록했지만 주가가 오히려 급락하면서 18일 코스피에도 먹구름으로 작용하고 말았다. 인공지능(AI) 관련 산업에 대…",
-   "source": "매일경제",
-   "at": "2026-12-18T08:44:39Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12238026"
   }
  ],
  "strength": [
@@ -270,8 +270,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.36%",
-   "chg_pct": 1.36,
+   "chg_text": "+2.00%",
+   "chg_pct": 2.0,
    "note": ""
   }
  ],
@@ -296,5 +296,5 @@
   "코스피는 12/18 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1117
+ "collect_ms": 1136
 }
