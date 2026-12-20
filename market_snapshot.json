@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:30:48Z",
+ "updated_at": "2026-12-20T00:30:56Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 47094.17,
-   "value_text": "$47,094",
-   "chg_text": "-0.21%",
+   "value": 46910.01,
+   "value_text": "$46,910",
+   "chg_text": "-0.60%",
    "chg_dir": "down",
-   "chg_pct": -0.21,
-   "chg": -100.43,
-   "asof": "2026-12-19T23:30:00Z",
+   "chg_pct": -0.6,
+   "chg": -284.59,
+   "asof": "2026-12-20T00:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -79,14 +79,14 @@
   {
    "key": "ndx",
    "label": "나스닥",
-   "value": 24888.179,
+   "value": 24888.18,
    "value_text": "24,888.18",
    "chg_text": "+1.92%",
    "chg_dir": "up",
    "chg_pct": 1.92,
-   "chg": 468.004,
-   "asof": "2026-12-18T21:00:00Z",
-   "src": "CNBC"
+   "chg": 468.0003,
+   "asof": "2026-12-18T22:15:59Z",
+   "src": "Yahoo"
   },
   {
    "key": "wti",
@@ -176,29 +176,21 @@
   }
  ],
  "top_news": {
-  "title": "국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF에 매수세",
-  "gist": "최근 국내 국고채 금리가 빠르게 하락하며 단기 과열 경계감이 커지자, 채권 상장지수펀드(ETF) 시장에서 금리…",
-  "source": "연합뉴스",
-  "at": "2026-12-19T21:30:01Z",
+  "title": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
+  "gist": "이익 전망 올랐지만 수익률은 하락 AI 수요·반도체 지속성이 투자 성패 선별적 가치주·성장주 접근 제안 “이제 무조건적인 AI 투자는 아냐”맥쿼리증권이 내년 한국 증시에 대해 주가…",
+  "source": "매일경제",
+  "at": "2026-12-19T23:33:39Z",
   "lang": "ko",
-  "link": "https://www.yna.co.kr/view/AKR20261219031800008"
+  "link": "https://www.mk.co.kr/news/stock/12238482"
  },
  "news": [
   {
-   "title": "국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF에 매수세",
-   "gist": "최근 국내 국고채 금리가 빠르게 하락하며 단기 과열 경계감이 커지자, 채권 상장지수펀드(ETF) 시장에서 금리…",
-   "source": "연합뉴스",
-   "at": "2026-12-19T21:30:01Z",
+   "title": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
+   "gist": "이익 전망 올랐지만 수익률은 하락 AI 수요·반도체 지속성이 투자 성패 선별적 가치주·성장주 접근 제안 “이제 무조건적인 AI 투자는 아냐”맥쿼리증권이 내년 한국 증시에 대해 주가…",
+   "source": "매일경제",
+   "at": "2026-12-19T23:33:39Z",
    "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261219031800008"
-  },
-  {
-   "title": "올해 신규 ETF 키워드 '국내·반도체'→'미국·채권혼합'",
-   "gist": "올해 신규 상장 상장지수펀드(ETF)는 상반기 국내 반도체 대형주 쏠림에서 하반기 반도체 비중이 줄고 지역과…",
-   "source": "연합뉴스",
-   "at": "2026-12-19T21:20:01Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261218179400008"
+   "link": "https://www.mk.co.kr/news/stock/12238482"
   },
   {
    "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
@@ -209,12 +201,20 @@
    "link": "https://www.mk.co.kr/news/stock/12238408"
   },
   {
-   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "gist": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of…",
-   "source": "MarketWatch",
-   "at": "2026-12-19T19:31:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+   "title": "맥쿼리 \"韓 이익 늘고 주가는 뚝…이미 싸진 주가가 버틸지 관건\"",
+   "gist": "맥쿼리증권은 20일 한국 증시가 내년에 눈높이 조정과 주가 재평가 가능성이 있는 시장이라면서도, 실제 투자 여…",
+   "source": "연합뉴스",
+   "at": "2026-12-19T22:01:07Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261218163200008"
+  },
+  {
+   "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+   "gist": "금융당국이 증시 안정을 위해 자사주 일일 매입 한도 규제를 완화한 지 한 달 가까이 됐지만, 이를 활용해 자사…",
+   "source": "연합뉴스",
+   "at": "2026-12-19T21:40:00Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261219057400008"
   }
  ],
  "strength": [
@@ -261,9 +261,9 @@
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "중립",
-   "chg_text": "-0.21%",
-   "chg_pct": -0.21,
+   "state": "약",
+   "chg_text": "-0.60%",
+   "chg_pct": -0.6,
    "note": ""
   }
  ],
@@ -289,5 +289,5 @@
   "코스피는 12/19 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1281
+ "collect_ms": 1316
 }
