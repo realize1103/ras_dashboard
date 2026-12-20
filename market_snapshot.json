@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T20:30:43Z",
+ "updated_at": "2026-12-20T21:30:49Z",
  "reason": "manual",
- "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
+ "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 투자 심리는 아직 위축되어 있습니다.",
  "numbers": [
   {
    "key": "spx",
@@ -41,37 +41,37 @@
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.985,
-   "value_text": "4.985%",
-   "chg_text": "+1.4bp",
+   "value": 4.979,
+   "value_text": "4.979%",
+   "chg_text": "+0.8bp",
    "chg_dir": "up",
-   "chg_pct": 0.28,
-   "chg": 0.014,
-   "asof": "2026-12-18T22:05:00Z",
-   "src": "CNBC"
+   "chg_pct": 0.16,
+   "chg": 0.008,
+   "asof": "2026-12-18T19:59:54Z",
+   "src": "Yahoo"
   },
   {
    "key": "kospi",
    "label": "코스피",
    "value": 5150.48,
    "value_text": "5,150.48",
-   "chg_text": "-0.06%",
-   "chg_dir": "down",
-   "chg_pct": -0.06,
-   "chg": -3.1802,
-   "asof": "2026-12-18T11:05:40Z",
-   "src": "Yahoo"
+   "chg_text": "0.00%",
+   "chg_dir": "flat",
+   "chg_pct": 0.0,
+   "chg": null,
+   "asof": "2026-12-18T21:00:00Z",
+   "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46801.14,
-   "value_text": "$46,801",
-   "chg_text": "-0.83%",
+   "value": 46631.29,
+   "value_text": "$46,631",
+   "chg_text": "-1.19%",
    "chg_dir": "down",
-   "chg_pct": -0.83,
-   "chg": -393.46,
-   "asof": "2026-12-20T20:30:00Z",
+   "chg_pct": -1.19,
+   "chg": -563.31,
+   "asof": "2026-12-20T21:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -127,14 +127,14 @@
   {
    "key": "liquidity",
    "name": "유동성",
-   "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.44(+0.37%)로 강세, VIX 17.39, 공포·탐욕 40(공포)."
+   "verdict": "보통",
+   "note": "달러 인덱스 106.29 보합권, VIX 17.39, 공포·탐욕 40(공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.985%(+1.4bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.979%(+0.8bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -193,28 +193,28 @@
    "link": "https://www.mk.co.kr/news/stock/12238640"
   },
   {
-   "title": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
-   "gist": "이익 전망 올랐지만 수익률은 하락 AI 수요·반도체 지속성이 투자 성패 선별적 가치주·성장주 접근 제안 “이제 무조건적인 AI 투자는 아냐”맥쿼리증권이 내년 한국 증시에 대해 주가…",
-   "source": "매일경제",
-   "at": "2026-12-19T23:33:39Z",
+   "title": "[코스피·코스닥 전 거래일(18일) 주요공시]",
+   "gist": "▲ 아이텍[119830], 900억원 주주배정 유상증자 결정…",
+   "source": "연합뉴스",
+   "at": "2026-12-20T21:05:01Z",
    "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12238482"
+   "link": "https://www.yna.co.kr/view/AKR20261218166800008"
   },
   {
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "gist": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-   "source": "CNBC",
-   "at": "2026-12-20T12:45:45Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+   "title": "5대 은행 정기예금 70%가 기업 돈…반도체 호황에 달라진 판도",
+   "gist": "반도체를 중심으로 한 수출 호조에 힘입어 5대 은행의 기업 정기예금이 지난해 말보다 132조원 가까이 늘어나…",
+   "source": "연합뉴스",
+   "at": "2026-12-20T21:05:01Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261220051300002"
   },
   {
-   "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-   "gist": "Contrarian analysts continue to believe the market’s trend is down…",
-   "source": "MarketWatch",
-   "at": "2026-12-20T13:00:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories"
+   "title": "엔비디아 웃고 마이크론 울고…아직 환호도 실망도 이르다 [최재원의 마켓워치]",
+   "gist": "최재원의 마켓워치미국 증시가 엔비디아를 중심으로 강하게 반등했지만 국내 증시는 지지부진했다. 미국 3대 지수가 일제히 급등한 18일에도 코스피는 약보합으로 마감했다.",
+   "source": "매일경제",
+   "at": "2026-12-20T08:24:49Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12238702"
   }
  ],
  "strength": [
@@ -230,25 +230,25 @@
    "key": "kr_stock",
    "name": "국내주식",
    "state": "중립",
-   "chg_text": "-0.06%",
-   "chg_pct": -0.06,
+   "chg_text": "+0.00%",
+   "chg_pct": 0.0,
    "note": ""
   },
   {
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "+0.28%",
-   "chg_pct": 0.28,
+   "chg_text": "+0.16%",
+   "chg_pct": 0.16,
    "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
-   "state": "강",
-   "chg_text": "+0.37%",
-   "chg_pct": 0.37,
-   "note": "달러 강세"
+   "state": "중립",
+   "chg_text": "+0.00%",
+   "chg_pct": 0.0,
+   "note": "달러 보합"
   },
   {
    "key": "commodity",
@@ -262,8 +262,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-0.83%",
-   "chg_pct": -0.83,
+   "chg_text": "-1.19%",
+   "chg_pct": -1.19,
    "note": ""
   }
  ],
@@ -271,7 +271,7 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.985% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.979% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
@@ -286,8 +286,8 @@
  ],
  "notes": [
   "미국 정규장 개장 전이라 미국 지수·채권 ETF는 12/18 종가 기준입니다.",
-  "코스피는 12/18 장 마감 기준입니다."
+  "코스피는 12/19 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1167
+ "collect_ms": 1444
 }
