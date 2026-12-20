@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T02:30:45Z",
+ "updated_at": "2026-12-20T03:30:42Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46683.05,
-   "value_text": "$46,683",
-   "chg_text": "-1.08%",
+   "value": 46444.09,
+   "value_text": "$46,444",
+   "chg_text": "-1.59%",
    "chg_dir": "down",
-   "chg_pct": -1.08,
-   "chg": -511.55,
-   "asof": "2026-12-20T02:30:00Z",
+   "chg_pct": -1.59,
+   "chg": -750.51,
+   "asof": "2026-12-20T03:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -209,12 +209,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261218163200008"
   },
   {
-   "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
-   "gist": "금융당국이 증시 안정을 위해 자사주 일일 매입 한도 규제를 완화한 지 한 달 가까이 됐지만, 이를 활용해 자사…",
-   "source": "연합뉴스",
-   "at": "2026-12-19T21:40:00Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261219057400008"
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "gist": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of…",
+   "source": "MarketWatch",
+   "at": "2026-12-19T19:31:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -262,8 +262,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-1.08%",
-   "chg_pct": -1.08,
+   "chg_text": "-1.59%",
+   "chg_pct": -1.59,
    "note": ""
   }
  ],
@@ -289,5 +289,5 @@
   "코스피는 12/19 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1366
+ "collect_ms": 1112
 }
