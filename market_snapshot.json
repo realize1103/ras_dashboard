@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:30:47Z",
+ "updated_at": "2026-12-20T02:30:45Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46935.58,
-   "value_text": "$46,936",
-   "chg_text": "-0.55%",
+   "value": 46683.05,
+   "value_text": "$46,683",
+   "chg_text": "-1.08%",
    "chg_dir": "down",
-   "chg_pct": -0.55,
-   "chg": -259.02,
-   "asof": "2026-12-20T01:30:00Z",
+   "chg_pct": -1.08,
+   "chg": -511.55,
+   "asof": "2026-12-20T02:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -262,8 +262,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-0.55%",
-   "chg_pct": -0.55,
+   "chg_text": "-1.08%",
+   "chg_pct": -1.08,
    "note": ""
   }
  ],
@@ -289,5 +289,5 @@
   "코스피는 12/19 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1289
+ "collect_ms": 1366
 }
