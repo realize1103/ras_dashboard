@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T12:30:44Z",
+ "updated_at": "2026-12-20T13:30:50Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 달러 강세가 위험자산 수요를 제약하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46534.31,
-   "value_text": "$46,534",
-   "chg_text": "-1.40%",
-   "chg_dir": "down",
-   "chg_pct": -1.4,
-   "chg": -660.29,
-   "asof": "2026-12-20T12:30:00Z",
+   "value": 47295.56,
+   "value_text": "$47,296",
+   "chg_text": "+0.21%",
+   "chg_dir": "up",
+   "chg_pct": 0.21,
+   "chg": 100.96,
+   "asof": "2026-12-20T13:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -201,20 +201,20 @@
    "link": "https://www.mk.co.kr/news/stock/12238482"
   },
   {
-   "title": "맥쿼리 \"韓 이익 늘고 주가는 뚝…이미 싸진 주가가 버틸지 관건\"",
-   "gist": "맥쿼리증권은 20일 한국 증시가 내년에 눈높이 조정과 주가 재평가 가능성이 있는 시장이라면서도, 실제 투자 여…",
-   "source": "연합뉴스",
-   "at": "2026-12-19T22:01:07Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261218163200008"
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "gist": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+   "source": "CNBC",
+   "at": "2026-12-20T12:45:45Z",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
   },
   {
-   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "gist": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of…",
+   "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+   "gist": "Contrarian analysts continue to believe the market’s trend is down…",
    "source": "MarketWatch",
-   "at": "2026-12-19T19:31:00Z",
+   "at": "2026-12-20T13:00:00Z",
    "lang": "en",
-   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
+   "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -261,9 +261,9 @@
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "약",
-   "chg_text": "-1.40%",
-   "chg_pct": -1.4,
+   "state": "중립",
+   "chg_text": "+0.21%",
+   "chg_pct": 0.21,
    "note": ""
   }
  ],
@@ -289,5 +289,5 @@
   "코스피는 12/19 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1270
+ "collect_ms": 1295
 }
