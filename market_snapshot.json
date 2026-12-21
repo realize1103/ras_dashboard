@@ -1,53 +1,53 @@
 {
- "updated_at": "2026-12-21T20:32:12Z",
+ "updated_at": "2026-12-21T21:31:01Z",
  "reason": "manual",
- "summary": "국내 증시가 수급 개선에 힘입어 올랐습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
+ "summary": "신용 스프레드 안정이 위험 선호를 뒷받침했습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
  "numbers": [
   {
    "key": "spx",
    "label": "S&P 500",
-   "value": 7342.45,
-   "value_text": "7,342.45",
-   "chg_text": "+0.56%",
+   "value": 7349.16,
+   "value_text": "7,349.16",
+   "chg_text": "+0.66%",
    "chg_dir": "up",
-   "chg_pct": 0.56,
-   "chg": 41.12,
-   "asof": "2026-12-21T20:32:12Z",
+   "chg_pct": 0.66,
+   "chg": 47.83,
+   "asof": "2026-12-21T21:20:00Z",
    "src": "CNBC"
   },
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 40.2,
+   "value": 40.1,
    "value_text": "40",
    "chg_text": "전주 대비 +14",
    "chg_dir": "up",
    "sub": "공포",
-   "asof": "2026-12-21T20:25:09+00:00",
+   "asof": "2026-12-21T21:17:09+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1332.97,
-   "value_text": "1,332.97원",
-   "chg_text": "-0.75%",
+   "value": 1333.27,
+   "value_text": "1,333.27원",
+   "chg_text": "-0.73%",
    "chg_dir": "down",
-   "chg_pct": -0.75,
-   "chg": -10.06,
-   "asof": "2026-12-21T20:32:00Z",
+   "chg_pct": -0.73,
+   "chg": -9.76,
+   "asof": "2026-12-21T21:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 5.018,
-   "value_text": "5.018%",
-   "chg_text": "+3.9bp",
+   "value": 5.016,
+   "value_text": "5.016%",
+   "chg_text": "+3.7bp",
    "chg_dir": "up",
-   "chg_pct": 0.78,
-   "chg": 0.039,
-   "asof": "2026-12-21T20:30:49Z",
+   "chg_pct": 0.74,
+   "chg": 0.037,
+   "asof": "2026-12-21T21:30:53Z",
    "src": "CNBC"
   },
   {
@@ -55,23 +55,23 @@
    "label": "코스피",
    "value": 5290.34,
    "value_text": "5,290.34",
-   "chg_text": "+2.72%",
-   "chg_dir": "up",
-   "chg_pct": 2.72,
-   "chg": 139.86,
-   "asof": "2026-12-21T11:05:40Z",
+   "chg_text": "0.00%",
+   "chg_dir": "flat",
+   "chg_pct": 0.0,
+   "chg": null,
+   "asof": "2026-12-21T21:00:00Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 44574.76,
-   "value_text": "$44,575",
-   "chg_text": "-3.90%",
+   "value": 44807.39,
+   "value_text": "$44,807",
+   "chg_text": "-3.40%",
    "chg_dir": "down",
-   "chg_pct": -3.9,
-   "chg": -1810.03,
-   "asof": "2026-12-21T20:32:00Z",
+   "chg_pct": -3.4,
+   "chg": -1577.4,
+   "asof": "2026-12-21T21:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -79,13 +79,13 @@
   {
    "key": "ndx",
    "label": "나스닥",
-   "value": 24970.804,
-   "value_text": "24,970.80",
-   "chg_text": "+0.33%",
+   "value": 25017.284,
+   "value_text": "25,017.28",
+   "chg_text": "+0.52%",
    "chg_dir": "up",
-   "chg_pct": 0.33,
-   "chg": 82.624,
-   "asof": "2026-12-21T20:32:12Z",
+   "chg_pct": 0.52,
+   "chg": 129.104,
+   "asof": "2026-12-21T21:31:01Z",
    "src": "CNBC"
   },
   {
@@ -103,44 +103,44 @@
   {
    "key": "gold",
    "label": "금",
-   "value": 3630.1,
-   "value_text": "$3,630.10",
-   "chg_text": "-1.30%",
+   "value": 3636.4,
+   "value_text": "$3,636.40",
+   "chg_text": "-1.13%",
    "chg_dir": "down",
-   "chg_pct": -1.3,
-   "chg": -47.8,
-   "asof": "2026-12-21T20:22:03Z",
+   "chg_pct": -1.13,
+   "chg": -41.5,
+   "asof": "2026-12-21T21:20:46Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 40.2,
+  "score": 40.1,
   "rating": "fear",
   "rating_ko": "공포",
   "prev_close": 38.5714285714286,
   "prev_week": 25.7714285714286,
   "prev_month": 18.5873840445269,
   "prev_year": 44.199999999999996,
-  "asof": "2026-12-21T20:25:09+00:00"
+  "asof": "2026-12-21T21:17:09+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "보통",
-   "note": "달러 인덱스 106.20 보합권, VIX 17.01, 공포·탐욕 40(공포)."
+   "note": "달러 인덱스 106.19 보합권, VIX 17.00, 공포·탐욕 40(공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 5.018%(+3.9bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 5.016%(+3.7bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
    "name": "신용 스프레드",
    "verdict": "도움 쪽",
-   "note": "하이일드(HYG)가 투자등급(LQD) 대비 +0.35%p 강세, 5일 상대 성과 +1.01%p, HYG $76.18 · LQD $103.02."
+   "note": "하이일드(HYG)가 투자등급(LQD) 대비 +0.38%p 강세, 5일 상대 성과 +1.04%p, HYG $76.16 · LQD $102.97."
   },
   {
    "key": "oil",
@@ -176,21 +176,29 @@
   }
  ],
  "top_news": {
-  "title": "[표] 코스피 지수선물·옵션 시세표(21일)-3",
-  "gist": "◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)…",
+  "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…S&P 0.7%↑",
+  "gist": "김연숙 특파원 = 21일(현지시간) 미국 뉴욕 증시는 기술주 반등에 힘입어 3대 주요 지수가 4거래일 연속 상승했다.",
   "source": "연합뉴스",
-  "at": "2026-12-21T07:30:55Z",
+  "at": "2026-12-21T21:11:33Z",
   "lang": "ko",
-  "link": "https://www.yna.co.kr/view/AKR20261221137200008"
+  "link": "https://www.yna.co.kr/view/AKR20261222009300072"
  },
  "news": [
   {
-   "title": "[표] 코스피 지수선물·옵션 시세표(21일)-3",
-   "gist": "◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)…",
+   "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…S&P 0.7%↑",
+   "gist": "김연숙 특파원 = 21일(현지시간) 미국 뉴욕 증시는 기술주 반등에 힘입어 3대 주요 지수가 4거래일 연속 상승했다.",
    "source": "연합뉴스",
-   "at": "2026-12-21T07:30:55Z",
+   "at": "2026-12-21T21:11:33Z",
    "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261221137200008"
+   "link": "https://www.yna.co.kr/view/AKR20261222009300072"
+  },
+  {
+   "title": "[코스피·코스닥 전 거래일(21일) 주요공시]",
+   "gist": "▲ 코어라인소프트[384470], 13억500만원 제3자배정 유상증자…",
+   "source": "연합뉴스",
+   "at": "2026-12-21T21:05:00Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261221158800008"
   },
   {
    "title": "일학개미들도 보안株 쓸어담아 … 이달 들어 40% 넘게 오른 곳도",
@@ -207,14 +215,6 @@
    "at": "2026-12-21T08:43:49Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12239581"
-  },
-  {
-   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "gist": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for…",
-   "source": "CNBC",
-   "at": "2026-12-21T15:09:00Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
   }
  ],
  "strength": [
@@ -222,32 +222,32 @@
    "key": "us_stock",
    "name": "미국주식",
    "state": "강",
-   "chg_text": "+0.56%",
-   "chg_pct": 0.56,
+   "chg_text": "+0.66%",
+   "chg_pct": 0.66,
    "note": ""
   },
   {
    "key": "kr_stock",
    "name": "국내주식",
-   "state": "강",
-   "chg_text": "+2.72%",
-   "chg_pct": 2.72,
+   "state": "중립",
+   "chg_text": "+0.00%",
+   "chg_pct": 0.0,
    "note": ""
   },
   {
    "key": "us_bond",
    "name": "미국채",
    "state": "약",
-   "chg_text": "+0.78%",
-   "chg_pct": 0.78,
+   "chg_text": "+0.74%",
+   "chg_pct": 0.74,
    "note": "금리 상승 · 약"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.09%",
-   "chg_pct": -0.09,
+   "chg_text": "-0.10%",
+   "chg_pct": -0.1,
    "note": "달러 약세"
   },
   {
@@ -262,8 +262,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-3.90%",
-   "chg_pct": -3.9,
+   "chg_text": "-3.40%",
+   "chg_pct": -3.4,
    "note": ""
   }
  ],
@@ -271,12 +271,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 5.018% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 5.016% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,330원 아래로 더 내려가는지",
-   "note": "현재 1,332.97원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,333.27원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -285,8 +285,8 @@
   }
  ],
  "notes": [
-  "코스피는 12/21 장 마감 기준입니다."
+  "코스피는 12/22 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1267
+ "collect_ms": 1534
 }
