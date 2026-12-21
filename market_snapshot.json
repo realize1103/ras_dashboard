@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T09:30:54Z",
+ "updated_at": "2026-12-21T10:30:55Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
  "numbers": [
@@ -11,9 +11,9 @@
    "chg_text": "+1.46%",
    "chg_dir": "up",
    "chg_pct": 1.46,
-   "chg": 104.73,
-   "asof": "2026-12-18T21:00:00Z",
-   "src": "CNBC"
+   "chg": 104.7299,
+   "asof": "2026-12-18T21:40:32Z",
+   "src": "Yahoo"
   },
   {
    "key": "fg",
@@ -23,32 +23,32 @@
    "chg_text": "전주 대비 +13",
    "chg_dir": "up",
    "sub": "공포",
-   "asof": "2026-12-21T09:11:16+00:00",
+   "asof": "2026-12-21T10:11:16+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1333.72,
-   "value_text": "1,333.72원",
-   "chg_text": "-0.69%",
+   "value": 1334.0,
+   "value_text": "1,334.00원",
+   "chg_text": "-0.67%",
    "chg_dir": "down",
-   "chg_pct": -0.69,
-   "chg": -9.31,
-   "asof": "2026-12-21T09:30:00Z",
+   "chg_pct": -0.67,
+   "chg": -9.03,
+   "asof": "2026-12-21T10:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.993,
-   "value_text": "4.993%",
-   "chg_text": "+1.4bp",
+   "value": 4.979,
+   "value_text": "4.979%",
+   "chg_text": "+0.8bp",
    "chg_dir": "up",
-   "chg_pct": 0.28,
-   "chg": 0.014,
-   "asof": "2026-12-21T09:30:10Z",
-   "src": "CNBC"
+   "chg_pct": 0.16,
+   "chg": 0.008,
+   "asof": "2026-12-18T19:59:54Z",
+   "src": "Yahoo"
   },
   {
    "key": "kospi",
@@ -60,18 +60,18 @@
    "chg_pct": 2.72,
    "chg": 139.86,
    "asof": "2026-12-21T06:30:40Z",
-   "src": "CNBC"
+   "src": "Yahoo"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 45324.94,
-   "value_text": "$45,325",
-   "chg_text": "-2.28%",
+   "value": 45151.94,
+   "value_text": "$45,152",
+   "chg_text": "-2.66%",
    "chg_dir": "down",
-   "chg_pct": -2.28,
-   "chg": -1059.85,
-   "asof": "2026-12-21T09:30:00Z",
+   "chg_pct": -2.66,
+   "chg": -1232.85,
+   "asof": "2026-12-21T10:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 81.07,
-   "value_text": "$81.07",
-   "chg_text": "-0.22%",
-   "chg_dir": "down",
-   "chg_pct": -0.22,
-   "chg": -0.18,
-   "asof": "2026-12-21T09:03:18Z",
+   "value": 81.33,
+   "value_text": "$81.33",
+   "chg_text": "+0.10%",
+   "chg_dir": "up",
+   "chg_pct": 0.1,
+   "chg": 0.08,
+   "asof": "2026-12-21T10:18:10Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3660.7,
-   "value_text": "$3,660.70",
-   "chg_text": "-0.47%",
+   "value": 3662.8,
+   "value_text": "$3,662.80",
+   "chg_text": "-0.41%",
    "chg_dir": "down",
-   "chg_pct": -0.47,
-   "chg": -17.2,
-   "asof": "2026-12-21T09:20:52Z",
+   "chg_pct": -0.41,
+   "chg": -15.1,
+   "asof": "2026-12-21T10:20:54Z",
    "src": "CNBC"
   }
  ],
@@ -121,20 +121,20 @@
   "prev_week": 25.7714285714286,
   "prev_month": 18.5873840445269,
   "prev_year": 44.199999999999996,
-  "asof": "2026-12-21T09:11:16+00:00"
+  "asof": "2026-12-21T10:11:16+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "보통",
-   "note": "달러 인덱스 106.28 보합권, VIX 17.78, 공포·탐욕 39(공포)."
+   "note": "달러 인덱스 106.22 보합권, VIX 17.71, 공포·탐욕 39(공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.993%(+1.4bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 4.979%(+0.8bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $81.07(-0.22%)."
+   "note": "WTI $81.33(+0.10%)."
   }
  ],
  "agenda": [
@@ -201,6 +201,14 @@
    "link": "https://www.yna.co.kr/view/AKR20261221130000002"
   },
   {
+   "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+   "gist": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already.",
+   "source": "MarketWatch",
+   "at": "2026-12-21T10:21:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories"
+  },
+  {
    "title": "[표] 코스피 지수선물·옵션 시세표(21일)-3",
    "gist": "◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)…",
    "source": "연합뉴스",
@@ -215,14 +223,6 @@
    "at": "2026-12-21T08:43:50Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12239582"
-  },
-  {
-   "title": "보안株 그야말로 '불기둥' … 안랩, 한달새 3배 치솟아",
-   "gist": "금융권을 중심으로 해킹 사고가 잇따르면서 국내 증시에서 사이버보안 관련주들의 강세가 이어지고 있다. 보안 대장주 안랩은 주가가 가파르게 상승하며 장중 한때 코스닥 시가총액 9위에…",
-   "source": "매일경제",
-   "at": "2026-12-21T08:43:49Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12239581"
   }
  ],
  "strength": [
@@ -246,32 +246,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "+0.28%",
-   "chg_pct": 0.28,
+   "chg_text": "+0.16%",
+   "chg_pct": 0.16,
    "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.01%",
-   "chg_pct": -0.01,
+   "chg_text": "-0.07%",
+   "chg_pct": -0.07,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "중립",
-   "chg_text": "-0.22%",
-   "chg_pct": -0.22,
+   "chg_text": "+0.10%",
+   "chg_pct": 0.1,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.28%",
-   "chg_pct": -2.28,
+   "chg_text": "-2.66%",
+   "chg_pct": -2.66,
    "note": ""
   }
  ],
@@ -279,12 +279,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.993% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 4.979% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,330원 아래로 더 내려가는지",
-   "note": "현재 1,333.72원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,334.00원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -297,5 +297,5 @@
   "코스피는 12/21 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1409
+ "collect_ms": 1204
 }
