@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-22T15:31:03Z",
+ "updated_at": "2026-12-22T16:31:22Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
   {
    "key": "spx",
    "label": "S&P 500",
-   "value": 7314.42,
-   "value_text": "7,314.42",
-   "chg_text": "-0.47%",
+   "value": 7293.45,
+   "value_text": "7,293.45",
+   "chg_text": "-0.76%",
    "chg_dir": "down",
-   "chg_pct": -0.47,
-   "chg": -34.74,
-   "asof": "2026-12-22T15:31:03Z",
+   "chg_pct": -0.76,
+   "chg": -55.71,
+   "asof": "2026-12-22T16:31:22Z",
    "src": "CNBC"
   },
   {
@@ -23,31 +23,31 @@
    "chg_text": "전주 대비 +20",
    "chg_dir": "up",
    "sub": "공포",
-   "asof": "2026-12-22T15:27:21+00:00",
+   "asof": "2026-12-22T16:26:39+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1337.13,
-   "value_text": "1,337.13원",
-   "chg_text": "+0.32%",
+   "value": 1336.81,
+   "value_text": "1,336.81원",
+   "chg_text": "+0.30%",
    "chg_dir": "up",
-   "chg_pct": 0.32,
-   "chg": 4.26,
-   "asof": "2026-12-22T15:30:00Z",
+   "chg_pct": 0.3,
+   "chg": 3.94,
+   "asof": "2026-12-22T16:31:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 5.011,
-   "value_text": "5.011%",
-   "chg_text": "+0.2bp",
+   "value": 5.016,
+   "value_text": "5.016%",
+   "chg_text": "+0.7bp",
    "chg_dir": "up",
-   "chg_pct": 0.04,
-   "chg": 0.002,
-   "asof": "2026-12-22T15:31:02Z",
+   "chg_pct": 0.14,
+   "chg": 0.007,
+   "asof": "2026-12-22T16:31:19Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 45353.98,
-   "value_text": "$45,354",
-   "chg_text": "+1.05%",
+   "value": 45269.96,
+   "value_text": "$45,270",
+   "chg_text": "+0.86%",
    "chg_dir": "up",
-   "chg_pct": 1.05,
-   "chg": 470.44,
-   "asof": "2026-12-22T15:30:00Z",
+   "chg_pct": 0.86,
+   "chg": 386.42,
+   "asof": "2026-12-22T16:31:00Z",
    "src": "CNBC"
   }
  ],
@@ -79,37 +79,37 @@
   {
    "key": "ndx",
    "label": "나스닥",
-   "value": 24757.928,
-   "value_text": "24,757.93",
-   "chg_text": "-1.04%",
+   "value": 24632.851,
+   "value_text": "24,632.85",
+   "chg_text": "-1.54%",
    "chg_dir": "down",
-   "chg_pct": -1.04,
-   "chg": -259.355,
-   "asof": "2026-12-22T15:31:03Z",
+   "chg_pct": -1.54,
+   "chg": -384.433,
+   "asof": "2026-12-22T16:31:22Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 84.18,
-   "value_text": "$84.18",
-   "chg_text": "+3.07%",
+   "value": 84.49,
+   "value_text": "$84.49",
+   "chg_text": "+3.45%",
    "chg_dir": "up",
-   "chg_pct": 3.07,
-   "chg": 2.51,
-   "asof": "2026-12-22T15:21:00Z",
+   "chg_pct": 3.45,
+   "chg": 2.82,
+   "asof": "2026-12-22T16:21:16Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3628.1,
-   "value_text": "$3,628.10",
-   "chg_text": "-0.21%",
+   "value": 3610.8,
+   "value_text": "$3,610.80",
+   "chg_text": "-0.69%",
    "chg_dir": "down",
-   "chg_pct": -0.21,
-   "chg": -7.8,
-   "asof": "2026-12-22T15:21:01Z",
+   "chg_pct": -0.69,
+   "chg": -25.1,
+   "asof": "2026-12-22T16:21:19Z",
    "src": "CNBC"
   }
  ],
@@ -121,32 +121,32 @@
   "prev_week": 24.0285714285714,
   "prev_month": 18.5873840445269,
   "prev_year": 54.88571428571429,
-  "asof": "2026-12-22T15:27:21+00:00"
+  "asof": "2026-12-22T16:26:39+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "보통",
-   "note": "달러 인덱스 106.07 보합권, VIX 17.33, 공포·탐욕 44(공포)."
+   "note": "달러 인덱스 106.17 보합권, VIX 17.81, 공포·탐욕 44(공포)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 5.011%(+0.2bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 5.016%(+0.7bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
    "name": "신용 스프레드",
    "verdict": "도움 쪽",
-   "note": "하이일드(HYG)가 투자등급(LQD) 대비 -0.04%p 약세, 5일 상대 성과 +1.00%p, HYG $76.12 · LQD $102.95."
+   "note": "하이일드(HYG)가 투자등급(LQD) 대비 -0.10%p 약세, 5일 상대 성과 +0.93%p, HYG $76.05 · LQD $102.93."
   },
   {
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $84.18(+3.07%), 상승 압력."
+   "note": "WTI $84.49(+3.45%), 상승 압력."
   }
  ],
  "agenda": [
@@ -193,14 +193,6 @@
    "link": "https://www.yna.co.kr/view/AKR20261223000300009"
   },
   {
-   "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
-   "gist": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
-   "source": "MarketWatch",
-   "at": "2026-12-22T14:00:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories"
-  },
-  {
    "title": "[표] 코스피 지수선물·옵션 시세표(22일)-3",
    "gist": "◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)…",
    "source": "연합뉴스",
@@ -215,6 +207,14 @@
    "at": "2026-12-22T08:44:37Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12240618"
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "gist": "U.S.",
+   "source": "CNBC",
+   "at": "2026-12-22T16:30:11Z",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
   }
  ],
  "strength": [
@@ -222,8 +222,8 @@
    "key": "us_stock",
    "name": "미국주식",
    "state": "약",
-   "chg_text": "-0.47%",
-   "chg_pct": -0.47,
+   "chg_text": "-0.76%",
+   "chg_pct": -0.76,
    "note": ""
   },
   {
@@ -238,32 +238,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "+0.04%",
-   "chg_pct": 0.04,
+   "chg_text": "+0.14%",
+   "chg_pct": 0.14,
    "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.09%",
-   "chg_pct": -0.09,
-   "note": "달러 약세"
+   "chg_text": "+0.01%",
+   "chg_pct": 0.01,
+   "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+3.07%",
-   "chg_pct": 3.07,
+   "chg_text": "+3.45%",
+   "chg_pct": 3.45,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.05%",
-   "chg_pct": 1.05,
+   "chg_text": "+0.86%",
+   "chg_pct": 0.86,
    "note": ""
   }
  ],
@@ -271,12 +271,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 5.011% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 5.016% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,337.13원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,336.81원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -288,5 +288,5 @@
   "코스피는 12/22 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1128
+ "collect_ms": 1316
 }
