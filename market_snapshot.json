@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T05:33:47Z",
+ "updated_at": "2026-12-22T06:32:05Z",
  "reason": "manual",
  "summary": "신용 스프레드 안정이 위험 선호를 뒷받침했습니다. 다만 국내 증시 약세가 부담입니다.",
  "numbers": [
@@ -29,13 +29,13 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1339.13,
-   "value_text": "1,339.13원",
-   "chg_text": "+0.47%",
+   "value": 1339.47,
+   "value_text": "1,339.47원",
+   "chg_text": "+0.50%",
    "chg_dir": "up",
-   "chg_pct": 0.47,
-   "chg": 6.26,
-   "asof": "2026-12-22T05:33:00Z",
+   "chg_pct": 0.5,
+   "chg": 6.6,
+   "asof": "2026-12-22T06:31:00Z",
    "src": "CNBC"
   },
   {
@@ -47,31 +47,31 @@
    "chg_dir": "up",
    "chg_pct": 0.04,
    "chg": 0.002,
-   "asof": "2026-12-22T05:33:30Z",
+   "asof": "2026-12-22T06:31:00Z",
    "src": "CNBC"
   },
   {
    "key": "kospi",
    "label": "코스피",
-   "value": 5173.29,
-   "value_text": "5,173.29",
-   "chg_text": "-2.21%",
+   "value": 5156.44,
+   "value_text": "5,156.44",
+   "chg_text": "-2.53%",
    "chg_dir": "down",
-   "chg_pct": -2.21,
-   "chg": -117.05,
-   "asof": "2026-12-22T05:13:40Z",
+   "chg_pct": -2.53,
+   "chg": -133.9,
+   "asof": "2026-12-22T06:12:00Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 45002.9,
-   "value_text": "$45,003",
-   "chg_text": "+0.27%",
-   "chg_dir": "up",
-   "chg_pct": 0.27,
-   "chg": 119.36,
-   "asof": "2026-12-22T05:33:00Z",
+   "value": 44848.57,
+   "value_text": "$44,849",
+   "chg_text": "-0.08%",
+   "chg_dir": "down",
+   "chg_pct": -0.08,
+   "chg": -34.97,
+   "asof": "2026-12-22T06:31:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 81.38,
-   "value_text": "$81.38",
-   "chg_text": "-0.36%",
+   "value": 81.36,
+   "value_text": "$81.36",
+   "chg_text": "-0.38%",
    "chg_dir": "down",
-   "chg_pct": -0.36,
-   "chg": -0.29,
-   "asof": "2026-12-22T05:23:28Z",
+   "chg_pct": -0.38,
+   "chg": -0.31,
+   "asof": "2026-12-22T06:21:57Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3621.2,
-   "value_text": "$3,621.20",
-   "chg_text": "-0.40%",
+   "value": 3616.4,
+   "value_text": "$3,616.40",
+   "chg_text": "-0.54%",
    "chg_dir": "down",
-   "chg_pct": -0.4,
-   "chg": -14.7,
-   "asof": "2026-12-22T05:23:41Z",
+   "chg_pct": -0.54,
+   "chg": -19.5,
+   "asof": "2026-12-22T06:22:02Z",
    "src": "CNBC"
   }
  ],
@@ -128,7 +128,7 @@
    "key": "liquidity",
    "name": "유동성",
    "verdict": "보통",
-   "note": "달러 인덱스 106.24 보합권, VIX 17.00, 공포·탐욕 40(공포)."
+   "note": "달러 인덱스 106.28 보합권, VIX 17.00, 공포·탐욕 40(공포)."
   },
   {
    "key": "rates",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $81.38(-0.36%)."
+   "note": "WTI $81.36(-0.38%)."
   }
  ],
  "agenda": [
@@ -176,14 +176,22 @@
   }
  ],
  "top_news": {
-  "title": "“돌아온 1세대 ETF 운용사”...유리자산운용, 브랜드 재편하며 15년만에 신규 ETF 출시",
-  "gist": "SKY미국코어반도체액티브 기존 TREX에서 브랜드 변경 “유리운용이 직접 선별” 강조 내년에 2개 ETF 추가 출시 목표국내 상장지수펀드(ETF) 1세대 운용사 중 하나인 유리자산…",
-  "source": "매일경제",
-  "at": "2026-12-22T05:04:57Z",
+  "title": "반도체·방산·원전 코스닥 상장 지원…맞춤형 심사 도입",
+  "gist": "한국거래소가 반도체·방산·원자력 기업의 원활한 상장을 지원하기 위한 코스닥 상장규정 시행세칙 개정을 예고했다.",
+  "source": "연합뉴스",
+  "at": "2026-12-22T05:42:03Z",
   "lang": "ko",
-  "link": "https://www.mk.co.kr/news/stock/12240241"
+  "link": "https://www.yna.co.kr/view/AKR20261222110300008"
  },
  "news": [
+  {
+   "title": "반도체·방산·원전 코스닥 상장 지원…맞춤형 심사 도입",
+   "gist": "한국거래소가 반도체·방산·원자력 기업의 원활한 상장을 지원하기 위한 코스닥 상장규정 시행세칙 개정을 예고했다.",
+   "source": "연합뉴스",
+   "at": "2026-12-22T05:42:03Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261222110300008"
+  },
   {
    "title": "“돌아온 1세대 ETF 운용사”...유리자산운용, 브랜드 재편하며 15년만에 신규 ETF 출시",
    "gist": "SKY미국코어반도체액티브 기존 TREX에서 브랜드 변경 “유리운용이 직접 선별” 강조 내년에 2개 ETF 추가 출시 목표국내 상장지수펀드(ETF) 1세대 운용사 중 하나인 유리자산…",
@@ -191,14 +199,6 @@
    "at": "2026-12-22T05:04:57Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12240241"
-  },
-  {
-   "title": "[MK시그널] 인텔리안테크, 저궤도 위성 안테나 수주 및 실적 턴어라운드 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 29.56%",
-   "gist": "12월 22일 인텔리안테크(189300)가 상승 중이다. 전 거래일 인텔리안테크 주가는 종가기준 67,800원 상승으로 마감했다. 현재 72,500원으로 (9시 6분 기준) 전일…",
-   "source": "매일경제",
-   "at": "2026-12-22T00:36:20Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12239995"
   },
   {
    "title": "美상무부, 자국 데이터센터 中 원격접속도 차단",
@@ -209,12 +209,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261222103100009"
   },
   {
-   "title": "토스증권, '시각장애인 증권앱 접근성 개선' AI 개발가이드 공개",
-   "gist": "토스증권은 금융사들이 시각장애인의 증권앱 접근성을 개선할 수 있도록 관련 개발 가이드를 글로벌 개발자 플랫폼…",
-   "source": "연합뉴스",
-   "at": "2026-12-22T04:24:08Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261222102500008"
+   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "gist": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for…",
+   "source": "CNBC",
+   "at": "2026-12-21T15:09:00Z",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
   }
  ],
  "strength": [
@@ -230,8 +230,8 @@
    "key": "kr_stock",
    "name": "국내주식",
    "state": "약",
-   "chg_text": "-2.21%",
-   "chg_pct": -2.21,
+   "chg_text": "-2.53%",
+   "chg_pct": -2.53,
    "note": ""
   },
   {
@@ -246,24 +246,24 @@
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "+0.08%",
-   "chg_pct": 0.08,
+   "chg_text": "+0.11%",
+   "chg_pct": 0.11,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.36%",
-   "chg_pct": -0.36,
+   "chg_text": "-0.38%",
+   "chg_pct": -0.38,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "중립",
-   "chg_text": "+0.27%",
-   "chg_pct": 0.27,
+   "chg_text": "-0.08%",
+   "chg_pct": -0.08,
    "note": ""
   }
  ],
@@ -276,7 +276,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,339.13원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,339.47원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -289,5 +289,5 @@
   "코스피는 12/22 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1247
+ "collect_ms": 1274
 }
