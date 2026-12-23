@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T03:30:49Z",
+ "updated_at": "2026-12-23T04:30:50Z",
  "reason": "manual",
  "summary": "기술주 약세가 지수 발목을 잡았습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -29,13 +29,13 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1337.9,
-   "value_text": "1,337.90원",
-   "chg_text": "+0.07%",
+   "value": 1337.7,
+   "value_text": "1,337.70원",
+   "chg_text": "+0.05%",
    "chg_dir": "up",
-   "chg_pct": 0.07,
-   "chg": 0.87,
-   "asof": "2026-12-23T03:30:00Z",
+   "chg_pct": 0.05,
+   "chg": 0.67,
+   "asof": "2026-12-23T04:30:00Z",
    "src": "CNBC"
   },
   {
@@ -47,31 +47,31 @@
    "chg_dir": "up",
    "chg_pct": 0.26,
    "chg": 0.013,
-   "asof": "2026-12-23T03:30:32Z",
+   "asof": "2026-12-23T04:30:24Z",
    "src": "CNBC"
   },
   {
    "key": "kospi",
    "label": "코스피",
-   "value": 5209.89,
-   "value_text": "5,209.89",
-   "chg_text": "+0.71%",
+   "value": 5195.51,
+   "value_text": "5,195.51",
+   "chg_text": "+0.43%",
    "chg_dir": "up",
-   "chg_pct": 0.71,
-   "chg": 36.48,
-   "asof": "2026-12-23T03:10:40Z",
+   "chg_pct": 0.43,
+   "chg": 22.1,
+   "asof": "2026-12-23T04:10:40Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46983.74,
-   "value_text": "$46,984",
-   "chg_text": "-2.06%",
+   "value": 47137.29,
+   "value_text": "$47,137",
+   "chg_text": "-1.74%",
    "chg_dir": "down",
-   "chg_pct": -2.06,
-   "chg": -990.62,
-   "asof": "2026-12-23T03:30:00Z",
+   "chg_pct": -1.74,
+   "chg": -837.07,
+   "asof": "2026-12-23T04:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 84.08,
-   "value_text": "$84.08",
-   "chg_text": "-0.31%",
+   "value": 83.9,
+   "value_text": "$83.90",
+   "chg_text": "-0.52%",
    "chg_dir": "down",
-   "chg_pct": -0.31,
-   "chg": -0.26,
-   "asof": "2026-12-23T03:20:43Z",
+   "chg_pct": -0.52,
+   "chg": -0.44,
+   "asof": "2026-12-23T04:19:54Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3618.6,
-   "value_text": "$3,618.60",
-   "chg_text": "+0.31%",
-   "chg_dir": "up",
-   "chg_pct": 0.31,
-   "chg": 11.3,
-   "asof": "2026-12-23T03:20:46Z",
+   "value": 3606.3,
+   "value_text": "$3,606.30",
+   "chg_text": "-0.03%",
+   "chg_dir": "down",
+   "chg_pct": -0.03,
+   "chg": -1.0,
+   "asof": "2026-12-23T04:20:47Z",
    "src": "CNBC"
   }
  ],
@@ -128,7 +128,7 @@
    "key": "liquidity",
    "name": "유동성",
    "verdict": "보통",
-   "note": "달러 인덱스 106.20 보합권, VIX 17.35, 공포·탐욕 44(공포)."
+   "note": "달러 인덱스 106.28 보합권, VIX 17.35, 공포·탐욕 44(공포)."
   },
   {
    "key": "rates",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $84.08(-0.31%)."
+   "note": "WTI $83.90(-0.52%)."
   }
  ],
  "agenda": [
@@ -230,8 +230,8 @@
    "key": "kr_stock",
    "name": "국내주식",
    "state": "강",
-   "chg_text": "+0.71%",
-   "chg_pct": 0.71,
+   "chg_text": "+0.43%",
+   "chg_pct": 0.43,
    "note": ""
   },
   {
@@ -245,25 +245,25 @@
   {
    "key": "dollar",
    "name": "달러",
-   "state": "중립",
-   "chg_text": "+0.09%",
-   "chg_pct": 0.09,
+   "state": "강",
+   "chg_text": "+0.16%",
+   "chg_pct": 0.16,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.31%",
-   "chg_pct": -0.31,
+   "chg_text": "-0.52%",
+   "chg_pct": -0.52,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.06%",
-   "chg_pct": -2.06,
+   "chg_text": "-1.74%",
+   "chg_pct": -1.74,
    "note": ""
   }
  ],
@@ -276,7 +276,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,337.90원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,337.70원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -288,5 +288,5 @@
   "코스피는 12/23 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1158
+ "collect_ms": 1116
 }
