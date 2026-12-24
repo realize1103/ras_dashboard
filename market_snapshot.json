@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:30:46Z",
+ "updated_at": "2026-12-24T19:30:46Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -12,7 +12,7 @@
    "chg_dir": "up",
    "chg_pct": 0.71,
    "chg": 52.49,
-   "asof": "2026-12-24T18:20:00Z",
+   "asof": "2026-12-24T18:41:06Z",
    "src": "CNBC"
   },
   {
@@ -23,19 +23,19 @@
    "chg_text": "전주 대비 +17",
    "chg_dir": "up",
    "sub": "중립",
-   "asof": "2026-12-24T18:19:40+00:00",
+   "asof": "2026-12-24T19:14:29+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1333.37,
-   "value_text": "1,333.37원",
-   "chg_text": "-0.31%",
+   "value": 1333.31,
+   "value_text": "1,333.31원",
+   "chg_text": "-0.32%",
    "chg_dir": "down",
-   "chg_pct": -0.31,
-   "chg": -4.18,
-   "asof": "2026-12-24T18:30:00Z",
+   "chg_pct": -0.32,
+   "chg": -4.24,
+   "asof": "2026-12-24T19:30:00Z",
    "src": "CNBC"
   },
   {
@@ -47,7 +47,7 @@
    "chg_dir": "flat",
    "chg_pct": 0.0,
    "chg": null,
-   "asof": "2026-12-24T18:17:52Z",
+   "asof": "2026-12-24T19:30:00Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 48840.63,
-   "value_text": "$48,841",
-   "chg_text": "+4.10%",
+   "value": 48373.51,
+   "value_text": "$48,374",
+   "chg_text": "+3.11%",
    "chg_dir": "up",
-   "chg_pct": 4.1,
-   "chg": 1924.26,
-   "asof": "2026-12-24T18:30:00Z",
+   "chg_pct": 3.11,
+   "chg": 1457.14,
+   "asof": "2026-12-24T19:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -85,31 +85,31 @@
    "chg_dir": "up",
    "chg_pct": 0.63,
    "chg": 158.188,
-   "asof": "2026-12-24T18:30:46Z",
+   "asof": "2026-12-24T19:15:59Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.52,
-   "value_text": "$80.52",
-   "chg_text": "-0.95%",
+   "value": 80.93,
+   "value_text": "$80.93",
+   "chg_text": "-0.44%",
    "chg_dir": "down",
-   "chg_pct": -0.95,
-   "chg": -0.77,
-   "asof": "2026-12-24T18:20:29Z",
-   "src": "CNBC"
+   "chg_pct": -0.44,
+   "chg": -0.36,
+   "asof": "2026-12-24T18:44:59Z",
+   "src": "Yahoo"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3649.1,
-   "value_text": "$3,649.10",
-   "chg_text": "+0.84%",
+   "value": 3651.5,
+   "value_text": "$3,651.50",
+   "chg_text": "+0.91%",
    "chg_dir": "up",
-   "chg_pct": 0.84,
-   "chg": 30.5,
-   "asof": "2026-12-24T18:20:42Z",
+   "chg_pct": 0.91,
+   "chg": 32.9,
+   "asof": "2026-12-24T18:44:57Z",
    "src": "CNBC"
   }
  ],
@@ -121,14 +121,14 @@
   "prev_week": 37.4,
   "prev_month": 10.9613019891501,
   "prev_year": 58.0,
-  "asof": "2026-12-24T18:19:40+00:00"
+  "asof": "2026-12-24T19:14:29+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 106.06(-0.29%)로 약세, VIX 14.82로 안정, 공포·탐욕 54(중립)."
+   "note": "달러 인덱스 106.09(-0.26%)로 약세, VIX 14.82로 안정, 공포·탐욕 54(중립)."
   },
   {
    "key": "rates",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $80.52(-0.95%)."
+   "note": "WTI $80.93(-0.44%)."
   }
  ],
  "agenda": [
@@ -209,12 +209,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261224160800008"
   },
   {
-   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-   "gist": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+   "gist": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
    "source": "MarketWatch",
-   "at": "2026-12-24T18:24:00Z",
+   "at": "2026-12-24T19:08:00Z",
    "lang": "en",
-   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories"
+   "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -246,24 +246,24 @@
    "key": "dollar",
    "name": "달러",
    "state": "약",
-   "chg_text": "-0.29%",
-   "chg_pct": -0.29,
+   "chg_text": "-0.26%",
+   "chg_pct": -0.26,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.95%",
-   "chg_pct": -0.95,
+   "chg_text": "-0.44%",
+   "chg_pct": -0.44,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+4.10%",
-   "chg_pct": 4.1,
+   "chg_text": "+3.11%",
+   "chg_pct": 3.11,
    "note": ""
   }
  ],
@@ -276,7 +276,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,330원 아래로 더 내려가는지",
-   "note": "현재 1,333.37원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,333.31원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -288,5 +288,5 @@
   "코스피는 12/24 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1097
+ "collect_ms": 1214
 }
