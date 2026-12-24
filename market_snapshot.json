@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:31:02Z",
+ "updated_at": "2026-12-24T21:31:34Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -23,19 +23,19 @@
    "chg_text": "전주 대비 +17",
    "chg_dir": "up",
    "sub": "중립",
-   "asof": "2026-12-24T20:14:38+00:00",
+   "asof": "2026-12-24T21:14:46+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1333.45,
-   "value_text": "1,333.45원",
-   "chg_text": "-0.31%",
+   "value": 1333.02,
+   "value_text": "1,333.02원",
+   "chg_text": "-0.34%",
    "chg_dir": "down",
-   "chg_pct": -0.31,
-   "chg": -4.1,
-   "asof": "2026-12-24T20:30:00Z",
+   "chg_pct": -0.34,
+   "chg": -4.53,
+   "asof": "2026-12-24T21:31:00Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 48343.9,
-   "value_text": "$48,344",
-   "chg_text": "+3.04%",
+   "value": 48470.37,
+   "value_text": "$48,470",
+   "chg_text": "+3.31%",
    "chg_dir": "up",
-   "chg_pct": 3.04,
-   "chg": 1427.53,
-   "asof": "2026-12-24T20:31:00Z",
+   "chg_pct": 3.31,
+   "chg": 1554.0,
+   "asof": "2026-12-24T21:31:00Z",
    "src": "CNBC"
   }
  ],
@@ -121,7 +121,7 @@
   "prev_week": 37.4,
   "prev_month": 10.9613019891501,
   "prev_year": 58.0,
-  "asof": "2026-12-24T20:14:38+00:00"
+  "asof": "2026-12-24T21:14:46+00:00"
  },
  "mood": [
   {
@@ -176,29 +176,37 @@
   }
  ],
  "top_news": {
-  "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
-  "gist": "앤트로픽이 나스닥100 지수 편입 직후의 급락을 딛고 상장후 최고가를 기록하며 스페이스X의 시가총액을 바짝 뒤…",
+  "title": "산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음",
+  "gist": "성탄절 연휴를 앞둔 이번 주 뉴욕증시 주요 지수가 동반 상승했지만 반도체주는 미국의 대(對)중국 수출통제 강화…",
   "source": "연합뉴스",
-  "at": "2026-12-24T20:19:45Z",
+  "at": "2026-12-24T21:25:19Z",
   "lang": "ko",
-  "link": "https://www.yna.co.kr/view/AKR20261225005300009"
+  "link": "https://www.yna.co.kr/view/AKR20261225007600009"
  },
  "news": [
   {
-   "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
-   "gist": "앤트로픽이 나스닥100 지수 편입 직후의 급락을 딛고 상장후 최고가를 기록하며 스페이스X의 시가총액을 바짝 뒤…",
+   "title": "산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음",
+   "gist": "성탄절 연휴를 앞둔 이번 주 뉴욕증시 주요 지수가 동반 상승했지만 반도체주는 미국의 대(對)중국 수출통제 강화…",
    "source": "연합뉴스",
-   "at": "2026-12-24T20:19:45Z",
+   "at": "2026-12-24T21:25:19Z",
    "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261225005300009"
+   "link": "https://www.yna.co.kr/view/AKR20261225007600009"
   },
   {
-   "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-   "gist": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+   "title": "[코스피·코스닥 전 거래일(24일) 주요공시]",
+   "gist": "▲ 육일씨엔에쓰[191410] \"종속회사 컴버스테크 주식 28억원에 추가취득\"…",
+   "source": "연합뉴스",
+   "at": "2026-12-24T21:05:00Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261224165200008"
+  },
+  {
+   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+   "gist": "Friday, Dec. 25, will see plenty of closures for the holiday.",
    "source": "MarketWatch",
-   "at": "2026-12-24T17:59:00Z",
+   "at": "2026-12-24T21:00:00Z",
    "lang": "en",
-   "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories"
+   "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
   },
   {
    "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
@@ -207,14 +215,6 @@
    "at": "2026-12-24T07:09:08Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12242371"
-  },
-  {
-   "title": "[표] 주간 코스닥 외국인 순매수도 상위종목",
-   "gist": "(2026-12-21~2026-12-24)(단위:만원, 주)…",
-   "source": "연합뉴스",
-   "at": "2026-12-24T09:35:36Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261224160800008"
   }
  ],
  "strength": [
@@ -262,8 +262,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+3.04%",
-   "chg_pct": 3.04,
+   "chg_text": "+3.31%",
+   "chg_pct": 3.31,
    "note": ""
   }
  ],
@@ -276,7 +276,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,330원 아래로 더 내려가는지",
-   "note": "현재 1,333.45원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,333.02원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -288,5 +288,5 @@
   "코스피는 12/24 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1282
+ "collect_ms": 1156
 }
