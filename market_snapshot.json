@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:30:48Z",
+ "updated_at": "2026-12-24T10:31:56Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -23,31 +23,31 @@
    "chg_text": "전주 대비 +11",
    "chg_dir": "up",
    "sub": "중립",
-   "asof": "2026-12-24T09:13:46+00:00",
+   "asof": "2026-12-24T10:14:01+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1335.22,
-   "value_text": "1,335.22원",
-   "chg_text": "-0.17%",
+   "value": 1334.77,
+   "value_text": "1,334.77원",
+   "chg_text": "-0.21%",
    "chg_dir": "down",
-   "chg_pct": -0.17,
-   "chg": -2.33,
-   "asof": "2026-12-24T09:30:00Z",
+   "chg_pct": -0.21,
+   "chg": -2.78,
+   "asof": "2026-12-24T10:31:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 5.015,
-   "value_text": "5.015%",
-   "chg_text": "-1.3bp",
+   "value": 5.022,
+   "value_text": "5.022%",
+   "chg_text": "-0.6bp",
    "chg_dir": "down",
-   "chg_pct": -0.26,
-   "chg": -0.013,
-   "asof": "2026-12-24T09:30:23Z",
+   "chg_pct": -0.12,
+   "chg": -0.006,
+   "asof": "2026-12-24T10:31:53Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 48174.39,
-   "value_text": "$48,174",
-   "chg_text": "+2.68%",
+   "value": 48312.91,
+   "value_text": "$48,313",
+   "chg_text": "+2.98%",
    "chg_dir": "up",
-   "chg_pct": 2.68,
-   "chg": 1258.02,
-   "asof": "2026-12-24T09:30:00Z",
+   "chg_pct": 2.98,
+   "chg": 1396.54,
+   "asof": "2026-12-24T10:31:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.75,
-   "value_text": "$80.75",
-   "chg_text": "-0.66%",
+   "value": 80.95,
+   "value_text": "$80.95",
+   "chg_text": "-0.42%",
    "chg_dir": "down",
-   "chg_pct": -0.66,
-   "chg": -0.54,
-   "asof": "2026-12-24T09:20:46Z",
+   "chg_pct": -0.42,
+   "chg": -0.34,
+   "asof": "2026-12-24T10:21:55Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3675.5,
-   "value_text": "$3,675.50",
-   "chg_text": "+1.57%",
+   "value": 3665.9,
+   "value_text": "$3,665.90",
+   "chg_text": "+1.31%",
    "chg_dir": "up",
-   "chg_pct": 1.57,
-   "chg": 56.9,
-   "asof": "2026-12-24T09:20:37Z",
+   "chg_pct": 1.31,
+   "chg": 47.3,
+   "asof": "2026-12-24T10:21:54Z",
    "src": "CNBC"
   }
  ],
@@ -121,20 +121,20 @@
   "prev_week": 37.4,
   "prev_month": 10.9613019891501,
   "prev_year": 58.0,
-  "asof": "2026-12-24T09:13:46+00:00"
+  "asof": "2026-12-24T10:14:01+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 106.35 보합권, VIX 15.61로 안정, 공포·탐욕 49(중립)."
+   "note": "달러 인덱스 106.29 보합권, VIX 15.59로 안정, 공포·탐욕 49(중립)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 5.015%(-1.3bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 5.022%(-0.6bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $80.75(-0.66%)."
+   "note": "WTI $80.95(-0.42%)."
   }
  ],
  "agenda": [
@@ -193,20 +193,20 @@
    "link": "https://www.mk.co.kr/news/stock/12242371"
   },
   {
-   "title": "싱가포르, 엔비디아 칩 밀수 의혹 관련 메가스피드 기소",
-   "gist": "싱가포르 당국이 엔비디아의 인공지능(AI) 반도체 밀수 의혹과 관련해 메가스피드를 기소한다.",
+   "title": "[표] 주간 코스닥 외국인 순매수도 상위종목",
+   "gist": "(2026-12-21~2026-12-24)(단위:만원, 주)…",
    "source": "연합뉴스",
-   "at": "2026-12-24T07:19:44Z",
+   "at": "2026-12-24T09:35:36Z",
    "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261224135800009"
+   "link": "https://www.yna.co.kr/view/AKR20261224160800008"
   },
   {
-   "title": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
-   "gist": "코스피가 24일 전 거래일보다 1% 넘게 오르며 출발했다. 장 초반 상승폭이 1% 아래로 줄어든 가운데 삼성전자와 SK하이닉스는 나란히 1%대 강세를 보였다. 이날 오전 9시 8분…",
-   "source": "매일경제",
-   "at": "2026-12-24T00:47:18Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12241966"
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "gist": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes a…",
+   "source": "CNBC",
+   "at": "2026-12-23T21:02:02Z",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
   }
  ],
  "strength": [
@@ -230,32 +230,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "-0.26%",
-   "chg_pct": -0.26,
+   "chg_text": "-0.12%",
+   "chg_pct": -0.12,
    "note": "금리 하락 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.02%",
-   "chg_pct": -0.02,
+   "chg_text": "-0.07%",
+   "chg_pct": -0.07,
    "note": "달러 약세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.66%",
-   "chg_pct": -0.66,
+   "chg_text": "-0.42%",
+   "chg_pct": -0.42,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+2.68%",
-   "chg_pct": 2.68,
+   "chg_text": "+2.98%",
+   "chg_pct": 2.98,
    "note": ""
   }
  ],
@@ -263,12 +263,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 5.015% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 5.022% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,330원 아래로 더 내려가는지",
-   "note": "현재 1,335.22원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,334.77원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -281,5 +281,5 @@
   "코스피는 12/24 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1147
+ "collect_ms": 1221
 }
