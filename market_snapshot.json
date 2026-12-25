@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:30:41Z",
+ "updated_at": "2026-12-25T02:30:42Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -29,13 +29,13 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1333.07,
-   "value_text": "1,333.07원",
+   "value": 1333.05,
+   "value_text": "1,333.05원",
    "chg_text": "-0.03%",
    "chg_dir": "down",
    "chg_pct": -0.03,
-   "chg": -0.38,
-   "asof": "2026-12-25T01:22:00Z",
+   "chg": -0.4,
+   "asof": "2026-12-25T02:20:00Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49311.13,
-   "value_text": "$49,311",
-   "chg_text": "+1.51%",
+   "value": 49470.15,
+   "value_text": "$49,470",
+   "chg_text": "+1.83%",
    "chg_dir": "up",
-   "chg_pct": 1.51,
-   "chg": 732.33,
-   "asof": "2026-12-25T01:30:00Z",
+   "chg_pct": 1.83,
+   "chg": 891.35,
+   "asof": "2026-12-25T02:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,14 +91,14 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.63,
-   "value_text": "$80.63",
-   "chg_text": "-0.81%",
+   "value": 80.93,
+   "value_text": "$80.93",
+   "chg_text": "-0.44%",
    "chg_dir": "down",
-   "chg_pct": -0.81,
-   "chg": -0.66,
-   "asof": "2026-12-25T00:06:34Z",
-   "src": "CNBC"
+   "chg_pct": -0.44,
+   "chg": -0.36,
+   "asof": "2026-12-24T18:44:59Z",
+   "src": "Yahoo"
   },
   {
    "key": "gold",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $80.63(-0.81%)."
+   "note": "WTI $80.93(-0.44%)."
   }
  ],
  "agenda": [
@@ -246,16 +246,16 @@
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-0.81%",
-   "chg_pct": -0.81,
+   "chg_text": "-0.44%",
+   "chg_pct": -0.44,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.51%",
-   "chg_pct": 1.51,
+   "chg_text": "+1.83%",
+   "chg_pct": 1.83,
    "note": ""
   }
  ],
@@ -268,7 +268,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,333.07원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,333.05원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -280,5 +280,5 @@
   "코스피는 12/24 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1115
+ "collect_ms": 1123
 }
