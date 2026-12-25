@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:31:38Z",
+ "updated_at": "2026-12-25T08:30:48Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -11,9 +11,9 @@
    "chg_text": "+0.71%",
    "chg_dir": "up",
    "chg_pct": 0.71,
-   "chg": 52.4901,
-   "asof": "2026-12-24T18:41:06Z",
-   "src": "Yahoo"
+   "chg": 52.49,
+   "asof": "2026-12-24T21:00:00Z",
+   "src": "CNBC"
   },
   {
    "key": "fg",
@@ -29,13 +29,13 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1337.63,
-   "value_text": "1,337.63원",
-   "chg_text": "+0.31%",
+   "value": 1338.09,
+   "value_text": "1,338.09원",
+   "chg_text": "+0.35%",
    "chg_dir": "up",
-   "chg_pct": 0.31,
-   "chg": 4.18,
-   "asof": "2026-12-25T07:21:00Z",
+   "chg_pct": 0.35,
+   "chg": 4.64,
+   "asof": "2026-12-25T07:38:00Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49509.61,
-   "value_text": "$49,510",
-   "chg_text": "+1.92%",
+   "value": 49856.71,
+   "value_text": "$49,857",
+   "chg_text": "+2.63%",
    "chg_dir": "up",
-   "chg_pct": 1.92,
-   "chg": 930.81,
-   "asof": "2026-12-25T07:31:00Z",
+   "chg_pct": 2.63,
+   "chg": 1277.91,
+   "asof": "2026-12-25T08:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -201,12 +201,12 @@
    "link": "https://www.mk.co.kr/news/stock/12242729"
   },
   {
-   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "gist": "Friday, Dec. 25, will see plenty of closures for the holiday.",
-   "source": "MarketWatch",
-   "at": "2026-12-24T21:00:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
+   "title": "앤트로픽, 스페이스X 시총 턱밑 추격",
+   "gist": "나스닥100지수 편입 이후 급락했던 앤트로픽이 2거래일간 14% 가까이 급등하며 세계 시가총액 6위 스페이스X의 뒤를 바짝 따라붙었다. 24일(현지시간) 앤트로픽은 전 거래일보다…",
+   "source": "매일경제",
+   "at": "2026-12-25T08:09:13Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12242960"
   }
  ],
  "strength": [
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.92%",
-   "chg_pct": 1.92,
+   "chg_text": "+2.63%",
+   "chg_pct": 2.63,
    "note": ""
   }
  ],
@@ -268,7 +268,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,337.63원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,338.09원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -281,5 +281,5 @@
   "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1048
+ "collect_ms": 1054
 }
