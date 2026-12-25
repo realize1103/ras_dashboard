@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T18:30:46Z",
+ "updated_at": "2026-12-25T19:30:41Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -11,9 +11,9 @@
    "chg_text": "+0.71%",
    "chg_dir": "up",
    "chg_pct": 0.71,
-   "chg": 52.4901,
-   "asof": "2026-12-24T18:41:06Z",
-   "src": "Yahoo"
+   "chg": 52.49,
+   "asof": "2026-12-24T21:00:00Z",
+   "src": "CNBC"
   },
   {
    "key": "fg",
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49477.82,
-   "value_text": "$49,478",
-   "chg_text": "+1.85%",
+   "value": 49405.5,
+   "value_text": "$49,406",
+   "chg_text": "+1.70%",
    "chg_dir": "up",
-   "chg_pct": 1.85,
-   "chg": 899.02,
-   "asof": "2026-12-25T18:30:00Z",
+   "chg_pct": 1.7,
+   "chg": 826.7,
+   "asof": "2026-12-25T19:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -103,14 +103,14 @@
   {
    "key": "gold",
    "label": "금",
-   "value": 3651.5,
-   "value_text": "$3,651.50",
-   "chg_text": "+0.91%",
+   "value": 3646.7,
+   "value_text": "$3,646.70",
+   "chg_text": "+0.78%",
    "chg_dir": "up",
-   "chg_pct": 0.91,
-   "chg": 32.9,
-   "asof": "2026-12-24T21:00:00Z",
-   "src": "CNBC"
+   "chg_pct": 0.78,
+   "chg": 28.0999,
+   "asof": "2026-12-24T18:44:57Z",
+   "src": "Yahoo"
   }
  ],
  "fear_greed": {
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.85%",
-   "chg_pct": 1.85,
+   "chg_text": "+1.70%",
+   "chg_pct": 1.7,
    "note": ""
   }
  ],
@@ -281,5 +281,5 @@
   "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1059
+ "collect_ms": 1110
 }
