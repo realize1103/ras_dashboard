@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:30:55Z",
+ "updated_at": "2026-12-25T01:30:41Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -29,13 +29,13 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1333.01,
-   "value_text": "1,333.01원",
+   "value": 1333.07,
+   "value_text": "1,333.07원",
    "chg_text": "-0.03%",
    "chg_dir": "down",
    "chg_pct": -0.03,
-   "chg": -0.44,
-   "asof": "2026-12-25T00:19:00Z",
+   "chg": -0.38,
+   "asof": "2026-12-25T01:22:00Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49151.62,
-   "value_text": "$49,152",
-   "chg_text": "+1.18%",
+   "value": 49311.13,
+   "value_text": "$49,311",
+   "chg_text": "+1.51%",
    "chg_dir": "up",
-   "chg_pct": 1.18,
-   "chg": 572.82,
-   "asof": "2026-12-25T00:30:00Z",
+   "chg_pct": 1.51,
+   "chg": 732.33,
+   "asof": "2026-12-25T01:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -185,6 +185,14 @@
    "link": "https://www.yna.co.kr/view/AKR20261225007600009"
   },
   {
+   "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+   "gist": "JP모건, 1만2500서 7200으로 하향 골드만삭스·씨티도 목표치 7500 제시 올해 외국인 코스피서 232조 순매도 AI 투자 수익성 논란에 투자심리 위축 반도체 업황 개선 전…",
+   "source": "매일경제",
+   "at": "2026-12-25T00:46:13Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12242729"
+  },
+  {
    "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
    "gist": "미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기…",
    "source": "연합뉴스",
@@ -199,14 +207,6 @@
    "at": "2026-12-24T21:00:00Z",
    "lang": "en",
    "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
-  },
-  {
-   "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
-   "gist": "코스피가 24일 전 거래일보다 0.44% 상승하며 이틀 연속 오름세를 이어갔다. 장 초반 5300선에 근접했으나 상승폭을 줄여 5240대에서 마감했다. 기관은 유가증권시장에서 1조…",
-   "source": "매일경제",
-   "at": "2026-12-24T07:09:08Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12242371"
   }
  ],
  "strength": [
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.18%",
-   "chg_pct": 1.18,
+   "chg_text": "+1.51%",
+   "chg_pct": 1.51,
    "note": ""
   }
  ],
@@ -268,7 +268,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,333.01원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,333.07원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -280,5 +280,5 @@
   "코스피는 12/24 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1086
+ "collect_ms": 1115
 }
