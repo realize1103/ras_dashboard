@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T06:30:44Z",
+ "updated_at": "2026-12-26T07:30:45Z",
  "reason": "manual",
  "summary": "신용 시장이 위험 선호 쪽으로 기울었습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 48925.17,
-   "value_text": "$48,925",
-   "chg_text": "-1.73%",
+   "value": 49018.69,
+   "value_text": "$49,019",
+   "chg_text": "-1.54%",
    "chg_dir": "down",
-   "chg_pct": -1.73,
-   "chg": -859.96,
-   "asof": "2026-12-26T06:30:00Z",
+   "chg_pct": -1.54,
+   "chg": -766.44,
+   "asof": "2026-12-26T07:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-1.73%",
-   "chg_pct": -1.73,
+   "chg_text": "-1.54%",
+   "chg_pct": -1.54,
    "note": ""
   }
  ],
@@ -281,5 +281,5 @@
   "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 2080
+ "collect_ms": 1155
 }
