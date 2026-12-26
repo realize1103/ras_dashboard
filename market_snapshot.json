@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:30:41Z",
+ "updated_at": "2026-12-26T17:30:45Z",
  "reason": "manual",
  "summary": "신용 시장이 위험 선호 쪽으로 기울었습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49326.98,
-   "value_text": "$49,327",
-   "chg_text": "-0.92%",
+   "value": 49410.3,
+   "value_text": "$49,410",
+   "chg_text": "-0.75%",
    "chg_dir": "down",
-   "chg_pct": -0.92,
-   "chg": -458.15,
-   "asof": "2026-12-26T16:30:00Z",
+   "chg_pct": -0.75,
+   "chg": -374.83,
+   "asof": "2026-12-26T17:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -201,12 +201,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261225017700008"
   },
   {
-   "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
-   "gist": "'한국판 스트래티지'를 표방하던 코스닥 상장사 비트맥스[377030]가 비트코인 전량 매각 계획을 발표한 뒤…",
-   "source": "연합뉴스",
-   "at": "2026-12-26T00:00:01Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261225000500002"
+   "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+   "gist": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+   "source": "MarketWatch",
+   "at": "2026-12-26T17:10:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-0.92%",
-   "chg_pct": -0.92,
+   "chg_text": "-0.75%",
+   "chg_pct": -0.75,
    "note": ""
   }
  ],
@@ -281,5 +281,5 @@
   "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 973
+ "collect_ms": 1100
 }
