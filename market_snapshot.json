@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-26T18:30:44Z",
+ "updated_at": "2026-12-26T19:30:42Z",
  "reason": "manual",
- "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
+ "summary": "신용 시장이 위험 선호 쪽으로 기울었습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
  "numbers": [
   {
    "key": "spx",
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49589.45,
-   "value_text": "$49,589",
-   "chg_text": "-0.39%",
+   "value": 49471.89,
+   "value_text": "$49,472",
+   "chg_text": "-0.63%",
    "chg_dir": "down",
-   "chg_pct": -0.39,
-   "chg": -195.68,
-   "asof": "2026-12-26T18:30:00Z",
+   "chg_pct": -0.63,
+   "chg": -313.24,
+   "asof": "2026-12-26T19:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -168,14 +168,22 @@
   }
  ],
  "top_news": {
-  "title": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
-  "gist": "코스닥 신용거래융자 잔고 26조 372억원 최근 15거래일 연속 다시 증가세 “비반도체 업종으로 순환매가 유입”외국인들의 매도가 지속되는 가운데 반도체 이외 업종으로 순환매가 확산…",
-  "source": "매일경제",
-  "at": "2026-12-26T13:48:28Z",
+  "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+  "gist": "김경윤 특파원 = 인공지능(AI)이 기존 암호체계를 무력화할 수 있다는 관측이 커지면서 비트코인 창시자로 알려진 나카모…",
+  "source": "연합뉴스",
+  "at": "2026-12-26T19:24:50Z",
   "lang": "ko",
-  "link": "https://www.mk.co.kr/news/stock/12243402"
+  "link": "https://www.yna.co.kr/view/AKR20261227002800075"
  },
  "news": [
+  {
+   "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+   "gist": "김경윤 특파원 = 인공지능(AI)이 기존 암호체계를 무력화할 수 있다는 관측이 커지면서 비트코인 창시자로 알려진 나카모…",
+   "source": "연합뉴스",
+   "at": "2026-12-26T19:24:50Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261227002800075"
+  },
   {
    "title": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
    "gist": "코스닥 신용거래융자 잔고 26조 372억원 최근 15거래일 연속 다시 증가세 “비반도체 업종으로 순환매가 유입”외국인들의 매도가 지속되는 가운데 반도체 이외 업종으로 순환매가 확산…",
@@ -199,14 +207,6 @@
    "at": "2026-12-25T22:00:05Z",
    "lang": "ko",
    "link": "https://www.yna.co.kr/view/AKR20261225017700008"
-  },
-  {
-   "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-   "gist": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
-   "source": "MarketWatch",
-   "at": "2026-12-26T17:10:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-0.39%",
-   "chg_pct": -0.39,
+   "chg_text": "-0.63%",
+   "chg_pct": -0.63,
    "note": ""
   }
  ],
@@ -281,5 +281,5 @@
   "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1118
+ "collect_ms": 1270
 }
