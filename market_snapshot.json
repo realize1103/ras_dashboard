@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-26T02:30:41Z",
+ "updated_at": "2026-12-26T03:30:45Z",
  "reason": "manual",
- "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
+ "summary": "신용 시장이 위험 선호 쪽으로 기울었습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
  "numbers": [
   {
    "key": "spx",
@@ -11,9 +11,9 @@
    "chg_text": "+0.71%",
    "chg_dir": "up",
    "chg_pct": 0.71,
-   "chg": 52.4901,
-   "asof": "2026-12-24T18:41:06Z",
-   "src": "Yahoo"
+   "chg": 52.49,
+   "asof": "2026-12-24T21:00:00Z",
+   "src": "CNBC"
   },
   {
    "key": "fg",
@@ -58,20 +58,20 @@
    "chg_text": "+0.44%",
    "chg_dir": "up",
    "chg_pct": 0.44,
-   "chg": 22.9901,
-   "asof": "2026-12-24T11:05:40Z",
-   "src": "Yahoo"
+   "chg": 22.99,
+   "asof": "2026-12-24T21:00:00Z",
+   "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 50043.56,
-   "value_text": "$50,044",
-   "chg_text": "+0.52%",
-   "chg_dir": "up",
-   "chg_pct": 0.52,
-   "chg": 258.43,
-   "asof": "2026-12-26T02:30:00Z",
+   "value": 49416.99,
+   "value_text": "$49,417",
+   "chg_text": "-0.74%",
+   "chg_dir": "down",
+   "chg_pct": -0.74,
+   "chg": -368.14,
+   "asof": "2026-12-26T03:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -103,14 +103,14 @@
   {
    "key": "gold",
    "label": "금",
-   "value": 3646.7,
-   "value_text": "$3,646.70",
-   "chg_text": "+0.78%",
+   "value": 3651.5,
+   "value_text": "$3,651.50",
+   "chg_text": "+0.91%",
    "chg_dir": "up",
-   "chg_pct": 0.78,
-   "chg": 28.0999,
-   "asof": "2026-12-24T18:44:57Z",
-   "src": "Yahoo"
+   "chg_pct": 0.91,
+   "chg": 32.9,
+   "asof": "2026-12-24T21:00:00Z",
+   "src": "CNBC"
   }
  ],
  "fear_greed": {
@@ -253,9 +253,9 @@
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "강",
-   "chg_text": "+0.52%",
-   "chg_pct": 0.52,
+   "state": "약",
+   "chg_text": "-0.74%",
+   "chg_pct": -0.74,
    "note": ""
   }
  ],
@@ -278,8 +278,8 @@
  ],
  "notes": [
   "미국 정규장 개장 전이라 미국 지수·채권 ETF는 12/24 종가 기준입니다.",
-  "코스피는 12/24 장 마감 기준입니다."
+  "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1202
+ "collect_ms": 1125
 }
