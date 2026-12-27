@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T03:30:41Z",
+ "updated_at": "2026-12-27T04:30:42Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49220.7,
-   "value_text": "$49,221",
-   "chg_text": "+0.04%",
+   "value": 49203.67,
+   "value_text": "$49,204",
+   "chg_text": "+0.01%",
    "chg_dir": "up",
-   "chg_pct": 0.04,
-   "chg": 19.33,
-   "asof": "2026-12-27T03:30:00Z",
+   "chg_pct": 0.01,
+   "chg": 2.3,
+   "asof": "2026-12-27T04:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "중립",
-   "chg_text": "+0.04%",
-   "chg_pct": 0.04,
+   "chg_text": "+0.01%",
+   "chg_pct": 0.01,
    "note": ""
   }
  ],
@@ -281,5 +281,5 @@
   "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1282
+ "collect_ms": 1112
 }
