@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T20:30:41Z",
+ "updated_at": "2026-12-27T21:30:52Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -55,23 +55,23 @@
    "label": "코스피",
    "value": 5246.43,
    "value_text": "5,246.43",
-   "chg_text": "+0.44%",
-   "chg_dir": "up",
-   "chg_pct": 0.44,
-   "chg": 22.99,
+   "chg_text": "0.00%",
+   "chg_dir": "flat",
+   "chg_pct": 0.0,
+   "chg": null,
    "asof": "2026-12-24T21:00:00Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 50242.2,
-   "value_text": "$50,242",
-   "chg_text": "+2.12%",
+   "value": 49665.68,
+   "value_text": "$49,666",
+   "chg_text": "+0.94%",
    "chg_dir": "up",
-   "chg_pct": 2.12,
-   "chg": 1040.83,
-   "asof": "2026-12-27T20:30:00Z",
+   "chg_pct": 0.94,
+   "chg": 464.31,
+   "asof": "2026-12-27T21:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -185,6 +185,14 @@
    "link": "https://www.yna.co.kr/view/AKR20261225005800008"
   },
   {
+   "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
+   "gist": "2026년 ‘천당과 지옥’ 코스피 결산 9천피찍고 반토막…삼전닉스도 울상 코스피 1등은 가온전선, 코스닥 안랩 사이드카 107회 최악의 증시 변동성2026년 국내 증시는 유례없는…",
+   "source": "매일경제",
+   "at": "2026-12-27T21:13:02Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12243820"
+  },
+  {
    "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
    "gist": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
    "source": "MarketWatch",
@@ -199,14 +207,6 @@
    "at": "2026-12-27T13:15:00Z",
    "lang": "en",
    "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories"
-  },
-  {
-   "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝)",
-   "gist": "올해 채권시장은 기준금리 인하 기대가 인상으로 뒤집히며 큰 진폭을 겪었다.",
-   "source": "연합뉴스",
-   "at": "2026-12-26T22:02:10Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261225024700008"
   }
  ],
  "strength": [
@@ -221,9 +221,9 @@
   {
    "key": "kr_stock",
    "name": "국내주식",
-   "state": "강",
-   "chg_text": "+0.44%",
-   "chg_pct": 0.44,
+   "state": "중립",
+   "chg_text": "+0.00%",
+   "chg_pct": 0.0,
    "note": ""
   },
   {
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+2.12%",
-   "chg_pct": 2.12,
+   "chg_text": "+0.94%",
+   "chg_pct": 0.94,
    "note": ""
   }
  ],
@@ -281,5 +281,5 @@
   "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1181
+ "collect_ms": 1328
 }
