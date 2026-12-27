@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T14:30:40Z",
+ "updated_at": "2026-12-27T15:30:39Z",
  "reason": "manual",
  "summary": "기술주 강세가 위험 선호를 되살렸습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49755.48,
-   "value_text": "$49,755",
-   "chg_text": "+1.13%",
+   "value": 49933.16,
+   "value_text": "$49,933",
+   "chg_text": "+1.49%",
    "chg_dir": "up",
-   "chg_pct": 1.13,
-   "chg": 554.11,
-   "asof": "2026-12-27T14:30:00Z",
+   "chg_pct": 1.49,
+   "chg": 731.79,
+   "asof": "2026-12-27T15:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -185,6 +185,14 @@
    "link": "https://www.yna.co.kr/view/AKR20261225005800008"
   },
   {
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "gist": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+   "source": "MarketWatch",
+   "at": "2026-12-27T15:25:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories"
+  },
+  {
    "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
    "gist": "Oil and gold industries look particularly vulnerable to crashing, according to this research…",
    "source": "MarketWatch",
@@ -199,14 +207,6 @@
    "at": "2026-12-26T22:02:10Z",
    "lang": "ko",
    "link": "https://www.yna.co.kr/view/AKR20261225024700008"
-  },
-  {
-   "title": "상폐 심사 때만 몸집 불리기 꼼수…'좀비 ETF' 64개로 급증",
-   "gist": "지난해부터 올해 12월 22일까지 국내 증시가 열린 481거래일 가운데 418거래일(86.9%) 동안 순자산총액이 50억원을 밑돈 상장지수펀드(ETF)가 있다.",
-   "source": "매일경제",
-   "at": "2026-12-27T08:06:55Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12243697"
   }
  ],
  "strength": [
@@ -254,8 +254,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.13%",
-   "chg_pct": 1.13,
+   "chg_text": "+1.49%",
+   "chg_pct": 1.49,
    "note": ""
   }
  ],
@@ -281,5 +281,5 @@
   "코스피는 12/25 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 959
+ "collect_ms": 984
 }
