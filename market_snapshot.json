@@ -1,41 +1,41 @@
 {
- "updated_at": "2026-12-28T13:30:46Z",
+ "updated_at": "2026-12-28T14:30:51Z",
  "reason": "manual",
- "summary": "신용 시장이 위험 선호 쪽으로 기울었습니다. 다만 국내 증시 약세가 부담입니다.",
+ "summary": "국내 증시가 차익 실현 매물에 밀렸습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
   {
    "key": "spx",
    "label": "S&P 500",
-   "value": 7430.93,
-   "value_text": "7,430.93",
-   "chg_text": "+0.71%",
-   "chg_dir": "up",
-   "chg_pct": 0.71,
-   "chg": 52.49,
-   "asof": "2026-12-24T21:00:00Z",
+   "value": 7396.29,
+   "value_text": "7,396.29",
+   "chg_text": "-0.47%",
+   "chg_dir": "down",
+   "chg_pct": -0.47,
+   "chg": -34.64,
+   "asof": "2026-12-28T14:30:51Z",
    "src": "CNBC"
   },
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 49.9,
-   "value_text": "50",
-   "chg_text": "전주 대비 +7",
+   "value": 52.2,
+   "value_text": "52",
+   "chg_text": "전주 대비 +9",
    "chg_dir": "up",
    "sub": "중립",
-   "asof": "2026-12-28T13:12:07+00:00",
+   "asof": "2026-12-28T14:12:16+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1339.19,
-   "value_text": "1,339.19원",
-   "chg_text": "+0.48%",
+   "value": 1339.44,
+   "value_text": "1,339.44원",
+   "chg_text": "+0.50%",
    "chg_dir": "up",
-   "chg_pct": 0.48,
-   "chg": 6.39,
-   "asof": "2026-12-28T13:30:00Z",
+   "chg_pct": 0.5,
+   "chg": 6.64,
+   "asof": "2026-12-28T14:30:00Z",
    "src": "CNBC"
   },
   {
@@ -47,7 +47,7 @@
    "chg_dir": "down",
    "chg_pct": -0.24,
    "chg": -0.012,
-   "asof": "2026-12-28T13:30:46Z",
+   "asof": "2026-12-28T14:30:50Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 48524.77,
-   "value_text": "$48,525",
-   "chg_text": "-2.25%",
+   "value": 48533.66,
+   "value_text": "$48,534",
+   "chg_text": "-2.23%",
    "chg_dir": "down",
-   "chg_pct": -2.25,
-   "chg": -1115.75,
-   "asof": "2026-12-28T13:30:00Z",
+   "chg_pct": -2.23,
+   "chg": -1106.86,
+   "asof": "2026-12-28T14:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -79,56 +79,56 @@
   {
    "key": "ndx",
    "label": "나스닥",
-   "value": 25187.151,
-   "value_text": "25,187.15",
-   "chg_text": "+0.63%",
-   "chg_dir": "up",
-   "chg_pct": 0.63,
-   "chg": 158.189,
-   "asof": "2026-12-24T21:00:00Z",
+   "value": 24996.449,
+   "value_text": "24,996.45",
+   "chg_text": "-0.76%",
+   "chg_dir": "down",
+   "chg_pct": -0.76,
+   "chg": -190.702,
+   "asof": "2026-12-28T14:30:51Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 81.02,
-   "value_text": "$81.02",
-   "chg_text": "+0.11%",
-   "chg_dir": "up",
-   "chg_pct": 0.11,
-   "chg": 0.09,
-   "asof": "2026-12-28T13:20:43Z",
+   "value": 80.65,
+   "value_text": "$80.65",
+   "chg_text": "-0.35%",
+   "chg_dir": "down",
+   "chg_pct": -0.35,
+   "chg": -0.28,
+   "asof": "2026-12-28T14:20:46Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3600.4,
-   "value_text": "$3,600.40",
-   "chg_text": "-1.27%",
+   "value": 3609.9,
+   "value_text": "$3,609.90",
+   "chg_text": "-1.01%",
    "chg_dir": "down",
-   "chg_pct": -1.27,
-   "chg": -46.3,
-   "asof": "2026-12-28T13:20:43Z",
+   "chg_pct": -1.01,
+   "chg": -36.8,
+   "asof": "2026-12-28T14:20:47Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 49.9,
+  "score": 52.2,
   "rating": "neutral",
   "rating_ko": "중립",
   "prev_close": 54.2857142857143,
   "prev_week": 43.2571428571429,
   "prev_month": 29.4571428571429,
   "prev_year": 54.857142857142854,
-  "asof": "2026-12-28T13:12:07+00:00"
+  "asof": "2026-12-28T14:12:16+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
-   "verdict": "부담 쪽",
-   "note": "달러 인덱스 106.37(+0.29%)로 강세, VIX 17.07, 공포·탐욕 50(중립)."
+   "verdict": "보통",
+   "note": "달러 인덱스 106.39(+0.31%)로 강세, VIX 16.88로 안정, 공포·탐욕 52(중립)."
   },
   {
    "key": "rates",
@@ -140,13 +140,13 @@
    "key": "credit",
    "name": "신용 스프레드",
    "verdict": "도움 쪽",
-   "note": "하이일드(HYG)가 투자등급(LQD) 대비 +0.21%p 강세, 5일 상대 성과 +1.25%p, HYG $76.37 · LQD $103.04."
+   "note": "하이일드(HYG)가 투자등급(LQD) 대비 -0.07%p 약세, 5일 상대 성과 +1.19%p, HYG $76.34 · LQD $103.06."
   },
   {
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $81.02(+0.11%)."
+   "note": "WTI $80.65(-0.35%)."
   }
  ],
  "agenda": [
@@ -193,21 +193,21 @@
    "link": "https://www.mk.co.kr/news/stock/12244391"
   },
   {
-   "title": "국고채 금리, 증시 조정·외인 선물 매수에도 대체로 상승(종합)",
-   "gist": "28일 국고채 금리는 대부분 구간에서 상승했다.",
-   "source": "연합뉴스",
-   "at": "2026-12-28T07:53:34Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261228132951008"
+   "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
+   "gist": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a…",
+   "source": "CNBC",
+   "at": "2026-12-28T13:29:58Z",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
   }
  ],
  "strength": [
   {
    "key": "us_stock",
    "name": "미국주식",
-   "state": "강",
-   "chg_text": "+0.71%",
-   "chg_pct": 0.71,
+   "state": "약",
+   "chg_text": "-0.47%",
+   "chg_pct": -0.47,
    "note": ""
   },
   {
@@ -230,24 +230,24 @@
    "key": "dollar",
    "name": "달러",
    "state": "강",
-   "chg_text": "+0.29%",
-   "chg_pct": 0.29,
+   "chg_text": "+0.31%",
+   "chg_pct": 0.31,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
-   "state": "중립",
-   "chg_text": "+0.11%",
-   "chg_pct": 0.11,
+   "state": "약",
+   "chg_text": "-0.35%",
+   "chg_pct": -0.35,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.25%",
-   "chg_pct": -2.25,
+   "chg_text": "-2.23%",
+   "chg_pct": -2.23,
    "note": ""
   }
  ],
@@ -260,18 +260,17 @@
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,339.19원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,339.44원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 중립(50)을 회복하는지",
-   "note": "현재 50(중립) — 심리 회복 여부를 봅니다"
+   "note": "현재 52(중립) — 심리 회복 여부를 봅니다"
   }
  ],
  "notes": [
-  "미국 정규장 개장 전이라 미국 지수·채권 ETF는 12/24 종가 기준입니다.",
   "코스피는 12/28 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1146
+ "collect_ms": 964
 }
