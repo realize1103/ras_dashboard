@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T01:30:43Z",
+ "updated_at": "2026-12-28T02:30:40Z",
  "reason": "manual",
- "summary": "신용 시장이 위험 선호 쪽으로 기울었습니다. 다만 비트코인 약세가 위험 선호를 제한하고 있습니다.",
+ "summary": "신용 시장이 위험 선호 쪽으로 기울었습니다. 다만 국내 증시 약세가 부담입니다.",
  "numbers": [
   {
    "key": "spx",
@@ -29,49 +29,49 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1337.45,
-   "value_text": "1,337.45원",
-   "chg_text": "+0.35%",
+   "value": 1335.64,
+   "value_text": "1,335.64원",
+   "chg_text": "+0.21%",
    "chg_dir": "up",
-   "chg_pct": 0.35,
-   "chg": 4.65,
-   "asof": "2026-12-28T01:30:00Z",
+   "chg_pct": 0.21,
+   "chg": 2.84,
+   "asof": "2026-12-28T02:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 4.999,
-   "value_text": "4.999%",
-   "chg_text": "-3.3bp",
+   "value": 5.013,
+   "value_text": "5.013%",
+   "chg_text": "-1.9bp",
    "chg_dir": "down",
-   "chg_pct": -0.66,
-   "chg": -0.033,
-   "asof": "2026-12-28T01:30:25Z",
+   "chg_pct": -0.38,
+   "chg": -0.019,
+   "asof": "2026-12-28T02:30:05Z",
    "src": "CNBC"
   },
   {
    "key": "kospi",
    "label": "코스피",
-   "value": 5216.07,
-   "value_text": "5,216.07",
-   "chg_text": "-0.58%",
+   "value": 5178.23,
+   "value_text": "5,178.23",
+   "chg_text": "-1.30%",
    "chg_dir": "down",
-   "chg_pct": -0.58,
-   "chg": -30.36,
-   "asof": "2026-12-28T01:10:40Z",
+   "chg_pct": -1.3,
+   "chg": -68.2,
+   "asof": "2026-12-28T02:10:30Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49013.54,
-   "value_text": "$49,014",
-   "chg_text": "-1.26%",
+   "value": 48674.35,
+   "value_text": "$48,674",
+   "chg_text": "-1.95%",
    "chg_dir": "down",
-   "chg_pct": -1.26,
-   "chg": -626.98,
-   "asof": "2026-12-28T01:30:00Z",
+   "chg_pct": -1.95,
+   "chg": -966.17,
+   "asof": "2026-12-28T02:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.03,
-   "value_text": "$80.03",
-   "chg_text": "-1.11%",
+   "value": 80.48,
+   "value_text": "$80.48",
+   "chg_text": "-0.56%",
    "chg_dir": "down",
-   "chg_pct": -1.11,
-   "chg": -0.9,
-   "asof": "2026-12-28T01:20:21Z",
-   "src": "Yahoo"
+   "chg_pct": -0.56,
+   "chg": -0.45,
+   "asof": "2026-12-28T02:20:35Z",
+   "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3640.8,
-   "value_text": "$3,640.80",
-   "chg_text": "-0.16%",
+   "value": 3621.6,
+   "value_text": "$3,621.60",
+   "chg_text": "-0.69%",
    "chg_dir": "down",
-   "chg_pct": -0.16,
-   "chg": -5.9,
-   "asof": "2026-12-28T01:20:41Z",
+   "chg_pct": -0.69,
+   "chg": -25.1,
+   "asof": "2026-12-28T02:20:37Z",
    "src": "CNBC"
   }
  ],
@@ -128,13 +128,13 @@
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 106.14 보합권, VIX 14.82로 안정, 공포·탐욕 54(중립)."
+   "note": "달러 인덱스 106.24 보합권, VIX 14.82로 안정, 공포·탐욕 54(중립)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 4.999%(-3.3bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 5.013%(-1.9bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $80.03(-1.11%)."
+   "note": "WTI $80.48(-0.56%)."
   }
  ],
  "agenda": [
@@ -160,14 +160,30 @@
   }
  ],
  "top_news": {
-  "title": "2 big things we're watching in the stock market in the week ahead",
-  "gist": "The Federal Reserve's December meeting minutes are the main event.",
-  "source": "CNBC",
-  "at": "2026-12-27T22:30:10Z",
-  "lang": "en",
-  "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+  "title": "대외뉴스에 주가 널뛰기 희토류株…실적 적자에 주의해야",
+  "gist": "유니온머티리얼 사흘간 상한가 2번 3분기 누적 순손실 57억원 ‘불안’ 부채비율 826%…관리종목 지정도미국과 중국의 반도체 갈등 속 중국의 희토류 수출통제 가능성에 따라 국내 희…",
+  "source": "매일경제",
+  "at": "2026-12-28T02:13:36Z",
+  "lang": "ko",
+  "link": "https://www.mk.co.kr/news/stock/12244012"
  },
  "news": [
+  {
+   "title": "대외뉴스에 주가 널뛰기 희토류株…실적 적자에 주의해야",
+   "gist": "유니온머티리얼 사흘간 상한가 2번 3분기 누적 순손실 57억원 ‘불안’ 부채비율 826%…관리종목 지정도미국과 중국의 반도체 갈등 속 중국의 희토류 수출통제 가능성에 따라 국내 희…",
+   "source": "매일경제",
+   "at": "2026-12-28T02:13:36Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12244012"
+  },
+  {
+   "title": "디지털엑스 \"내년 비트코인 우위 지속…금리·AI 핵심 변수\"",
+   "gist": "가상자산 거래소 디지털엑스 리서치센터는 내년 가상자산 시장에서 비트코인의 우위가 이어지고 금리와 인공지능(AI…",
+   "source": "연합뉴스",
+   "at": "2026-12-28T01:45:16Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261228062400002"
+  },
   {
    "title": "2 big things we're watching in the stock market in the week ahead",
    "gist": "The Federal Reserve's December meeting minutes are the main event.",
@@ -183,22 +199,6 @@
    "at": "2026-12-28T00:35:33Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12243914"
-  },
-  {
-   "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
-   "gist": "2026년 ‘천당과 지옥’ 코스피 결산 9천피찍고 반토막…삼전닉스도 울상 코스피 1등은 가온전선, 코스닥 안랩 사이드카 107회 최악의 증시 변동성2026년 국내 증시는 유례없는…",
-   "source": "매일경제",
-   "at": "2026-12-27T21:13:02Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12243820"
-  },
-  {
-   "title": "국고채 ETF, 최근 3개월 수익률 '쑥'…장기물 강세에 상위권 석권",
-   "gist": "최근 3개월간 국내 채권 상장지수펀드(ETF) 수익률 상위권을 국고채 30년물과 10년물 등 장기채 상품이 휩…",
-   "source": "연합뉴스",
-   "at": "2026-12-28T00:48:57Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261228041000008"
   }
  ],
  "strength": [
@@ -214,40 +214,40 @@
    "key": "kr_stock",
    "name": "국내주식",
    "state": "약",
-   "chg_text": "-0.58%",
-   "chg_pct": -0.58,
+   "chg_text": "-1.30%",
+   "chg_pct": -1.3,
    "note": ""
   },
   {
    "key": "us_bond",
    "name": "미국채",
-   "state": "강",
-   "chg_text": "-0.66%",
-   "chg_pct": -0.66,
-   "note": "금리 하락 · 강"
+   "state": "중립",
+   "chg_text": "-0.38%",
+   "chg_pct": -0.38,
+   "note": "금리 하락 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
-   "state": "중립",
-   "chg_text": "+0.07%",
-   "chg_pct": 0.07,
+   "state": "강",
+   "chg_text": "+0.16%",
+   "chg_pct": 0.16,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-1.11%",
-   "chg_pct": -1.11,
+   "chg_text": "-0.56%",
+   "chg_pct": -0.56,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-1.26%",
-   "chg_pct": -1.26,
+   "chg_text": "-1.95%",
+   "chg_pct": -1.95,
    "note": ""
   }
  ],
@@ -255,12 +255,12 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 4.999% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 5.013% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,337.45원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,335.64원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -273,5 +273,5 @@
   "코스피는 12/28 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1289
+ "collect_ms": 1113
 }
