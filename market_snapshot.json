@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T23:30:52Z",
+ "updated_at": "2026-12-29T00:30:52Z",
  "reason": "manual",
  "summary": "기술주 약세가 지수 발목을 잡았습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -23,19 +23,19 @@
    "chg_text": "전주 대비 +9",
    "chg_dir": "up",
    "sub": "중립",
-   "asof": "2026-12-28T23:12:43+00:00",
+   "asof": "2026-12-28T23:59:42+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1337.96,
-   "value_text": "1,337.96원",
-   "chg_text": "-0.05%",
+   "value": 1336.3,
+   "value_text": "1,336.30원",
+   "chg_text": "-0.17%",
    "chg_dir": "down",
-   "chg_pct": -0.05,
-   "chg": -0.67,
-   "asof": "2026-12-28T23:30:00Z",
+   "chg_pct": -0.17,
+   "chg": -2.33,
+   "asof": "2026-12-29T00:30:00Z",
    "src": "CNBC"
   },
   {
@@ -47,31 +47,31 @@
    "chg_dir": "down",
    "chg_pct": -0.16,
    "chg": -0.008,
-   "asof": "2026-12-28T23:30:30Z",
+   "asof": "2026-12-29T00:30:40Z",
    "src": "CNBC"
   },
   {
    "key": "kospi",
    "label": "코스피",
-   "value": 5139.09,
-   "value_text": "5,139.09",
-   "chg_text": "0.00%",
-   "chg_dir": "flat",
-   "chg_pct": 0.0,
-   "chg": null,
-   "asof": "2026-12-28T21:00:00Z",
+   "value": 5193.13,
+   "value_text": "5,193.13",
+   "chg_text": "+1.05%",
+   "chg_dir": "up",
+   "chg_pct": 1.05,
+   "chg": 54.04,
+   "asof": "2026-12-29T00:10:50Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 48989.48,
-   "value_text": "$48,989",
-   "chg_text": "+0.75%",
+   "value": 48921.62,
+   "value_text": "$48,922",
+   "chg_text": "+0.61%",
    "chg_dir": "up",
-   "chg_pct": 0.75,
-   "chg": 364.15,
-   "asof": "2026-12-28T23:30:00Z",
+   "chg_pct": 0.61,
+   "chg": 296.29,
+   "asof": "2026-12-29T00:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.13,
-   "value_text": "$80.13",
-   "chg_text": "+0.30%",
+   "value": 80.08,
+   "value_text": "$80.08",
+   "chg_text": "+0.24%",
    "chg_dir": "up",
-   "chg_pct": 0.3,
-   "chg": 0.24,
-   "asof": "2026-12-28T23:19:32Z",
+   "chg_pct": 0.24,
+   "chg": 0.19,
+   "asof": "2026-12-29T00:20:47Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3610.2,
-   "value_text": "$3,610.20",
-   "chg_text": "+0.20%",
+   "value": 3617.6,
+   "value_text": "$3,617.60",
+   "chg_text": "+0.40%",
    "chg_dir": "up",
-   "chg_pct": 0.2,
-   "chg": 7.1,
-   "asof": "2026-12-28T23:20:27Z",
+   "chg_pct": 0.4,
+   "chg": 14.5,
+   "asof": "2026-12-29T00:20:28Z",
    "src": "CNBC"
   }
  ],
@@ -121,7 +121,7 @@
   "prev_week": 43.2571428571429,
   "prev_month": 29.4571428571429,
   "prev_year": 54.857142857142854,
-  "asof": "2026-12-28T23:12:43+00:00"
+  "asof": "2026-12-28T23:59:42+00:00"
  },
  "mood": [
   {
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $80.13(+0.30%)."
+   "note": "WTI $80.08(+0.24%)."
   }
  ],
  "agenda": [
@@ -160,22 +160,14 @@
   }
  ],
  "top_news": {
-  "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
-  "gist": "김연숙 특파원 = 28일(현지시간) 미국 뉴욕증시 주요 지수가 일제히 하락했다.",
-  "source": "연합뉴스",
-  "at": "2026-12-28T22:14:29Z",
+  "title": "코스피에 삼전닉스 빼면 뭐가 남죠?…“대만의 호국신산은 여럿입니다”",
+  "gist": "반도체 쏠림 적은 대만 증시 AI 서버 제조·냉각 장비 약진 TSMC 뺀 상장사 이익 92%↑ 대형주 50개 담은 대표ETF TSMC 주주보다 투자자 많아 하락장때 더 사는 ‘월급…",
+  "source": "매일경제",
+  "at": "2026-12-28T21:11:01Z",
   "lang": "ko",
-  "link": "https://www.yna.co.kr/view/AKR20261229010351072"
+  "link": "https://www.mk.co.kr/news/stock/12244666"
  },
  "news": [
-  {
-   "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
-   "gist": "김연숙 특파원 = 28일(현지시간) 미국 뉴욕증시 주요 지수가 일제히 하락했다.",
-   "source": "연합뉴스",
-   "at": "2026-12-28T22:14:29Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261229010351072"
-  },
   {
    "title": "코스피에 삼전닉스 빼면 뭐가 남죠?…“대만의 호국신산은 여럿입니다”",
    "gist": "반도체 쏠림 적은 대만 증시 AI 서버 제조·냉각 장비 약진 TSMC 뺀 상장사 이익 92%↑ 대형주 50개 담은 대표ETF TSMC 주주보다 투자자 많아 하락장때 더 사는 ‘월급…",
@@ -185,20 +177,28 @@
    "link": "https://www.mk.co.kr/news/stock/12244666"
   },
   {
-   "title": "[마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나",
-   "gist": "미국의 쿠바 공습과 대중 반도체 수출 통제 본격화로 불확실성이 커지는 가운데 29일 코스피가 하락 출발할 가능…",
-   "source": "연합뉴스",
-   "at": "2026-12-28T23:15:03Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261229022400008"
-  },
-  {
    "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
    "gist": "When picking dividend stocks, look beyond simply the yield…",
    "source": "MarketWatch",
    "at": "2026-12-28T19:31:00Z",
    "lang": "en",
    "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories"
+  },
+  {
+   "title": "“주식, 이제 그냥 외국인만 따라갈까 봐요”…올해 개미와 손익 격차 77조 추정",
+   "gist": "리더스인덱스 올해 코스피 분석 외국인 추정 이익 48조원 넘어서 개미는 28조 손실 본 것으로 추산 주가 높을 때 사고 낮을 때는 팔아 “코스피 7760 넘어야 손실 해소”올해 급…",
+   "source": "매일경제",
+   "at": "2026-12-29T00:24:24Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12244776"
+  },
+  {
+   "title": "신한운용 \"내년 AI 분산 투자 중요…채권형 펀드 투자매력 부각\"",
+   "gist": "신한자산운용은 내년 인공지능(AI) 산업의 구조적 성장세가 이어지겠지만, 투자 확대에 따른 기업 수익성 및 현…",
+   "source": "연합뉴스",
+   "at": "2026-12-29T00:25:09Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261229039800008"
   }
  ],
  "strength": [
@@ -213,9 +213,9 @@
   {
    "key": "kr_stock",
    "name": "국내주식",
-   "state": "중립",
-   "chg_text": "+0.00%",
-   "chg_pct": 0.0,
+   "state": "강",
+   "chg_text": "+1.05%",
+   "chg_pct": 1.05,
    "note": ""
   },
   {
@@ -237,17 +237,17 @@
   {
    "key": "commodity",
    "name": "원자재",
-   "state": "강",
-   "chg_text": "+0.30%",
-   "chg_pct": 0.3,
+   "state": "중립",
+   "chg_text": "+0.24%",
+   "chg_pct": 0.24,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+0.75%",
-   "chg_pct": 0.75,
+   "chg_text": "+0.61%",
+   "chg_pct": 0.61,
    "note": ""
   }
  ],
@@ -259,8 +259,8 @@
   },
   {
    "id": "2",
-   "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,337.96원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "text": "원·달러가 1,330원 아래로 더 내려가는지",
+   "note": "현재 1,336.30원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -272,5 +272,5 @@
   "코스피는 12/29 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1290
+ "collect_ms": 1060
 }
