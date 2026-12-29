@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T12:30:54Z",
+ "updated_at": "2026-12-29T13:31:18Z",
  "reason": "manual",
- "summary": "금리 상승이 밸류에이션을 압박했습니다. 다만 국내 증시 강세가 우호적입니다.",
+ "summary": "기술주 약세가 지수 발목을 잡았습니다. 다만 국내 증시 강세가 우호적입니다.",
  "numbers": [
   {
    "key": "spx",
@@ -18,36 +18,36 @@
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 52.2,
-   "value_text": "52",
-   "chg_text": "전주 대비 +3",
+   "value": 53.3,
+   "value_text": "53",
+   "chg_text": "전주 대비 +4",
    "chg_dir": "up",
    "sub": "중립",
-   "asof": "2026-12-29T12:13:46+00:00",
+   "asof": "2026-12-29T13:14:01+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1331.12,
-   "value_text": "1,331.12원",
-   "chg_text": "-0.56%",
+   "value": 1331.56,
+   "value_text": "1,331.56원",
+   "chg_text": "-0.53%",
    "chg_dir": "down",
-   "chg_pct": -0.56,
-   "chg": -7.51,
-   "asof": "2026-12-29T12:30:00Z",
+   "chg_pct": -0.53,
+   "chg": -7.07,
+   "asof": "2026-12-29T13:31:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 5.085,
-   "value_text": "5.085%",
-   "chg_text": "+4.9bp",
+   "value": 5.06,
+   "value_text": "5.060%",
+   "chg_text": "+2.4bp",
    "chg_dir": "up",
-   "chg_pct": 0.97,
-   "chg": 0.049,
-   "asof": "2026-12-29T12:30:51Z",
+   "chg_pct": 0.48,
+   "chg": 0.024,
+   "asof": "2026-12-29T13:31:18Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 48337.46,
-   "value_text": "$48,337",
-   "chg_text": "-0.59%",
+   "value": 48213.9,
+   "value_text": "$48,214",
+   "chg_text": "-0.85%",
    "chg_dir": "down",
-   "chg_pct": -0.59,
-   "chg": -287.87,
-   "asof": "2026-12-29T12:30:00Z",
+   "chg_pct": -0.85,
+   "chg": -411.43,
+   "asof": "2026-12-29T13:31:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,50 +91,50 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 79.99,
-   "value_text": "$79.99",
-   "chg_text": "+0.13%",
-   "chg_dir": "up",
-   "chg_pct": 0.13,
-   "chg": 0.1,
-   "asof": "2026-12-29T12:20:41Z",
+   "value": 79.84,
+   "value_text": "$79.84",
+   "chg_text": "-0.06%",
+   "chg_dir": "down",
+   "chg_pct": -0.06,
+   "chg": -0.05,
+   "asof": "2026-12-29T13:21:14Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3602.8,
-   "value_text": "$3,602.80",
-   "chg_text": "-0.01%",
+   "value": 3601.5,
+   "value_text": "$3,601.50",
+   "chg_text": "-0.04%",
    "chg_dir": "down",
-   "chg_pct": -0.01,
-   "chg": -0.3,
-   "asof": "2026-12-29T12:20:44Z",
+   "chg_pct": -0.04,
+   "chg": -1.6,
+   "asof": "2026-12-29T13:21:14Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 52.2,
+  "score": 53.3,
   "rating": "neutral",
   "rating_ko": "중립",
   "prev_close": 52.2857142857143,
   "prev_week": 48.8857142857143,
   "prev_month": 29.4571428571429,
   "prev_year": 47.885714285714286,
-  "asof": "2026-12-29T12:13:46+00:00"
+  "asof": "2026-12-29T13:14:01+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 106.41 보합권, VIX 15.90로 안정, 공포·탐욕 52(중립)."
+   "note": "달러 인덱스 106.48 보합권, VIX 15.80로 안정, 공포·탐욕 53(중립)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 5.085%(+4.9bp), 절대 수준이 높아 밸류에이션 부담, 금리 상승 압력."
+   "note": "미 10년물 5.060%(+2.4bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $79.99(+0.13%)."
+   "note": "WTI $79.84(-0.06%)."
   }
  ],
  "agenda": [
@@ -193,12 +193,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261229147300008"
   },
   {
-   "title": "Treasury yields rise as investors await Fed Minutes",
-   "gist": "Market-relevant headline worth checking today.",
-   "source": "CNBC",
-   "at": "2026-12-29T09:23:15Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+   "title": "中 한한령 완화·조각투자…'겹호재'에 춤춘 K팝ETF",
+   "gist": "반도체 중심의 국내 증시가 조정받고 있는 가운데 K팝 관련 상장지수펀드(ETF)는 최근 3개월간 두 자릿수 수익률을 기록하며 반등하고 있다. 특히 내년 토큰증권 시장의 제도권 편입…",
+   "source": "매일경제",
+   "at": "2026-12-29T08:33:17Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12245299"
   }
  ],
  "strength": [
@@ -221,33 +221,33 @@
   {
    "key": "us_bond",
    "name": "미국채",
-   "state": "약",
-   "chg_text": "+0.97%",
-   "chg_pct": 0.97,
-   "note": "금리 상승 · 약"
+   "state": "중립",
+   "chg_text": "+0.48%",
+   "chg_pct": 0.48,
+   "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "+0.01%",
-   "chg_pct": 0.01,
+   "chg_text": "+0.07%",
+   "chg_pct": 0.07,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "중립",
-   "chg_text": "+0.13%",
-   "chg_pct": 0.13,
+   "chg_text": "-0.06%",
+   "chg_pct": -0.06,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-0.59%",
-   "chg_pct": -0.59,
+   "chg_text": "-0.85%",
+   "chg_pct": -0.85,
    "note": ""
   }
  ],
@@ -255,17 +255,17 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 5.085% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 5.060% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,330원 아래로 더 내려가는지",
-   "note": "현재 1,331.12원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,331.56원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 중립(50)을 회복하는지",
-   "note": "현재 52(중립) — 심리 회복 여부를 봅니다"
+   "note": "현재 53(중립) — 심리 회복 여부를 봅니다"
   }
  ],
  "notes": [
@@ -273,5 +273,5 @@
   "코스피는 12/29 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1004
+ "collect_ms": 1189
 }
