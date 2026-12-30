@@ -1,53 +1,53 @@
 {
- "updated_at": "2026-12-30T15:31:18Z",
+ "updated_at": "2026-12-30T16:30:57Z",
  "reason": "manual",
  "summary": "국내 증시가 차익 실현 매물에 밀렸습니다. 다만 유가 하락이 물가 부담을 낮추고 있습니다.",
  "numbers": [
   {
    "key": "spx",
    "label": "S&P 500",
-   "value": 7381.91,
-   "value_text": "7,381.91",
-   "chg_text": "-0.16%",
+   "value": 7350.17,
+   "value_text": "7,350.17",
+   "chg_text": "-0.58%",
    "chg_dir": "down",
-   "chg_pct": -0.16,
-   "chg": -11.49,
-   "asof": "2026-12-30T15:31:18Z",
+   "chg_pct": -0.58,
+   "chg": -43.23,
+   "asof": "2026-12-30T16:30:57Z",
    "src": "CNBC"
   },
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 51.3,
-   "value_text": "51",
-   "chg_text": "전주 대비 -0",
+   "value": 45.9,
+   "value_text": "46",
+   "chg_text": "전주 대비 -6",
    "chg_dir": "down",
    "sub": "중립",
-   "asof": "2026-12-30T15:25:27+00:00",
+   "asof": "2026-12-30T16:24:44+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1334.17,
-   "value_text": "1,334.17원",
-   "chg_text": "+0.20%",
+   "value": 1334.95,
+   "value_text": "1,334.95원",
+   "chg_text": "+0.26%",
    "chg_dir": "up",
-   "chg_pct": 0.2,
-   "chg": 2.66,
-   "asof": "2026-12-30T15:31:00Z",
+   "chg_pct": 0.26,
+   "chg": 3.44,
+   "asof": "2026-12-30T16:30:00Z",
    "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": 5.066,
-   "value_text": "5.066%",
-   "chg_text": "+0.2bp",
-   "chg_dir": "up",
-   "chg_pct": 0.04,
-   "chg": 0.002,
-   "asof": "2026-12-30T15:31:18Z",
+   "value": 5.062,
+   "value_text": "5.062%",
+   "chg_text": "-0.2bp",
+   "chg_dir": "down",
+   "chg_pct": -0.04,
+   "chg": -0.002,
+   "asof": "2026-12-30T16:30:53Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 48865.03,
-   "value_text": "$48,865",
-   "chg_text": "+1.58%",
+   "value": 48768.08,
+   "value_text": "$48,768",
+   "chg_text": "+1.38%",
    "chg_dir": "up",
-   "chg_pct": 1.58,
-   "chg": 758.68,
-   "asof": "2026-12-30T15:31:00Z",
+   "chg_pct": 1.38,
+   "chg": 661.73,
+   "asof": "2026-12-30T16:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -79,74 +79,74 @@
   {
    "key": "ndx",
    "label": "나스닥",
-   "value": 24900.51,
-   "value_text": "24,900.51",
-   "chg_text": "-0.14%",
+   "value": 24765.834,
+   "value_text": "24,765.83",
+   "chg_text": "-0.68%",
    "chg_dir": "down",
-   "chg_pct": -0.14,
-   "chg": -35.822,
-   "asof": "2026-12-30T15:31:18Z",
+   "chg_pct": -0.68,
+   "chg": -170.498,
+   "asof": "2026-12-30T16:30:57Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 76.87,
-   "value_text": "$76.87",
-   "chg_text": "-2.61%",
+   "value": 76.8,
+   "value_text": "$76.80",
+   "chg_text": "-2.70%",
    "chg_dir": "down",
-   "chg_pct": -2.61,
-   "chg": -2.06,
-   "asof": "2026-12-30T15:21:17Z",
+   "chg_pct": -2.7,
+   "chg": -2.13,
+   "asof": "2026-12-30T16:20:53Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3560.1,
-   "value_text": "$3,560.10",
-   "chg_text": "-0.12%",
+   "value": 3536.2,
+   "value_text": "$3,536.20",
+   "chg_text": "-0.79%",
    "chg_dir": "down",
-   "chg_pct": -0.12,
-   "chg": -4.1,
-   "asof": "2026-12-30T15:21:15Z",
+   "chg_pct": -0.79,
+   "chg": -28.0,
+   "asof": "2026-12-30T16:20:55Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 51.3,
+  "score": 45.9,
   "rating": "neutral",
   "rating_ko": "중립",
   "prev_close": 49.1714285714286,
   "prev_week": 51.7428571428571,
   "prev_month": 30.0285714285714,
   "prev_year": 46.114285714285714,
-  "asof": "2026-12-30T15:25:27+00:00"
+  "asof": "2026-12-30T16:24:44+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 106.80 보합권, VIX 15.68로 안정, 공포·탐욕 51(중립)."
+   "note": "달러 인덱스 106.91 보합권, VIX 16.32로 안정, 공포·탐욕 46(중립)."
   },
   {
    "key": "rates",
    "name": "금리",
    "verdict": "부담 쪽",
-   "note": "미 10년물 5.066%(+0.2bp), 절대 수준이 높아 밸류에이션 부담."
+   "note": "미 10년물 5.062%(-0.2bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
    "name": "신용 스프레드",
    "verdict": "도움 쪽",
-   "note": "하이일드(HYG)가 투자등급(LQD) 대비 -0.07%p 약세, 5일 상대 성과 +1.32%p, HYG $76.23 · LQD $102.78."
+   "note": "하이일드(HYG)가 투자등급(LQD) 대비 -0.10%p 약세, 5일 상대 성과 +1.28%p, HYG $76.19 · LQD $102.76."
   },
   {
    "key": "oil",
    "name": "유가",
    "verdict": "도움 쪽",
-   "note": "WTI $76.87(-2.61%), 하락 흐름."
+   "note": "WTI $76.80(-2.70%), 하락 흐름."
   }
  ],
  "agenda": [
@@ -229,9 +229,9 @@
   {
    "key": "us_stock",
    "name": "미국주식",
-   "state": "중립",
-   "chg_text": "-0.16%",
-   "chg_pct": -0.16,
+   "state": "약",
+   "chg_text": "-0.58%",
+   "chg_pct": -0.58,
    "note": ""
   },
   {
@@ -246,32 +246,32 @@
    "key": "us_bond",
    "name": "미국채",
    "state": "중립",
-   "chg_text": "+0.04%",
-   "chg_pct": 0.04,
-   "note": "금리 상승 · 중립"
+   "chg_text": "-0.04%",
+   "chg_pct": -0.04,
+   "note": "금리 하락 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.00%",
-   "chg_pct": -0.0,
-   "note": "달러 약세"
+   "chg_text": "+0.09%",
+   "chg_pct": 0.09,
+   "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "약",
-   "chg_text": "-2.61%",
-   "chg_pct": -2.61,
+   "chg_text": "-2.70%",
+   "chg_pct": -2.7,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.58%",
-   "chg_pct": 1.58,
+   "chg_text": "+1.38%",
+   "chg_pct": 1.38,
    "note": ""
   }
  ],
@@ -279,22 +279,22 @@
   {
    "id": "1",
    "text": "미 10년물이 4.80% 아래로 내려오는지",
-   "note": "현재 5.066% — 금리 하락은 성장주에 우호적입니다"
+   "note": "현재 5.062% — 금리 하락은 성장주에 우호적입니다"
   },
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,334.17원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,334.95원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 중립(50)을 회복하는지",
-   "note": "현재 51(중립) — 심리 회복 여부를 봅니다"
+   "note": "현재 46(중립) — 심리 회복 여부를 봅니다"
   }
  ],
  "notes": [
   "코스피는 12/30 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 963
+ "collect_ms": 1107
 }
