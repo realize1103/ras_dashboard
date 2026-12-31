@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-31T06:30:51Z",
+ "updated_at": "2026-12-31T06:32:55Z",
  "reason": "manual",
- "summary": "투자 심리가 위축된 채 머물렀습니다.",
+ "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 비트코인 강세가 위험 선호를 지지하고 있습니다.",
  "numbers": [
   {
    "key": "spx",
    "label": "S&P 500",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 7331.44,
+   "value_text": "7,331.44",
+   "chg_text": "-0.84%",
+   "chg_dir": "down",
+   "chg_pct": -0.84,
+   "chg": -61.96,
+   "asof": "2026-12-30T21:00:00Z",
+   "src": "CNBC"
   },
   {
    "key": "fg",
@@ -29,88 +29,88 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 1328.7,
+   "value_text": "1,328.70원",
+   "chg_text": "-0.50%",
+   "chg_dir": "down",
+   "chg_pct": -0.5,
+   "chg": -6.65,
+   "asof": "2026-12-31T06:32:00Z",
+   "src": "CNBC"
   },
   {
    "key": "tnx",
    "label": "미국 10년물 금리",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 5.076,
+   "value_text": "5.076%",
+   "chg_text": "+2.0bp",
+   "chg_dir": "up",
+   "chg_pct": 0.4,
+   "chg": 0.02,
+   "asof": "2026-12-31T05:56:01Z",
+   "src": "CNBC"
   },
   {
    "key": "kospi",
    "label": "코스피",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 5177.8,
+   "value_text": "5,177.80",
+   "chg_text": "-1.16%",
+   "chg_dir": "down",
+   "chg_pct": -1.16,
+   "chg": -60.64,
+   "asof": "2026-12-30T21:00:00Z",
+   "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 51141.03,
-   "value_text": "$51,141",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": "2026-12-31T06:30:51Z",
-   "src": "Coinbase"
+   "value": 51138.4,
+   "value_text": "$51,138",
+   "chg_text": "+4.74%",
+   "chg_dir": "up",
+   "chg_pct": 4.74,
+   "chg": 2315.29,
+   "asof": "2026-12-31T06:32:00Z",
+   "src": "CNBC"
   }
  ],
  "extra": [
   {
    "key": "ndx",
    "label": "나스닥",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 24729.819,
+   "value_text": "24,729.82",
+   "chg_text": "-0.83%",
+   "chg_dir": "down",
+   "chg_pct": -0.83,
+   "chg": -206.513,
+   "asof": "2026-12-30T21:00:00Z",
+   "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 79.46,
+   "value_text": "$79.46",
+   "chg_text": "+4.06%",
+   "chg_dir": "up",
+   "chg_pct": 4.06,
+   "chg": 3.1,
+   "asof": "2026-12-31T06:22:53Z",
+   "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": null,
-   "value_text": "—",
-   "chg_text": "—",
-   "chg_dir": "flat",
-   "chg_pct": null,
-   "chg": null,
-   "asof": null,
-   "src": null
+   "value": 3576.7,
+   "value_text": "$3,576.70",
+   "chg_text": "+1.22%",
+   "chg_dir": "up",
+   "chg_pct": 1.22,
+   "chg": 43.1,
+   "asof": "2026-12-31T06:22:33Z",
+   "src": "CNBC"
   }
  ],
  "fear_greed": {
@@ -127,26 +127,26 @@
   {
    "key": "liquidity",
    "name": "유동성",
-   "verdict": "보통",
-   "note": "공포·탐욕 44(공포)."
+   "verdict": "도움 쪽",
+   "note": "달러 인덱스 107.04 보합권, VIX 16.82로 안정, 공포·탐욕 44(공포)."
   },
   {
    "key": "rates",
    "name": "금리",
-   "verdict": "보통",
-   "note": "미 10년물 금리를 수집하지 못했습니다."
+   "verdict": "부담 쪽",
+   "note": "미 10년물 5.076%(+2.0bp), 절대 수준이 높아 밸류에이션 부담."
   },
   {
    "key": "credit",
    "name": "신용 스프레드",
    "verdict": "보통",
-   "note": "신용 스프레드 프록시를 수집하지 못했습니다."
+   "note": "하이일드(HYG)가 투자등급(LQD) 대비 -0.15%p 약세, 5일 상대 성과 +1.22%p, HYG $76.08 · LQD $102.67."
   },
   {
    "key": "oil",
    "name": "유가",
-   "verdict": "보통",
-   "note": "WTI 유가를 수집하지 못했습니다."
+   "verdict": "부담 쪽",
+   "note": "WTI $79.46(+4.06%), 상승 압력."
   }
  ],
  "agenda": [
@@ -229,54 +229,73 @@
   {
    "key": "us_stock",
    "name": "미국주식",
-   "state": "보합",
-   "chg_text": "—",
+   "state": "약",
+   "chg_text": "-0.84%",
+   "chg_pct": -0.84,
    "note": ""
   },
   {
    "key": "kr_stock",
    "name": "국내주식",
-   "state": "보합",
-   "chg_text": "—",
+   "state": "약",
+   "chg_text": "-1.16%",
+   "chg_pct": -1.16,
    "note": ""
   },
   {
    "key": "us_bond",
    "name": "미국채",
-   "state": "보합",
-   "chg_text": "—",
-   "note": ""
+   "state": "중립",
+   "chg_text": "+0.40%",
+   "chg_pct": 0.4,
+   "note": "금리 상승 · 중립"
   },
   {
    "key": "dollar",
    "name": "달러",
-   "state": "보합",
-   "chg_text": "—",
-   "note": ""
+   "state": "중립",
+   "chg_text": "+0.03%",
+   "chg_pct": 0.03,
+   "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
-   "state": "보합",
-   "chg_text": "—",
+   "state": "강",
+   "chg_text": "+4.06%",
+   "chg_pct": 4.06,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "보합",
-   "chg_text": "—",
+   "state": "강",
+   "chg_text": "+4.74%",
+   "chg_pct": 4.74,
    "note": ""
   }
  ],
  "checklist": [
+  {
+   "id": "1",
+   "text": "미 10년물이 4.80% 아래로 내려오는지",
+   "note": "현재 5.076% — 금리 하락은 성장주에 우호적입니다"
+  },
+  {
+   "id": "2",
+   "text": "원·달러가 1,320원 아래로 더 내려가는지",
+   "note": "현재 1,328.70원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+  },
   {
    "id": "3",
    "text": "공포·탐욕 지수가 중립(50)을 회복하는지",
    "note": "현재 44(공포) — 심리 회복 여부를 봅니다"
   }
  ],
- "notes": [],
+ "notes": [
+  "미국 정규장 개장 전이라 미국 지수·채권 ETF는 12/30 종가 기준입니다.",
+  "코스피는 12/31 장 마감 기준입니다."
+ ],
  "fallbacks": [],
- "collect_ms": 4549
+ "collect_ms": 339
 }
