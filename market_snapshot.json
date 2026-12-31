@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T21:30:43Z",
+ "updated_at": "2026-12-31T22:30:46Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -23,19 +23,19 @@
    "chg_text": "전주 대비 -12",
    "chg_dir": "down",
    "sub": "공포",
-   "asof": "2026-12-31T21:18:15+00:00",
+   "asof": "2026-12-31T22:13:21+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1331.1,
-   "value_text": "1,331.10원",
-   "chg_text": "-0.32%",
-   "chg_dir": "down",
-   "chg_pct": -0.32,
-   "chg": -4.25,
-   "asof": "2026-12-31T21:30:00Z",
+   "value": 1330.59,
+   "value_text": "1,330.59원",
+   "chg_text": "0.00%",
+   "chg_dir": "flat",
+   "chg_pct": -0.0,
+   "chg": -0.06,
+   "asof": "2026-12-31T22:30:00Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49410.94,
-   "value_text": "$49,411",
-   "chg_text": "+1.20%",
+   "value": 49515.17,
+   "value_text": "$49,515",
+   "chg_text": "+0.33%",
    "chg_dir": "up",
-   "chg_pct": 1.2,
-   "chg": 587.83,
-   "asof": "2026-12-31T21:30:00Z",
+   "chg_pct": 0.33,
+   "chg": 162.21,
+   "asof": "2026-12-31T22:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -85,31 +85,31 @@
    "chg_dir": "down",
    "chg_pct": -0.96,
    "chg": -236.651,
-   "asof": "2026-12-31T21:30:43Z",
+   "asof": "2026-12-31T22:15:59Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.6,
-   "value_text": "$80.60",
-   "chg_text": "+5.55%",
+   "value": 80.64,
+   "value_text": "$80.64",
+   "chg_text": "+5.61%",
    "chg_dir": "up",
-   "chg_pct": 5.55,
-   "chg": 4.24,
-   "asof": "2026-12-31T21:20:28Z",
+   "chg_pct": 5.61,
+   "chg": 4.28,
+   "asof": "2026-12-31T21:59:58Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3588.4,
-   "value_text": "$3,588.40",
-   "chg_text": "+1.55%",
+   "value": 3588.9,
+   "value_text": "$3,588.90",
+   "chg_text": "+1.56%",
    "chg_dir": "up",
-   "chg_pct": 1.55,
-   "chg": 54.8,
-   "asof": "2026-12-31T21:20:33Z",
+   "chg_pct": 1.56,
+   "chg": 55.3,
+   "asof": "2026-12-31T21:59:55Z",
    "src": "CNBC"
   }
  ],
@@ -121,14 +121,14 @@
   "prev_week": 52.4,
   "prev_month": 30.0285714285714,
   "prev_year": 43.25714285714286,
-  "asof": "2026-12-31T21:18:15+00:00"
+  "asof": "2026-12-31T22:13:21+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "부담 쪽",
-   "note": "달러 인덱스 107.48(+0.45%)로 강세, VIX 17.69, 공포·탐욕 41(공포)."
+   "note": "달러 인덱스 107.45(+0.42%)로 강세, VIX 17.69, 공포·탐욕 41(공포)."
   },
   {
    "key": "rates",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $80.60(+5.55%), 상승 압력."
+   "note": "WTI $80.64(+5.61%), 상승 압력."
   }
  ],
  "agenda": [
@@ -200,14 +200,22 @@
   }
  ],
  "top_news": {
-  "title": "뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓",
-  "gist": "김연숙 특파원 = 올해 마지막 거래일인 31일(현지시간) 미국 뉴욕증시 주요 지수는 4거래일 연속 하락 마감했다.",
+  "title": "美 반도체지수 작년 32%↑ 마감…4분기엔 26% 급락",
+  "gist": "미국 반도체주가 인공지능(AI) 투자 지속성에 대한 의구심에 밀려 지난해 4분기 급락하며 상반기 상승분의 상당…",
   "source": "연합뉴스",
-  "at": "2026-12-31T21:15:52Z",
+  "at": "2026-12-31T21:35:15Z",
   "lang": "ko",
-  "link": "https://www.yna.co.kr/view/AKR20270101011600072"
+  "link": "https://www.yna.co.kr/view/AKR20270101012900009"
  },
  "news": [
+  {
+   "title": "美 반도체지수 작년 32%↑ 마감…4분기엔 26% 급락",
+   "gist": "미국 반도체주가 인공지능(AI) 투자 지속성에 대한 의구심에 밀려 지난해 4분기 급락하며 상반기 상승분의 상당…",
+   "source": "연합뉴스",
+   "at": "2026-12-31T21:35:15Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20270101012900009"
+  },
   {
    "title": "뉴욕증시, 나흘 연속 하락 마감…나스닥 1.0%↓",
    "gist": "김연숙 특파원 = 올해 마지막 거래일인 31일(현지시간) 미국 뉴욕증시 주요 지수는 4거래일 연속 하락 마감했다.",
@@ -215,14 +223,6 @@
    "at": "2026-12-31T21:15:52Z",
    "lang": "ko",
    "link": "https://www.yna.co.kr/view/AKR20270101011600072"
-  },
-  {
-   "title": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
-   "gist": "작년 한 해 유가증권시장에서만 232조원을 순매도하며 역대급 '팔자' 행진을 이어갔던 외국인의 매도세가 주춤하…",
-   "source": "연합뉴스",
-   "at": "2026-12-31T21:00:16Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261229128700008"
   },
   {
    "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
@@ -233,12 +233,12 @@
    "link": "https://www.mk.co.kr/news/stock/12246858"
   },
   {
-   "title": "‘어게인 9천피’ 첫 단추는 삼전 실적·CES…미워도 다시볼 종목 있다는데 [오늘 나온 보고서]",
-   "gist": "대신證 “코스피 역사적저평가” 진단 삼성전자 4분기 영업익 126조 전망 로봇·자율주행 섹터 순환매 기대감 美 금리인상·미중 반도체 갈등 변수올해 사상 처음 9000선을 돌파했다가…",
-   "source": "매일경제",
-   "at": "2026-12-30T23:48:21Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12246674"
+   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+   "gist": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+   "source": "MarketWatch",
+   "at": "2026-12-31T18:43:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -270,24 +270,24 @@
    "key": "dollar",
    "name": "달러",
    "state": "강",
-   "chg_text": "+0.45%",
-   "chg_pct": 0.45,
+   "chg_text": "+0.42%",
+   "chg_pct": 0.42,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+5.55%",
-   "chg_pct": 5.55,
+   "chg_text": "+5.61%",
+   "chg_pct": 5.61,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.20%",
-   "chg_pct": 1.2,
+   "chg_text": "+0.33%",
+   "chg_pct": 0.33,
    "note": ""
   }
  ],
@@ -299,8 +299,8 @@
   },
   {
    "id": "2",
-   "text": "원·달러가 1,330원 아래로 더 내려가는지",
-   "note": "현재 1,331.10원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "text": "원·달러가 1,340원을 넘어서는지",
+   "note": "현재 1,330.59원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -312,5 +312,5 @@
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1193
+ "collect_ms": 1089
 }
