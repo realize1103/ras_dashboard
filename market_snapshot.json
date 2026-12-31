@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T23:30:46Z",
+ "updated_at": "2026-12-31T00:31:12Z",
  "reason": "manual",
- "summary": "기술주 약세가 지수 발목을 잡았습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
+ "summary": "기술주 약세가 지수 발목을 잡았습니다. 다만 비트코인 강세가 위험 선호를 지지하고 있습니다.",
  "numbers": [
   {
    "key": "spx",
@@ -23,19 +23,19 @@
    "chg_text": "전주 대비 -7",
    "chg_dir": "down",
    "sub": "공포",
-   "asof": "2026-12-30T23:11:35+00:00",
+   "asof": "2026-12-30T23:59:53+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1334.68,
-   "value_text": "1,334.68원",
-   "chg_text": "-0.05%",
+   "value": 1332.6,
+   "value_text": "1,332.60원",
+   "chg_text": "-0.21%",
    "chg_dir": "down",
-   "chg_pct": -0.05,
-   "chg": -0.67,
-   "asof": "2026-12-30T23:30:00Z",
+   "chg_pct": -0.21,
+   "chg": -2.75,
+   "asof": "2026-12-31T00:31:00Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49763.54,
-   "value_text": "$49,764",
-   "chg_text": "+1.93%",
+   "value": 50715.59,
+   "value_text": "$50,716",
+   "chg_text": "+3.88%",
    "chg_dir": "up",
-   "chg_pct": 1.93,
-   "chg": 940.43,
-   "asof": "2026-12-30T23:30:00Z",
+   "chg_pct": 3.88,
+   "chg": 1892.48,
+   "asof": "2026-12-31T00:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 77.3,
-   "value_text": "$77.30",
-   "chg_text": "+1.23%",
+   "value": 77.34,
+   "value_text": "$77.34",
+   "chg_text": "+1.28%",
    "chg_dir": "up",
-   "chg_pct": 1.23,
-   "chg": 0.94,
-   "asof": "2026-12-30T23:20:33Z",
+   "chg_pct": 1.28,
+   "chg": 0.98,
+   "asof": "2026-12-31T00:20:56Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3533.3,
-   "value_text": "$3,533.30",
-   "chg_text": "-0.01%",
+   "value": 3529.7,
+   "value_text": "$3,529.70",
+   "chg_text": "-0.11%",
    "chg_dir": "down",
-   "chg_pct": -0.01,
-   "chg": -0.3,
-   "asof": "2026-12-30T23:20:42Z",
+   "chg_pct": -0.11,
+   "chg": -3.9,
+   "asof": "2026-12-31T00:20:57Z",
    "src": "CNBC"
   }
  ],
@@ -121,7 +121,7 @@
   "prev_week": 51.7428571428571,
   "prev_month": 30.0285714285714,
   "prev_year": 46.114285714285714,
-  "asof": "2026-12-30T23:11:35+00:00"
+  "asof": "2026-12-30T23:59:53+00:00"
  },
  "mood": [
   {
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "보통",
-   "note": "WTI $77.30(+1.23%)."
+   "note": "WTI $77.34(+1.28%)."
   }
  ],
  "agenda": [
@@ -201,12 +201,20 @@
    "link": "https://www.yna.co.kr/view/AKR20261231012500009"
   },
   {
-   "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
-   "gist": "삼성전자[005930]와 SK하이닉스[000660]는 내년에도 역대급 실적을 거두며 합산 영업이익이 사상 처음…",
-   "source": "연합뉴스",
-   "at": "2026-12-30T22:02:07Z",
+   "title": "‘어게인 9천피’ 첫 단추는 삼전 실적·CES…미워도 다시볼 종목 있다는데 [오늘 나온 보고서]",
+   "gist": "대신證 “코스피 역사적저평가” 진단 삼성전자 4분기 영업익 126조 전망 로봇·자율주행 섹터 순환매 기대감 美 금리인상·미중 반도체 갈등 변수올해 사상 처음 9000선을 돌파했다가…",
+   "source": "매일경제",
+   "at": "2026-12-30T23:48:21Z",
    "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20261230032800008"
+   "link": "https://www.mk.co.kr/news/stock/12246674"
+  },
+  {
+   "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
+   "gist": "대신증권은 새해 초 코스피의 반등 여부가 반도체 실적 회복에 대한 기대와 미국과 중국의 반도체 갈등의 향방에…",
+   "source": "연합뉴스",
+   "at": "2026-12-30T23:34:09Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261231025000008"
   },
   {
    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
@@ -215,14 +223,6 @@
    "at": "2026-12-30T19:42:00Z",
    "lang": "en",
    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
-  },
-  {
-   "title": "5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”",
-   "gist": "신영證 리서치센터 17명 반성문 반도체쏠림·금리에 전망빗나가 이익 맞히고 주가 흐름 놓치기도신영증권 리서치센터가 30일 연구원 17명의 반성을 담은 보고서 ‘2026년 나의 실수’…",
-   "source": "매일경제",
-   "at": "2026-12-30T11:05:17Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12246468"
   }
  ],
  "strength": [
@@ -262,16 +262,16 @@
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+1.23%",
-   "chg_pct": 1.23,
+   "chg_text": "+1.28%",
+   "chg_pct": 1.28,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+1.93%",
-   "chg_pct": 1.93,
+   "chg_text": "+3.88%",
+   "chg_pct": 3.88,
    "note": ""
   }
  ],
@@ -283,8 +283,8 @@
   },
   {
    "id": "2",
-   "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,334.68원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "text": "원·달러가 1,330원 아래로 더 내려가는지",
+   "note": "현재 1,332.60원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -296,5 +296,5 @@
   "코스피는 12/30 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1104
+ "collect_ms": 1285
 }
