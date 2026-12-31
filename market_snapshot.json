@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T03:30:53Z",
+ "updated_at": "2026-12-31T04:30:54Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 비트코인 강세가 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -29,13 +29,13 @@
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1329.11,
-   "value_text": "1,329.11원",
-   "chg_text": "-0.47%",
+   "value": 1329.43,
+   "value_text": "1,329.43원",
+   "chg_text": "-0.44%",
    "chg_dir": "down",
-   "chg_pct": -0.47,
-   "chg": -6.24,
-   "asof": "2026-12-31T03:30:00Z",
+   "chg_pct": -0.44,
+   "chg": -5.92,
+   "asof": "2026-12-31T04:30:00Z",
    "src": "CNBC"
   },
   {
@@ -47,7 +47,7 @@
    "chg_dir": "up",
    "chg_pct": 0.4,
    "chg": 0.02,
-   "asof": "2026-12-31T02:45:53Z",
+   "asof": "2026-12-31T04:15:54Z",
    "src": "CNBC"
   },
   {
@@ -65,14 +65,14 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 50803.13,
-   "value_text": "$50,803",
-   "chg_text": "+4.06%",
+   "value": 51080.98,
+   "value_text": "$51,081",
+   "chg_text": "+6.35%",
    "chg_dir": "up",
-   "chg_pct": 4.06,
-   "chg": 1980.02,
-   "asof": "2026-12-31T03:30:00Z",
-   "src": "CNBC"
+   "chg_pct": 6.35,
+   "chg": 3047.9019,
+   "asof": "2026-12-31T04:30:47Z",
+   "src": "Yahoo"
   }
  ],
  "extra": [
@@ -91,25 +91,25 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 78.91,
-   "value_text": "$78.91",
-   "chg_text": "+3.34%",
+   "value": 79.23,
+   "value_text": "$79.23",
+   "chg_text": "+3.76%",
    "chg_dir": "up",
-   "chg_pct": 3.34,
-   "chg": 2.55,
-   "asof": "2026-12-31T03:20:50Z",
+   "chg_pct": 3.76,
+   "chg": 2.87,
+   "asof": "2026-12-31T04:20:49Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3576.4,
-   "value_text": "$3,576.40",
-   "chg_text": "+1.21%",
+   "value": 3585.4,
+   "value_text": "$3,585.40",
+   "chg_text": "+1.47%",
    "chg_dir": "up",
-   "chg_pct": 1.21,
-   "chg": 42.8,
-   "asof": "2026-12-31T03:20:51Z",
+   "chg_pct": 1.47,
+   "chg": 51.8,
+   "asof": "2026-12-31T04:20:50Z",
    "src": "CNBC"
   }
  ],
@@ -128,7 +128,7 @@
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 106.97 보합권, VIX 16.82로 안정, 공포·탐욕 44(공포)."
+   "note": "달러 인덱스 107.01 보합권, VIX 16.82로 안정, 공포·탐욕 44(공포)."
   },
   {
    "key": "rates",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $78.91(+3.34%), 상승 압력."
+   "note": "WTI $79.23(+3.76%), 상승 압력."
   }
  ],
  "agenda": [
@@ -254,24 +254,24 @@
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "-0.03%",
-   "chg_pct": -0.03,
-   "note": "달러 약세"
+   "chg_text": "+0.01%",
+   "chg_pct": 0.01,
+   "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+3.34%",
-   "chg_pct": 3.34,
+   "chg_text": "+3.76%",
+   "chg_pct": 3.76,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+4.06%",
-   "chg_pct": 4.06,
+   "chg_text": "+6.35%",
+   "chg_pct": 6.35,
    "note": ""
   }
  ],
@@ -284,7 +284,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,320원 아래로 더 내려가는지",
-   "note": "현재 1,329.11원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,329.43원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -296,5 +296,5 @@
   "코스피는 12/30 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1118
+ "collect_ms": 1228
 }
