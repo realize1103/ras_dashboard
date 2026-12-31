@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T04:30:54Z",
+ "updated_at": "2026-12-31T05:30:55Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 비트코인 강세가 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -12,7 +12,7 @@
    "chg_dir": "down",
    "chg_pct": -0.84,
    "chg": -61.96,
-   "asof": "2026-12-30T21:31:57Z",
+   "asof": "2026-12-30T21:00:00Z",
    "src": "CNBC"
   },
   {
@@ -20,22 +20,22 @@
    "label": "공포·탐욕 지수",
    "value": 44.4,
    "value_text": "44",
-   "chg_text": "전주 대비 -7",
+   "chg_text": "전주 대비 -8",
    "chg_dir": "down",
    "sub": "공포",
-   "asof": "2026-12-30T23:59:53+00:00",
+   "asof": "2026-12-31T01:00:00+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1329.43,
-   "value_text": "1,329.43원",
-   "chg_text": "-0.44%",
+   "value": 1327.8,
+   "value_text": "1,327.80원",
+   "chg_text": "-0.57%",
    "chg_dir": "down",
-   "chg_pct": -0.44,
-   "chg": -5.92,
-   "asof": "2026-12-31T04:30:00Z",
+   "chg_pct": -0.57,
+   "chg": -7.55,
+   "asof": "2026-12-31T05:30:00Z",
    "src": "CNBC"
   },
   {
@@ -59,20 +59,20 @@
    "chg_dir": "down",
    "chg_pct": -1.16,
    "chg": -60.64,
-   "asof": "2026-12-30T11:05:40Z",
+   "asof": "2026-12-30T21:00:00Z",
    "src": "CNBC"
   },
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 51080.98,
-   "value_text": "$51,081",
-   "chg_text": "+6.35%",
+   "value": 51095.24,
+   "value_text": "$51,095",
+   "chg_text": "+4.65%",
    "chg_dir": "up",
-   "chg_pct": 6.35,
-   "chg": 3047.9019,
-   "asof": "2026-12-31T04:30:47Z",
-   "src": "Yahoo"
+   "chg_pct": 4.65,
+   "chg": 2272.13,
+   "asof": "2026-12-31T05:30:00Z",
+   "src": "CNBC"
   }
  ],
  "extra": [
@@ -84,32 +84,32 @@
    "chg_text": "-0.83%",
    "chg_dir": "down",
    "chg_pct": -0.83,
-   "chg": -206.514,
-   "asof": "2026-12-30T22:15:59Z",
+   "chg": -206.513,
+   "asof": "2026-12-30T21:00:00Z",
    "src": "CNBC"
   },
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 79.23,
-   "value_text": "$79.23",
-   "chg_text": "+3.76%",
+   "value": 79.19,
+   "value_text": "$79.19",
+   "chg_text": "+3.71%",
    "chg_dir": "up",
-   "chg_pct": 3.76,
-   "chg": 2.87,
-   "asof": "2026-12-31T04:20:49Z",
+   "chg_pct": 3.71,
+   "chg": 2.83,
+   "asof": "2026-12-31T05:20:40Z",
    "src": "CNBC"
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3585.4,
-   "value_text": "$3,585.40",
-   "chg_text": "+1.47%",
+   "value": 3584.1,
+   "value_text": "$3,584.10",
+   "chg_text": "+1.43%",
    "chg_dir": "up",
-   "chg_pct": 1.47,
-   "chg": 51.8,
-   "asof": "2026-12-31T04:20:50Z",
+   "chg_pct": 1.43,
+   "chg": 50.5,
+   "asof": "2026-12-31T05:20:48Z",
    "src": "CNBC"
   }
  ],
@@ -117,18 +117,18 @@
   "score": 44.4,
   "rating": "fear",
   "rating_ko": "공포",
-  "prev_close": 49.1714285714286,
-  "prev_week": 51.7428571428571,
+  "prev_close": 44.4285714285714,
+  "prev_week": 52.4,
   "prev_month": 30.0285714285714,
-  "prev_year": 46.114285714285714,
-  "asof": "2026-12-30T23:59:53+00:00"
+  "prev_year": 43.25714285714286,
+  "asof": "2026-12-31T01:00:00+00:00"
  },
  "mood": [
   {
    "key": "liquidity",
    "name": "유동성",
    "verdict": "도움 쪽",
-   "note": "달러 인덱스 107.01 보합권, VIX 16.82로 안정, 공포·탐욕 44(공포)."
+   "note": "달러 인덱스 107.04 보합권, VIX 16.82로 안정, 공포·탐욕 44(공포)."
   },
   {
    "key": "rates",
@@ -146,7 +146,7 @@
    "key": "oil",
    "name": "유가",
    "verdict": "부담 쪽",
-   "note": "WTI $79.23(+3.76%), 상승 압력."
+   "note": "WTI $79.19(+3.71%), 상승 압력."
   }
  ],
  "agenda": [
@@ -184,14 +184,22 @@
   }
  ],
  "top_news": {
-  "title": "‘어게인 9천피’ 첫 단추는 삼전 실적·CES…미워도 다시볼 종목 있다는데 [오늘 나온 보고서]",
-  "gist": "대신證 “코스피 역사적저평가” 진단 삼성전자 4분기 영업익 126조 전망 로봇·자율주행 섹터 순환매 기대감 美 금리인상·미중 반도체 갈등 변수올해 사상 처음 9000선을 돌파했다가…",
+  "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
+  "gist": "새해에도 반도체가 국내 증시를 이끌 것이라는 전망이 우세한 것으로 나타났다. 증시 전망 설문 응답자 10명 중 6명이 내년 주도 업종으로 반도체를 꼽았다. 코스피가 코스닥보다 높은…",
   "source": "매일경제",
-  "at": "2026-12-30T23:48:21Z",
+  "at": "2026-12-31T04:44:27Z",
   "lang": "ko",
-  "link": "https://www.mk.co.kr/news/stock/12246674"
+  "link": "https://www.mk.co.kr/news/stock/12246858"
  },
  "news": [
+  {
+   "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
+   "gist": "새해에도 반도체가 국내 증시를 이끌 것이라는 전망이 우세한 것으로 나타났다. 증시 전망 설문 응답자 10명 중 6명이 내년 주도 업종으로 반도체를 꼽았다. 코스피가 코스닥보다 높은…",
+   "source": "매일경제",
+   "at": "2026-12-31T04:44:27Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12246858"
+  },
   {
    "title": "‘어게인 9천피’ 첫 단추는 삼전 실적·CES…미워도 다시볼 종목 있다는데 [오늘 나온 보고서]",
    "gist": "대신證 “코스피 역사적저평가” 진단 삼성전자 4분기 영업익 126조 전망 로봇·자율주행 섹터 순환매 기대감 美 금리인상·미중 반도체 갈등 변수올해 사상 처음 9000선을 돌파했다가…",
@@ -201,20 +209,12 @@
    "link": "https://www.mk.co.kr/news/stock/12246674"
   },
   {
-   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-   "gist": "The Federal Reserve was so worried about unyielding U.S.",
-   "source": "MarketWatch",
-   "at": "2026-12-30T19:42:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
-  },
-  {
-   "title": "5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”",
-   "gist": "신영證 리서치센터 17명 반성문 반도체쏠림·금리에 전망빗나가 이익 맞히고 주가 흐름 놓치기도신영증권 리서치센터가 30일 연구원 17명의 반성을 담은 보고서 ‘2026년 나의 실수’…",
-   "source": "매일경제",
-   "at": "2026-12-30T11:05:17Z",
+   "title": "김정남 신한은행장 취임…\"고객 신뢰 바탕 AI 은행으로 전환\"",
+   "gist": "김정남 신임 신한은행장은 31일 \"'모든 판단은 고객에게 신뢰받을 수 있는가'라는 질문에서 출발해야 한다\"며…",
+   "source": "연합뉴스",
+   "at": "2026-12-31T05:02:20Z",
    "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12246468"
+   "link": "https://www.yna.co.kr/view/AKR20261231094600002"
   },
   {
    "title": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\"",
@@ -254,24 +254,24 @@
    "key": "dollar",
    "name": "달러",
    "state": "중립",
-   "chg_text": "+0.01%",
-   "chg_pct": 0.01,
+   "chg_text": "+0.04%",
+   "chg_pct": 0.04,
    "note": "달러 강세"
   },
   {
    "key": "commodity",
    "name": "원자재",
    "state": "강",
-   "chg_text": "+3.76%",
-   "chg_pct": 3.76,
+   "chg_text": "+3.71%",
+   "chg_pct": 3.71,
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "강",
-   "chg_text": "+6.35%",
-   "chg_pct": 6.35,
+   "chg_text": "+4.65%",
+   "chg_pct": 4.65,
    "note": ""
   }
  ],
@@ -284,7 +284,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,320원 아래로 더 내려가는지",
-   "note": "현재 1,329.43원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
+   "note": "현재 1,327.80원 — 원화 강세가 이어지면 외국인 수급에 우호적입니다"
   },
   {
    "id": "3",
@@ -293,8 +293,9 @@
   }
  ],
  "notes": [
-  "코스피는 12/30 장 마감 기준입니다."
+  "미국 정규장 개장 전이라 미국 지수·채권 ETF는 12/30 종가 기준입니다.",
+  "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1228
+ "collect_ms": 1131
 }
