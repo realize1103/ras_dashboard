@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T10:33:07Z",
+ "updated_at": "2027-01-01T11:30:41Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -65,14 +65,14 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49410.2,
-   "value_text": "$49,410",
-   "chg_text": "+0.12%",
+   "value": 49476.83,
+   "value_text": "$49,477",
+   "chg_text": "+0.31%",
    "chg_dir": "up",
-   "chg_pct": 0.12,
-   "chg": 57.24,
-   "asof": "2027-01-01T10:33:00Z",
-   "src": "CNBC"
+   "chg_pct": 0.31,
+   "chg": 153.6425,
+   "asof": "2027-01-01T11:30:34Z",
+   "src": "Yahoo"
   }
  ],
  "extra": [
@@ -293,9 +293,9 @@
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "중립",
-   "chg_text": "+0.12%",
-   "chg_pct": 0.12,
+   "state": "강",
+   "chg_text": "+0.31%",
+   "chg_pct": 0.31,
    "note": ""
   }
  ],
@@ -321,5 +321,5 @@
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 990
+ "collect_ms": 1312
 }
