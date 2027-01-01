@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T04:30:47Z",
+ "updated_at": "2027-01-01T05:30:59Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -12,30 +12,30 @@
    "chg_dir": "down",
    "chg_pct": -0.9,
    "chg": -65.83,
-   "asof": "2026-12-31T21:30:26Z",
+   "asof": "2026-12-31T21:00:00Z",
    "src": "CNBC"
   },
   {
    "key": "fg",
    "label": "공포·탐욕 지수",
-   "value": 40.8,
+   "value": 40.7,
    "value_text": "41",
    "chg_text": "전주 대비 -12",
    "chg_dir": "down",
    "sub": "공포",
-   "asof": "2026-12-31T23:59:57+00:00",
+   "asof": "2027-01-01T01:00:00+00:00",
    "src": "CNN"
   },
   {
    "key": "usdkrw",
    "label": "원·달러 환율",
-   "value": 1330.68,
-   "value_text": "1,330.68원",
-   "chg_text": "0.00%",
-   "chg_dir": "flat",
-   "chg_pct": 0.0,
-   "chg": 0.03,
-   "asof": "2027-01-01T04:16:00Z",
+   "value": 1331.73,
+   "value_text": "1,331.73원",
+   "chg_text": "+0.08%",
+   "chg_dir": "up",
+   "chg_pct": 0.08,
+   "chg": 1.08,
+   "asof": "2027-01-01T05:30:00Z",
    "src": "CNBC"
   },
   {
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49171.01,
-   "value_text": "$49,171",
-   "chg_text": "-0.37%",
+   "value": 49091.57,
+   "value_text": "$49,092",
+   "chg_text": "-0.53%",
    "chg_dir": "down",
-   "chg_pct": -0.37,
-   "chg": -181.95,
-   "asof": "2027-01-01T04:30:00Z",
+   "chg_pct": -0.53,
+   "chg": -261.39,
+   "asof": "2027-01-01T05:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -85,7 +85,7 @@
    "chg_dir": "down",
    "chg_pct": -0.96,
    "chg": -236.651,
-   "asof": "2026-12-31T22:15:59Z",
+   "asof": "2026-12-31T21:00:00Z",
    "src": "CNBC"
   },
   {
@@ -97,7 +97,7 @@
    "chg_dir": "up",
    "chg_pct": 5.61,
    "chg": 4.28,
-   "asof": "2027-01-01T00:15:55Z",
+   "asof": "2026-12-31T21:00:00Z",
    "src": "CNBC"
   },
   {
@@ -109,19 +109,19 @@
    "chg_dir": "up",
    "chg_pct": 1.56,
    "chg": 55.3,
-   "asof": "2027-01-01T00:16:07Z",
+   "asof": "2026-12-31T21:00:00Z",
    "src": "CNBC"
   }
  ],
  "fear_greed": {
-  "score": 40.8,
+  "score": 40.7,
   "rating": "fear",
   "rating_ko": "공포",
-  "prev_close": 44.4285714285714,
+  "prev_close": 40.7714285714286,
   "prev_week": 52.4,
-  "prev_month": 30.0285714285714,
+  "prev_month": 32.4571428571429,
   "prev_year": 43.25714285714286,
-  "asof": "2026-12-31T23:59:57+00:00"
+  "asof": "2027-01-01T01:00:00+00:00"
  },
  "mood": [
   {
@@ -225,20 +225,20 @@
    "link": "https://www.yna.co.kr/view/AKR20270101033500009"
   },
   {
+   "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
+   "gist": "코스피, 상반기 101% 폭등했지만 하반기 39% 급락 외국인 262조원 팔아치워…개인 126조 순매수 증권가 내년 코스피 4300~9000선 전망 반도체 초호황 지속·외국인 귀환…",
+   "source": "매일경제",
+   "at": "2027-01-01T05:08:15Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/stock/12247696"
+  },
+  {
    "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
    "gist": "새해에도 반도체가 국내 증시를 이끌 것이라는 전망이 우세한 것으로 나타났다. 증시 전망 설문 응답자 10명 중 6명이 내년 주도 업종으로 반도체를 꼽았다. 코스피가 코스닥보다 높은…",
    "source": "매일경제",
    "at": "2026-12-31T04:44:27Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/stock/12246858"
-  },
-  {
-   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-   "gist": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-   "source": "MarketWatch",
-   "at": "2026-12-31T18:43:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -286,8 +286,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-0.37%",
-   "chg_pct": -0.37,
+   "chg_text": "-0.53%",
+   "chg_pct": -0.53,
    "note": ""
   }
  ],
@@ -300,7 +300,7 @@
   {
    "id": "2",
    "text": "원·달러가 1,340원을 넘어서는지",
-   "note": "현재 1,330.68원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
+   "note": "현재 1,331.73원 — 상향 돌파 시 외국인 수급이 둔해질 수 있습니다"
   },
   {
    "id": "3",
@@ -309,8 +309,9 @@
   }
  ],
  "notes": [
+  "미국 정규장 개장 전이라 미국 지수·채권 ETF는 12/31 종가 기준입니다.",
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1130
+ "collect_ms": 1288
 }
