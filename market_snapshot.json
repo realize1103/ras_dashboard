@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T17:30:49Z",
+ "updated_at": "2027-01-01T18:30:44Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 49277.41,
-   "value_text": "$49,277",
-   "chg_text": "-0.15%",
+   "value": 49058.82,
+   "value_text": "$49,059",
+   "chg_text": "-0.60%",
    "chg_dir": "down",
-   "chg_pct": -0.15,
-   "chg": -75.55,
-   "asof": "2027-01-01T17:30:00Z",
+   "chg_pct": -0.6,
+   "chg": -294.14,
+   "asof": "2027-01-01T18:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -108,9 +108,9 @@
    "chg_text": "+1.56%",
    "chg_dir": "up",
    "chg_pct": 1.56,
-   "chg": 55.2999,
-   "asof": "2026-12-31T21:59:55Z",
-   "src": "Yahoo"
+   "chg": 55.3,
+   "asof": "2026-12-31T21:00:00Z",
+   "src": "CNBC"
   }
  ],
  "fear_greed": {
@@ -309,9 +309,9 @@
   {
    "key": "btc",
    "name": "비트코인",
-   "state": "중립",
-   "chg_text": "-0.15%",
-   "chg_pct": -0.15,
+   "state": "약",
+   "chg_text": "-0.60%",
+   "chg_pct": -0.6,
    "note": ""
   }
  ],
@@ -337,5 +337,5 @@
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1366
+ "collect_ms": 1068
 }
