@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:30:40Z",
+ "updated_at": "2027-01-02T15:30:44Z",
  "reason": "manual",
  "summary": "금리 상승이 밸류에이션을 압박했습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46761.71,
-   "value_text": "$46,762",
-   "chg_text": "-2.22%",
+   "value": 46481.62,
+   "value_text": "$46,482",
+   "chg_text": "-2.80%",
    "chg_dir": "down",
-   "chg_pct": -2.22,
-   "chg": -1059.86,
-   "asof": "2027-01-02T14:30:00Z",
+   "chg_pct": -2.8,
+   "chg": -1339.95,
+   "asof": "2027-01-02T15:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -249,20 +249,20 @@
    "link": "https://www.yna.co.kr/view/AKR20261230061100980"
   },
   {
+   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "gist": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain…",
+   "source": "MarketWatch",
+   "at": "2027-01-02T15:15:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories"
+  },
+  {
    "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
    "gist": "작년 XLE 총수익률 40% S&P500은 6% 그쳐 대조 빅테크 부진 속 에너지 주도 배당주로 변동성 낮출 필요2026년 미국 증시에서 가장 돋보인 업종은 에너지였다.",
    "source": "매일경제",
    "at": "2027-01-02T01:36:43Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/business/12247967"
-  },
-  {
-   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "gist": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound fligh…",
-   "source": "CNBC",
-   "at": "2027-01-02T10:42:00Z",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
   }
  ],
  "strength": [
@@ -309,8 +309,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.22%",
-   "chg_pct": -2.22,
+   "chg_text": "-2.80%",
+   "chg_pct": -2.8,
    "note": ""
   }
  ],
@@ -336,5 +336,5 @@
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1152
+ "collect_ms": 1131
 }
