@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:30:38Z",
+ "updated_at": "2027-01-02T01:31:02Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46657.07,
-   "value_text": "$46,657",
-   "chg_text": "-2.44%",
+   "value": 47083.23,
+   "value_text": "$47,083",
+   "chg_text": "-1.54%",
    "chg_dir": "down",
-   "chg_pct": -2.44,
-   "chg": -1164.5,
-   "asof": "2027-01-02T00:30:00Z",
+   "chg_pct": -1.54,
+   "chg": -738.34,
+   "asof": "2027-01-02T01:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -249,20 +249,20 @@
    "link": "https://www.yna.co.kr/view/AKR20270101033500009"
   },
   {
-   "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
-   "gist": "코스피, 상반기 101% 폭등했지만 하반기 39% 급락 외국인 262조원 팔아치워…개인 126조 순매수 증권가 내년 코스피 4300~9000선 전망 반도체 초호황 지속·외국인 귀환…",
+   "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
+   "gist": "트럼프 “현대전서 유례 드문 규모”…브렌트유 90달러 이번에도 휴일 전쟁 후 유가 급등·주가 급락 우려 커져미국과 이스라엘이 1일(현지시간) 이란에 대한 대규모 공습을 재개하면서…",
    "source": "매일경제",
-   "at": "2027-01-01T05:08:15Z",
+   "at": "2027-01-02T00:42:42Z",
    "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12247696"
+   "link": "https://www.mk.co.kr/news/economy/12247957"
   },
   {
-   "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
-   "gist": "새해에도 반도체가 국내 증시를 이끌 것이라는 전망이 우세한 것으로 나타났다. 증시 전망 설문 응답자 10명 중 6명이 내년 주도 업종으로 반도체를 꼽았다. 코스피가 코스닥보다 높은…",
-   "source": "매일경제",
-   "at": "2026-12-31T04:44:27Z",
-   "lang": "ko",
-   "link": "https://www.mk.co.kr/news/stock/12246858"
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "gist": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S.",
+   "source": "MarketWatch",
+   "at": "2027-01-02T01:16:00Z",
+   "lang": "en",
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -310,8 +310,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.44%",
-   "chg_pct": -2.44,
+   "chg_text": "-1.54%",
+   "chg_pct": -1.54,
    "note": ""
   }
  ],
@@ -337,5 +337,5 @@
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1311
+ "collect_ms": 1236
 }
