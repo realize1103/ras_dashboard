@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02T13:30:55Z",
+ "updated_at": "2027-01-02T14:30:40Z",
  "reason": "manual",
- "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
+ "summary": "금리 상승이 밸류에이션을 압박했습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
   {
    "key": "spx",
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 47056.07,
-   "value_text": "$47,056",
-   "chg_text": "-1.60%",
+   "value": 46761.71,
+   "value_text": "$46,762",
+   "chg_text": "-2.22%",
    "chg_dir": "down",
-   "chg_pct": -1.6,
-   "chg": -765.5,
-   "asof": "2027-01-02T13:30:00Z",
+   "chg_pct": -2.22,
+   "chg": -1059.86,
+   "asof": "2027-01-02T14:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -91,26 +91,26 @@
   {
    "key": "wti",
    "label": "WTI 유가",
-   "value": 80.64,
-   "value_text": "$80.64",
-   "chg_text": "+5.61%",
-   "chg_dir": "up",
-   "chg_pct": 5.61,
-   "chg": 4.28,
-   "asof": "2027-01-01T21:00:00Z",
-   "src": "CNBC"
+   "value": null,
+   "value_text": "—",
+   "chg_text": "—",
+   "chg_dir": "flat",
+   "chg_pct": null,
+   "chg": null,
+   "asof": null,
+   "src": null
   },
   {
    "key": "gold",
    "label": "금",
-   "value": 3588.9,
-   "value_text": "$3,588.90",
-   "chg_text": "+1.56%",
-   "chg_dir": "up",
-   "chg_pct": 1.56,
-   "chg": 55.3,
-   "asof": "2027-01-01T21:00:00Z",
-   "src": "CNBC"
+   "value": null,
+   "value_text": "—",
+   "chg_text": "—",
+   "chg_dir": "flat",
+   "chg_pct": null,
+   "chg": null,
+   "asof": null,
+   "src": null
   }
  ],
  "fear_greed": {
@@ -145,8 +145,8 @@
   {
    "key": "oil",
    "name": "유가",
-   "verdict": "부담 쪽",
-   "note": "WTI $80.64(+5.61%), 상승 압력."
+   "verdict": "보통",
+   "note": "WTI 유가를 수집하지 못했습니다."
   }
  ],
  "agenda": [
@@ -301,17 +301,16 @@
   {
    "key": "commodity",
    "name": "원자재",
-   "state": "강",
-   "chg_text": "+5.61%",
-   "chg_pct": 5.61,
+   "state": "보합",
+   "chg_text": "—",
    "note": ""
   },
   {
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-1.60%",
-   "chg_pct": -1.6,
+   "chg_text": "-2.22%",
+   "chg_pct": -2.22,
    "note": ""
   }
  ],
@@ -337,5 +336,5 @@
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1280
+ "collect_ms": 1152
 }
