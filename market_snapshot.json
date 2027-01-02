@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T16:30:42Z",
+ "updated_at": "2027-01-02T17:30:44Z",
  "reason": "manual",
  "summary": "금리 상승이 밸류에이션을 압박했습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 46855.58,
-   "value_text": "$46,856",
-   "chg_text": "-2.02%",
+   "value": 46952.75,
+   "value_text": "$46,953",
+   "chg_text": "-1.82%",
    "chg_dir": "down",
-   "chg_pct": -2.02,
-   "chg": -965.99,
-   "asof": "2027-01-02T16:30:00Z",
+   "chg_pct": -1.82,
+   "chg": -868.82,
+   "asof": "2027-01-02T17:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -309,8 +309,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-2.02%",
-   "chg_pct": -2.02,
+   "chg_text": "-1.82%",
+   "chg_pct": -1.82,
    "note": ""
   }
  ],
@@ -336,5 +336,5 @@
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1157
+ "collect_ms": 1087
 }
