@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T01:31:02Z",
+ "updated_at": "2027-01-02T02:30:39Z",
  "reason": "manual",
  "summary": "유가 상승이 물가 부담을 키웠습니다. 다만 신용 시장은 위험 선호를 지지하고 있습니다.",
  "numbers": [
@@ -65,13 +65,13 @@
   {
    "key": "btc",
    "label": "비트코인",
-   "value": 47083.23,
-   "value_text": "$47,083",
-   "chg_text": "-1.54%",
+   "value": 47229.31,
+   "value_text": "$47,229",
+   "chg_text": "-1.24%",
    "chg_dir": "down",
-   "chg_pct": -1.54,
-   "chg": -738.34,
-   "asof": "2027-01-02T01:30:00Z",
+   "chg_pct": -1.24,
+   "chg": -592.26,
+   "asof": "2027-01-02T02:30:00Z",
    "src": "CNBC"
   }
  ],
@@ -224,14 +224,30 @@
   }
  ],
  "top_news": {
-  "title": "[머니플로우] 서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
-  "gist": "미국 증시에 투자하는 개인투자자(서학개미)들이 2026년 마지막 달 한 달간 미국 주식보다 채권을 더 매입한…",
+  "title": "[마켓노트] 비정상의 정상화는 물가에서 시작된다",
+  "gist": "2026년 코스피는 극단을 오가는 한 해를 보냈다. 연초 이후 두배 넘게 상승해 6월 22일 9,115p로 사상 최고치를 기록한 지수는 세 차례…",
   "source": "연합뉴스",
-  "at": "2027-01-01T23:00:02Z",
+  "at": "2027-01-02T01:30:03Z",
   "lang": "ko",
-  "link": "https://www.yna.co.kr/view/AKR20261231115200008"
+  "link": "https://www.yna.co.kr/view/AKR20261230061100980"
  },
  "news": [
+  {
+   "title": "[마켓노트] 비정상의 정상화는 물가에서 시작된다",
+   "gist": "2026년 코스피는 극단을 오가는 한 해를 보냈다. 연초 이후 두배 넘게 상승해 6월 22일 9,115p로 사상 최고치를 기록한 지수는 세 차례…",
+   "source": "연합뉴스",
+   "at": "2027-01-02T01:30:03Z",
+   "lang": "ko",
+   "link": "https://www.yna.co.kr/view/AKR20261230061100980"
+  },
+  {
+   "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
+   "gist": "작년 XLE 총수익률 40% S&P500은 6% 그쳐 대조 빅테크 부진 속 에너지 주도 배당주로 변동성 낮출 필요2026년 미국 증시에서 가장 돋보인 업종은 에너지였다.",
+   "source": "매일경제",
+   "at": "2027-01-02T01:36:43Z",
+   "lang": "ko",
+   "link": "https://www.mk.co.kr/news/business/12247967"
+  },
   {
    "title": "[머니플로우] 서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
    "gist": "미국 증시에 투자하는 개인투자자(서학개미)들이 2026년 마지막 달 한 달간 미국 주식보다 채권을 더 매입한…",
@@ -241,28 +257,12 @@
    "link": "https://www.yna.co.kr/view/AKR20261231115200008"
   },
   {
-   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
-   "gist": "지난해 유럽 증시가 채권시장 불안과 에너지 가격 급등, 지정학적 긴장 속에서도 인공지능(AI) 비중이 작다는…",
-   "source": "연합뉴스",
-   "at": "2027-01-01T01:46:18Z",
-   "lang": "ko",
-   "link": "https://www.yna.co.kr/view/AKR20270101033500009"
-  },
-  {
    "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
    "gist": "트럼프 “현대전서 유례 드문 규모”…브렌트유 90달러 이번에도 휴일 전쟁 후 유가 급등·주가 급락 우려 커져미국과 이스라엘이 1일(현지시간) 이란에 대한 대규모 공습을 재개하면서…",
    "source": "매일경제",
    "at": "2027-01-02T00:42:42Z",
    "lang": "ko",
    "link": "https://www.mk.co.kr/news/economy/12247957"
-  },
-  {
-   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "gist": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S.",
-   "source": "MarketWatch",
-   "at": "2027-01-02T01:16:00Z",
-   "lang": "en",
-   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
   }
  ],
  "strength": [
@@ -310,8 +310,8 @@
    "key": "btc",
    "name": "비트코인",
    "state": "약",
-   "chg_text": "-1.54%",
-   "chg_pct": -1.54,
+   "chg_text": "-1.24%",
+   "chg_pct": -1.24,
    "note": ""
   }
  ],
@@ -337,5 +337,5 @@
   "코스피는 12/31 장 마감 기준입니다."
  ],
  "fallbacks": [],
- "collect_ms": 1236
+ "collect_ms": 1149
 }
